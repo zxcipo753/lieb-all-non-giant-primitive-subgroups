@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: article
+title: "Principal permanental dominance for every non-giant primitive permutation group"
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - family-names: "Wu"
+    given-names: "Peiwei"
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+  - family-names: "Peng"
+    given-names: "Qian"
+    email: "qianpeng@student.unimelb.edu.au"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+repository-code: "https://github.com/zxcipo753/lieb-all-non-giant-primitive-subgroups"
+license: MIT
+keywords:
+  - "Lieb permanental dominance conjecture"
+  - "permanent"
+  - "generalized matrix functions"
+  - "primitive permutation groups"
+  - "Mathieu groups"
+  - "positive semidefinite matrices"

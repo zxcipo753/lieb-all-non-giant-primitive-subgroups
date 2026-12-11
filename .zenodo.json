@@ -1,0 +1,36 @@
+{
+  "title": "Principal permanental dominance for every non-giant primitive permutation group",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-11",
+  "version": "1.0.0",
+  "publisher": "Zenodo",
+  "creators": [
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    },
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    }
+  ],
+  "description": "We prove principal-character permanental dominance for every non-giant primitive permutation group G <= S_n (A_n not contained in G) in every degree n >= 1: per_G(A) <= per(A) for every complex Hermitian positive semidefinite n x n matrix A, with equality for positive definite matrices if and only if A is diagonal. Completing the finite range 8 <= n <= 531 via exact rational cycle-index bounds, powered-overlap capacity, tilted complex Gaussian permanent bounds, stabilizer-chain list bounds, matching-polynomial lower bounds, a row-variance-retaining radial Gaussian and 384-orbit cover for M_12, and exact zero-residual signed orbit decompositions for ASL(3,2) and PGammaL_2(8), and combining with prior large-degree, solvable primitive, and small-degree results, we further establish normalized character dominance outside {(ASL(3,2), 8), (PGammaL_2(8), 9)} and absolute-monomial / unitary vector-state dominance outside {(ASL(3,2), 8), (PGammaL_2(8), 9), (PSL_2(5), 6), (PGL_2(5), 6)}, including all five natural Mathieu actions (M_11 on 11 and 12 points, M_12, M_22:2, M_23, M_24).",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "Lieb permanental dominance conjecture",
+    "permanent",
+    "generalized matrix functions",
+    "primitive permutation groups",
+    "Mathieu groups",
+    "positive semidefinite matrices"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/lieb-all-non-giant-primitive-subgroups/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+[
+  {
+    "n": 8,
+    "gap_id": 3,
+    "name": "(C2 x C2 x C2) : PSL(3,2)",
+    "order": 1344,
+    "status": "CLOSED",
+    "verifier": "cert_asl32.py",
+    "method": "Signed 64-orbit exact identity: 8 per_G <= 7 per + prod diag (57 unsym contraction norms + 6 spectral)"
+  },
+  {
+    "n": 8,
+    "gap_id": 4,
+    "name": "PSL(3,2)",
+    "order": 168,
+    "status": "CLOSED",
+    "verifier": "cert_pgl27_psl28.py",
+    "method": "Index-2 subgroup of (8,5) PGL(2,7) (absolute)"
+  },
+  {
+    "n": 8,
+    "gap_id": 5,
+    "name": "PSL(3,2) : C2",
+    "order": 336,
+    "status": "CLOSED",
+    "verifier": "cert_pgl27_psl28.py",
+    "method": "Absolute 59-cut exact Fraction dual cert (bound=0.997920 < 1)"
+  },
+  {
+    "n": 9,
+    "gap_id": 8,
+    "name": "PSL(2,8)",
+    "order": 504,
+    "status": "CLOSED",
+    "verifier": "cert_pgl27_psl28.py",
+    "method": "Absolute 27-cut P3+central exact Fraction cert (bound=0.708801 < 1)"
+  },
+  {
+    "n": 9,
+    "gap_id": 9,
+    "name": "PSL(2,8) : C3",
+    "order": 1512,
+    "status": "CLOSED",
+    "verifier": "cert_pgammal28.py",
+    "method": "Signed 201-orbit exact identity: 4 per_G <= 3 per + prod diag (200 positive Sym/Alt contraction norms, 0 floats/logs)"
+  },
+  {
+    "n": 10,
+    "gap_id": 1,
+    "name": "A5",
+    "order": 60,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p14_3.py",
+    "method": "Powered-overlap capacity p=14/3 (b=2, n/b=5.00 >= 14/3)"
+  },
+  {
+    "n": 10,
+    "gap_id": 2,
+    "name": "S5",
+    "order": 120,
+    "status": "CLOSED",
+    "verifier": "cert_s5_deg10.py",
+    "method": "Exact involution overlay histogram + base-3 radial Gaussian"
+  },
+  {
+    "n": 10,
+    "gap_id": 3,
+    "name": "A6",
+    "order": 360,
+    "status": "CLOSED",
+    "verifier": "cert_chain_deg10_13.py",
+    "method": "Index-2 subgroup of (10,4) PGL(2,9) (also subgroup of (10,7))"
+  },
+  {
+    "n": 10,
+    "gap_id": 4,
+    "name": "A6 : C2",
+    "order": 720,
+    "status": "CLOSED",
+    "verifier": "cert_chain_deg10_13.py",
+    "method": "Stabilizer chain (10,9,8) + radial Gaussian + overlay K=48 (also subgroup of (10,7))"
+  },
+  {
+    "n": 10,
+    "gap_id": 5,
+    "name": "S6",
+    "order": 720,
+    "status": "CLOSED",
+    "verifier": "cert_pgammal29_s6.py",
+    "method": "Verified subgroup of (10,7) PGammaL(2,9)"
+  },
+  {
+    "n": 10,
+    "gap_id": 6,
+    "name": "A6 . C2",
+    "order": 720,
+    "status": "CLOSED",
+    "verifier": "cert_chain_deg10_13.py",
+    "method": "Stabilizer chain (10,9,8) + radial Gaussian + overlay K=48 (also subgroup of (10,7))"
+  },
+  {
+    "n": 10,
+    "gap_id": 7,
+    "name": "(A6 : C2) : C2",
+    "order": 1440,
+    "status": "CLOSED",
+    "verifier": "cert_pgammal29_s6.py",
+    "method": "Absolute dominance: beta>0.17117 matching poly (P<=48, slope<=8/9) + joint-concave chain tail (P>=44.40)"
+  },
+  {
+    "n": 11,
+    "gap_id": 5,
+    "name": "PSL(2,11)",
+    "order": 660,
+    "status": "CLOSED",
+    "verifier": "cert_fusion_deg11_16.py",
+    "method": "Tilted Gaussian + base-3 Holder + exact motion h=d/2 + overlay"
+  },
+  {
+    "n": 11,
+    "gap_id": 6,
+    "name": "M11",
+    "order": 7920,
+    "status": "CLOSED",
+    "verifier": "cert_m11_deg11.py",
+    "method": "Absolute dominance ALL P: consecutive-cycle-image + top-8 row-profile split + S2/S3/S4"
+  },
+  {
+    "n": 12,
+    "gap_id": 1,
+    "name": "M11",
+    "order": 7920,
+    "status": "CLOSED",
+    "verifier": "cert_m11_deg12.py",
+    "method": "Half-moment involution incidence (5/72 E^2) + dual Lagrange + 1/(1+J_m) chain (max_ratio=0.9461 < 1)"
+  },
+  {
+    "n": 12,
+    "gap_id": 2,
+    "name": "M12",
+    "order": 95040,
+    "status": "CLOSED",
+    "verifier": "cert_m12.py",
+    "method": "Absolute dominance ALL P >= 1: 384-orbit split/extension + row-variance radial Gaussian (25 rational cells on [1/4,49] margin < -1/16 + analytic end ranges)"
+  },
+  {
+    "n": 12,
+    "gap_id": 3,
+    "name": "PSL(2,11)",
+    "order": 660,
+    "status": "CLOSED",
+    "verifier": "cert_pgl211.py",
+    "method": "Index-2 subgroup of (12,4) PGL(2,11)"
+  },
+  {
+    "n": 12,
+    "gap_id": 4,
+    "name": "PSL(2,11) : C2",
+    "order": 1320,
+    "status": "CLOSED",
+    "verifier": "cert_pgl211.py",
+    "method": "Concave triangular frame + base/agreement entropy"
+  },
+  {
+    "n": 13,
+    "gap_id": 7,
+    "name": "PSL(3,3)",
+    "order": 5616,
+    "status": "CLOSED",
+    "verifier": "cert_chain_deg10_13.py",
+    "method": "Stabilizer chain (13,12,9,4) + radial Gaussian + overlay K=96"
+  },
+  {
+    "n": 14,
+    "gap_id": 1,
+    "name": "PSL(2,13)",
+    "order": 1092,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p14_3.py",
+    "method": "Powered-overlap capacity p=14/3 (b=3, n/b=14/3)"
+  },
+  {
+    "n": 14,
+    "gap_id": 2,
+    "name": "PSL(2,13) : C2",
+    "order": 2184,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p14_3.py",
+    "method": "Powered-overlap capacity p=14/3 (b=3, n/b=14/3)"
+  },
+  {
+    "n": 15,
+    "gap_id": 1,
+    "name": "A7",
+    "order": 2520,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p14_3.py",
+    "method": "Powered-overlap capacity p=14/3 (b=3, n/b=5.00)"
+  },
+  {
+    "n": 15,
+    "gap_id": 2,
+    "name": "A6",
+    "order": 360,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p14_3.py",
+    "method": "Powered-overlap capacity p=14/3 (b=3, n/b=5.00)"
+  },
+  {
+    "n": 15,
+    "gap_id": 3,
+    "name": "S6",
+    "order": 720,
+    "status": "CLOSED",
+    "verifier": "cert_s6_deg15.py",
+    "method": "1-transitive base-4 radial Gaussian + overlay K=192 (max_ratio=0.9412 < 1)"
+  },
+  {
+    "n": 15,
+    "gap_id": 4,
+    "name": "A8",
+    "order": 20160,
+    "status": "CLOSED",
+    "verifier": "cert_chain_deg15_16_24.py",
+    "method": "Without-replacement stabilizer chain + radial Gaussian + overlay"
+  },
+  {
+    "n": 16,
+    "gap_id": 11,
+    "name": "(C2 x C2 x C2 x C2) : A8",
+    "order": 322560,
+    "status": "CLOSED",
+    "verifier": "cert_chain_deg15_16_24.py",
+    "method": "Stabilizer chain + radial Gaussian + affine-plane grid bound"
+  },
+  {
+    "n": 16,
+    "gap_id": 12,
+    "name": "(C2 x C2 x C2 x C2) : (A5 : S3)",
+    "order": 5760,
+    "status": "CLOSED",
+    "verifier": "cert_fusion_deg11_16.py",
+    "method": "Tilted Gaussian + base Holder + h=d/2 + overlay"
+  },
+  {
+    "n": 16,
+    "gap_id": 13,
+    "name": "(C2 x C2 x C2 x C2) : S5",
+    "order": 1920,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p16_3.py",
+    "method": "Capacity p=16/3 (min base b=3, n/b=16/3; also subgroup of (16,11))"
+  },
+  {
+    "n": 16,
+    "gap_id": 14,
+    "name": "(C2 x C2 x C2 x C2) : GL(2,4)",
+    "order": 2880,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p16_3.py",
+    "method": "Capacity p=16/3 (b=3, n/b=16/3)"
+  },
+  {
+    "n": 16,
+    "gap_id": 15,
+    "name": "(C2 x C2 x C2 x C2) : A5",
+    "order": 960,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p16_3.py",
+    "method": "Capacity p=16/3 (b=3, n/b=16/3)"
+  },
+  {
+    "n": 16,
+    "gap_id": 16,
+    "name": "(C2 x C2 x C2 x C2) : S6",
+    "order": 11520,
+    "status": "CLOSED",
+    "verifier": "cert_chain_deg15_16_24.py",
+    "method": "Stabilizer chain + radial Gaussian + overlay"
+  },
+  {
+    "n": 16,
+    "gap_id": 17,
+    "name": "(C2 x C2 x C2 x C2) : A6",
+    "order": 5760,
+    "status": "CLOSED",
+    "verifier": "cert_fusion_deg11_16.py",
+    "method": "Tilted Gaussian + base Holder + h=d/2 + overlay"
+  },
+  {
+    "n": 16,
+    "gap_id": 18,
+    "name": "(C2 x C2 x C2 x C2) : S5",
+    "order": 1920,
+    "status": "CLOSED",
+    "verifier": "cert_fusion_deg11_16.py",
+    "method": "Tilted Gaussian + base Holder + h=d/2 + overlay"
+  },
+  {
+    "n": 16,
+    "gap_id": 19,
+    "name": "(C2 x C2 x C2 x C2) : A5",
+    "order": 960,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p16_3.py",
+    "method": "Capacity p=16/3 (min base b=3, n/b=16/3; also subgroup of (16,11))"
+  },
+  {
+    "n": 16,
+    "gap_id": 20,
+    "name": "(C2 x C2 x C2 x C2) : A7",
+    "order": 40320,
+    "status": "CLOSED",
+    "verifier": "cert_fusion_deg11_16.py",
+    "method": "Tilted Gaussian + base Holder + h=d/2 + overlay"
+  },
+  {
+    "n": 17,
+    "gap_id": 6,
+    "name": "PSL(2,16)",
+    "order": 4080,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p16_3.py",
+    "method": "Capacity p=16/3 (b=3, n/b=17/3; also subgroup of (17,8))"
+  },
+  {
+    "n": 17,
+    "gap_id": 7,
+    "name": "PSL(2,16) : C2",
+    "order": 8160,
+    "status": "CLOSED",
+    "verifier": "cert_tilted_deg17_28.py",
+    "method": "Index-2 subgroup of (17,8) PGammaL(2,16)"
+  },
+  {
+    "n": 17,
+    "gap_id": 8,
+    "name": "PSL(2,16) : C4",
+    "order": 16320,
+    "status": "CLOSED",
+    "verifier": "cert_tilted_deg17_28.py",
+    "method": "Tilted complex Gaussian + sub-unit base Holder + overlay"
+  },
+  {
+    "n": 18,
+    "gap_id": 2,
+    "name": "PSL(2,17) : C2",
+    "order": 4896,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p16_3.py",
+    "method": "Capacity p=16/3 (b=3, n/b=6.00; also slotB/verify_slotB.py)"
+  },
+  {
+    "n": 21,
+    "gap_id": 3,
+    "name": "S7",
+    "order": 5040,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p14_3.py",
+    "method": "Capacity p=14/3 (min base b=4, n/b=5.25 >= 14/3)"
+  },
+  {
+    "n": 21,
+    "gap_id": 4,
+    "name": "PSL(3,4)",
+    "order": 20160,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p14_3.py",
+    "method": "Capacity p=14/3 (b=4, n/b=5.25; also subgroup of (21,7))"
+  },
+  {
+    "n": 21,
+    "gap_id": 5,
+    "name": "PSL(3,4) : C2",
+    "order": 40320,
+    "status": "CLOSED",
+    "verifier": "cert_tilted_deg17_28.py",
+    "method": "Subgroup of (21,7) PGammaL(3,4) (also capacity p=14/3, b=4)"
+  },
+  {
+    "n": 21,
+    "gap_id": 6,
+    "name": "PSL(3,4) : C3",
+    "order": 60480,
+    "status": "CLOSED",
+    "verifier": "cert_tilted_deg17_28.py",
+    "method": "Subgroup of (21,7) PGammaL(3,4) (also capacity p=14/3, b=4)"
+  },
+  {
+    "n": 21,
+    "gap_id": 7,
+    "name": "PSL(3,4) : S3",
+    "order": 120960,
+    "status": "CLOSED",
+    "verifier": "cert_tilted_deg17_28.py",
+    "method": "Tilted complex Gaussian + sub-unit base Holder + overlay"
+  },
+  {
+    "n": 22,
+    "gap_id": 1,
+    "name": "M22",
+    "order": 443520,
+    "status": "CLOSED",
+    "verifier": "cert_tilted_deg17_28.py",
+    "method": "Index-2 subgroup of (22,2) M(22):2"
+  },
+  {
+    "n": 22,
+    "gap_id": 2,
+    "name": "M22 : C2",
+    "order": 887040,
+    "status": "CLOSED",
+    "verifier": "cert_tilted_deg17_28.py",
+    "method": "Tilted complex Gaussian + sub-unit base Holder + overlay"
+  },
+  {
+    "n": 23,
+    "gap_id": 5,
+    "name": "M23",
+    "order": 10200960,
+    "status": "CLOSED",
+    "verifier": "cert_tilted_deg17_28.py",
+    "method": "Tilted complex Gaussian + sub-unit base Holder + overlay (note GAP ID is (23,5))"
+  },
+  {
+    "n": 24,
+    "gap_id": 1,
+    "name": "M24",
+    "order": 244823040,
+    "status": "CLOSED",
+    "verifier": "cert_chain_deg15_16_24.py",
+    "method": "Without-replacement stabilizer chain + radial Gaussian + Golay list bound"
+  },
+  {
+    "n": 25,
+    "gap_id": 26,
+    "name": "(A5 x A5) : D8",
+    "order": 28800,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p14_3.py",
+    "method": "Capacity p=14/3 (exact min base b=5, n/b=5.00 >= 14/3)"
+  },
+  {
+    "n": 27,
+    "gap_id": 11,
+    "name": "(C3 x C3 x C3) : GL(3,3)",
+    "order": 303264,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p16_3.py",
+    "method": "Capacity p=16/3 (b=4, n/b=6.75)"
+  },
+  {
+    "n": 27,
+    "gap_id": 13,
+    "name": "O(5,3) : C2",
+    "order": 51840,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p16_3.py",
+    "method": "Capacity p=16/3 (b=5, n/b=5.40)"
+  },
+  {
+    "n": 28,
+    "gap_id": 6,
+    "name": "O(7,2)",
+    "order": 1451520,
+    "status": "CLOSED",
+    "verifier": "cert_tilted_deg17_28.py",
+    "method": "Tilted Gaussian + overlay (also capacity p=14/3, b=6, n/b=14/3)"
+  },
+  {
+    "n": 31,
+    "gap_id": 10,
+    "name": "PSL(5,2)",
+    "order": 9999360,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p16_3.py",
+    "method": "Capacity p=16/3 (b=5, n/b=6.20)"
+  },
+  {
+    "n": 32,
+    "gap_id": 3,
+    "name": "(C2 x C2 x C2 x C2 x C2) : PSL(5,2)",
+    "order": 319979520,
+    "status": "CLOSED",
+    "verifier": "cert_capacity_p16_3.py",
+    "method": "Capacity p=16/3 (b=6, n/b=16/3)"
+  }
+]

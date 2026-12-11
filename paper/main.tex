@@ -1,0 +1,933 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.06in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,longtable,array}
+\usepackage{microtype}
+\usepackage{xcolor}
+\definecolor{linkink}{RGB}{31,66,89}
+\usepackage[colorlinks=true,linkcolor=linkink,citecolor=linkink,urlcolor=linkink]{hyperref}
+\usepackage{enumitem}
+\setlist{nosep}
+\raggedbottom
+\setlength{\emergencystretch}{1.8em}
+\DeclareMathOperator{\per}{per}
+\DeclareMathOperator{\percap}{cap}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Irr}{Irr}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\AGL}{AGL}
+\DeclareMathOperator{\ASL}{ASL}
+\DeclareMathOperator{\PSL}{PSL}
+\DeclareMathOperator{\PGL}{PGL}
+\newcommand{\PG}{\mathrm{P}\Gamma\mathrm L}
+\newcommand{\F}{\mathbb F}
+\newcommand{\C}{\mathbb C}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ind}{\mathbf 1}
+\numberwithin{equation}{section}
+\hypersetup{pdfauthor={Peiwei Wu and Qian Peng},
+ pdftitle={Principal permanental dominance for every non-giant primitive permutation group},
+ bookmarksnumbered=true}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem*{theorema}{Theorem A}
+\newtheorem*{theoremb}{Theorem B}
+\title{Principal permanental dominance for every non-giant primitive permutation group}
+\author{Peiwei Wu \and Qian Peng\thanks{Corresponding author. \href{mailto:qianpeng@student.unimelb.edu.au}{qianpeng@student.unimelb.edu.au}.}}
+\date{December 11, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The permanent of a complex positive semidefinite matrix dominates the sum of its permutation monomials over every primitive group which does not contain the alternating group. For positive definite matrices equality characterizes diagonal matrices. We complete the finite range left by the large-degree theorem. In this range the principal difficulty occurs for small degrees and highly transitive groups. We prove absolute-monomial dominance for the natural Mathieu actions, using a comparison between edge-product orbits and principal permanents for the twelve-point action. For two other actions our proofs use the phases of the monomials. On eight and nine points we give exact positive decompositions for the affine and semilinear groups, respectively. Combined with earlier small-degree and solvable results, the absolute estimate holds outside four specified actions, and normalized character dominance holds outside two.
+\end{abstract}
+
+\section{Introduction}
+For a complex Hermitian matrix \(A=(a_{ij})_{1\le i,j\le n}\), write
+\[
+ m_g(A)=\prod_i a_{i,g(i)},\qquad D(A)=\prod_i a_{ii},\qquad
+ P(A)=\per A=\sum_{g\in S_n}m_g(A).
+\]
+Given a subgroup \(G\le S_n\) and an irreducible character \(\chi\) of \(G\), Lieb's conjecture asks whether \(d_G^\chi(A)=\sum_{g\in G}\chi(g)m_g(A)\) is at most \(\chi(1)P(A)\) for \(A\succeq0\) \cite{lieb,wanless}. Schur's determinant bound gives the opposite end of the comparison \cite{schur}. Even for the trivial character, omitting summands of the permanent changes the phases that can cancel. For example, on the correlation matrix \((3I_3-J_3)/2\), the principal sum for the cyclic group of order three is \(3/4\), whereas the identity contributes \(1\).
+
+A primitive permutation group is transitive and preserves only the two trivial partitions of its point set. We call it non-giant when \(A_n\nleq G\).
+\begin{theorema}\label{mainA}
+Let \(n\ge1\) and let \(G\le S_n\) be non-giant and primitive. For every Hermitian positive semidefinite \(n\times n\) matrix \(A\),
+\[
+                         \per_G(A):=\sum_{g\in G}m_g(A)\le P(A).
+\]
+If \(A\) is positive definite, equality holds if and only if \(A\) is diagonal.
+\end{theorema}
+The first nonvacuous degree is five. Equality also holds for every matrix with a zero diagonal entry. With positive diagonal the strict estimates below include singular matrices for \(M_{12}\) on twelve points, \(\ASL(3,2)\) on eight points and \(\PG_2(8)\) on nine points.
+
+\begin{theoremb}
+Under the same hypotheses, let the two sets of permutation-equivalence classes be
+\[
+ \mathcal E=\{(\ASL(3,2),8),(\PG_2(8),9)\},\qquad
+ \mathcal F=\{(\PSL_2(5),6),(\PGL_2(5),6)\}.
+\]
+Outside \(\mathcal E\), \(d_G^\chi(A)/\chi(1)\le P(A)\) for every \(\chi\in\Irr(G)\).
+Outside \(\mathcal E\cup\mathcal F\) one has
+\[
+ \sum_{g\in G}|m_g(A)|\le P(A),\qquad
+ \sum_{g\in G}m_g(A)\rho(g)\preceq P(A)I
+\]
+for every unitary representation \(\rho\) of \(G\).
+\end{theoremb}
+
+The distinction between actions matters. On nine points \(\PSL_2(8)\) has an absolute bound, while for its order-three field extension our proof retains the phases. The same abstract semilinear group in degree 28 has an absolute bound. On six points the known subgroup character inequalities control normalized traces. Theorems A and B make no claim that a stronger inequality fails in any of the four actions.
+
+\paragraph{Earlier results.}
+Lieb's block inequality gives the principal-character case for Young subgroups. Marcus's inequality \(D\le P\) is its singleton case \cite{marcus,lieb}. Marcus and Minc also asked about linear characters \cite{mm}. Wanless and Zhang survey these questions \cite{wanless,zhang}. Soules's permanent-on-top conjecture asks for the full Schur-power operator bound. Shchesnovich's complex counterexample in order five shows how much stronger it is \cite{shch}. In the ordinary immanant problem one takes \(G=S_n\). Li treats orders through fifteen, Kunisky proves a sufficiently-large-order theorem, and Eriksson studies partition descent and limits of swap comparisons \cite{li,kunisky,eriksson}. Inducing a character from \(G\) averages over conjugate subgroups on the fixed matrix, and does not recover a single prescribed action.
+
+NiuVector's November preprint \cite{niu} derives an absolute bound from group order and minimum support and obtains a primitive theorem for \(n\ge546\) when the socle is not a direct power of an alternating group. It also covers particular two-transitive families. Yu studies affine, dihedral and projective actions, including subgroup character bounds for the projective line over \(\F_7\) \cite{yu}. Subgroup character results in orders four, five and six are due to Zeng, Yu and McBee \cite{zeng,yu5,yu6,mcbee}. Lavi studies quadratic dominance through order five and linear characters through order seven \cite{lavi,lavi7}.
+
+Peng and Wu \cite[Theorems A and B]{pwprim} give absolute dominance in every primitive non-giant action of degree at least 532, and character dominance for every subgroup through degree seven. Their results on pairs, triples and product actions already include cases inside the present finite range. For solvable primitive groups of composite degree the primitive absolute estimate of \cite{pwsol} applies. In prime degree such a group embeds in the affine line group, whose absolute estimate for primes at least five is in \cite{pwsuper}. These two restricted deductions use no order-four Schur-power theorem. For the nonsolvable six-point actions the scalar input is a preprint theorem, also proved explicitly by McBee \cite[Theorems 1.1 and 8.4]{mcbee}. For the simple seven-point action use the absolute estimate for \(\GL_3(2)\) in \cite{pwprim}.
+
+\paragraph{The finite problem.}
+We account for all 2,845 non-giant primitive actions of degrees 33 through 531 and all 90 nonsolvable ones of degrees eight through 32. Some of the actions already have proofs. The new conclusion is the completion of the uncovered actions, including all five simple Mathieu groups in their natural actions, the other action of \(M_{11}\) in degree twelve, and the extension \(M_{22}{:}2\). Other examples are \(O_7(2)\) on 28 points and the affine groups over \(\F_2\) of dimensions three, four and five. The census uses the classification of Coutts, Quick and Roney-Dougal \cite{cqr} and its permutation representatives \cite{gap}.
+
+Three features of the proof reflect the structure of these actions. An element with long cycles already forces a large permanent on its support. This settles most of the census by adding reciprocals of elementwise constants. For a more transitive group, specifying a few images determines a whole element. We use this to compare a sum of absolute monomials with the squared overlaps of the Gram vectors. Finally, for the two actions in \(\mathcal E\) we expand squared norms of partially contracted tensors. Individual coefficients in these expansions can be negative, as the signs of the missing monomials require. The finite certificates enter at the level of rational coefficients and interval estimates for the permanent and the row sums. The matrix inequalities that make them applicable to arbitrary Gram matrices are proved below.
+
+\section{Gram matrices, restrictions and equality}\label{sec:basics}
+If \(a_{ii}=0\), all \(a_{ij}=0\) by the principal two-by-two minors, so every monomial vanishes. Otherwise diagonal congruence by \(\operatorname{diag}(a_{ii}^{-1/2})\) divides every monomial by \(D(A)>0\). We will usually take \(A\) to be the Gram matrix of unit vectors \(v_i\), with inner product conjugate-linear in the first variable, and abbreviate
+\[
+ P=P(A),\qquad B_g=|m_g(A)|,\qquad x_{ij}=|a_{ij}|^2,\quad
+ E=\sum_{i<j}x_{ij},\quad d_i=\sum_j x_{ij}.
+\]
+For \(U\subseteq[n]\) put \(P_U=\per A[U]\), with \(P_\varnothing=1\).
+
+\begin{lem}[Block and star inequalities]\label{block}
+For disjoint \(U,V\), \(P_{U\cup V}\ge P_U P_V\). If \(v_0\) is the centre of a star with leaves \(v_1,\ldots,v_k\) and \(x_j=|\langle v_0,v_j\rangle|^2\), then
+\[
+ P_{\{0,\ldots,k\}}\ge (k+1)!\prod_{j=1}^k x_j+\prod_{j=1}^k(1-x_j)
+ \quad(k\ge1).
+\]
+\end{lem}
+\begin{proof}
+Give polynomials in complex coordinates the inner product for which \(z^\alpha\) are orthogonal of squared norm \(\alpha!\). The squared norm of a product of Gram linear forms is its permanent, by matching equal coordinates. Write \(M_f\) for multiplication by a homogeneous polynomial. Commuting its constant-coefficient adjoint through it by the product rule gives
+\[
+ M_f^*M_f=\sum_\alpha (\alpha!)^{-1}M_{\partial^\alpha f}M_{\partial^\alpha f}^*.
+\]
+The top derivatives contribute \(\|f\|^2 I\). Applying the inequality to the other product proves the block assertion. For the star, take \(v_0\) as the first coordinate. The parts of degree \(k+1\) and one in that coordinate are orthogonal. The first gives the factorial term, the second the permanent of the orthogonal projections of the leaves. Iterating the block inequality, before normalization if necessary, bounds this by their product of squared lengths from below.
+\end{proof}
+
+In particular \(P\ge 1+x_{ij}\) and \(P=1\) forces \(A=I\). Every nonidentity monomial is bounded by the largest squared modulus of a moved edge, since its motion is at least two. Thus \(B_g\le P-1\). This observation will control signed coefficient errors. In rank one with positive diagonal every monomial is \(D(A)\), so the inequality for a proper group is strict.
+
+\paragraph{Representations and restrictions.}
+The sum \(F_\rho=\sum_g m_g\rho(g)\) is Hermitian by \(m_{g^{-1}}=\overline{m_g}\). On a unit vector each coefficient of \(\rho(g)\) has modulus at most one. Thus the absolute bound implies the vector bound, whose normalized trace gives the character bound. The trivial character gives the principal sum. The convention \(\chi(g^{-1})\) gives the same family by duality. Absolute bounds pass to subgroups in the same action by summation. On \(A\oplus I\), only elements fixing the added points individually contribute. Their restrictions to the original points form the induced pointwise stabilizer. These two operations justify the reductions to a containing group or a point stabilizer. Section~\ref{sec:cycles} identifies the Cartesian, linear and affine actions in the large census. The corresponding small-degree embeddings are given with the matrix estimates and in Section~\ref{sec:census}.
+
+\paragraph{The first degree and the equality assertion.}
+In degrees one and two \(A_n\) is trivial. A transitive group on three letters contains the unique subgroup of order three. Primitivity on four letters makes the group transitive on the three partitions into pairs, since an intransitive action on three objects fixes one. Its order is divisible by both four and three, and the unique subgroup of index two in \(S_4\) is \(A_4\). The regular \(C_5\) supplies the first example.
+
+If a primitive group contains a transposition, the graph of its conjugates has invariant components and hence is connected. Its edge transpositions generate \(S_n\). To deduce equality from the weak assertion of Theorem A, write \(\Delta_G=P-\per_G\), \(A=B+tI\), \(0<t\le\lambda_{\min}(A)\). For \(U\subseteq[n]\) let \(G_U\) be the restriction to \(U\) of the pointwise stabilizer of its complement. Apply the weak assertion for the original \(G\) to \(B[U]\oplus I_{U^c}\). It gives \(\Delta_{G_U}(B[U])\ge0\). Expanding the diagonal terms and keeping the two-point sets yields
+\[
+ \Delta_G(A)=\sum_U t^{n-|U|}\Delta_{G_U}(B[U])
+       \ge t^{n-2}\sum_{i<j}|a_{ij}|^2 .
+\]
+Diagonal matrices give equality. On the singular boundary every estimate
+\(\per_G-D\le c(P-D)\) with \(c<1\) still gives strictness whenever the diagonal is positive and an off-diagonal entry is nonzero.
+
+\section{Cycle estimates and the primitive census}\label{sec:cycles}
+\begin{lem}[A path on three vertices]\label{path}
+Let the two consecutive edge moduli be \(r,s\), and put \(t=rs\). Then
+\[
+ P_3\ge h(t):=1+2t-t^2+(3t-1)_+^2 .
+\]
+The function \(u\mapsto\log h(e^u)\) is increasing and convex on \(u\le0\).
+\end{lem}
+\begin{proof}
+Change phases so the path correlations are nonnegative. The closing entry \(z\) satisfies \(|z-t|\le\sqrt{(1-r^2)(1-s^2)}\le1-t\), by orthogonal projection off the middle vector. Completing the square gives \(P_3=1+r^2+s^2-t^2+|z+t|^2\), and hence the assertion. The pieces of \(h\) are \(1+2t-t^2\) and \(2-4t+8t^2\), with equal derivatives at \(1/3\). The numerator of the second logarithmic derivative, after division by \(2t\), is \(1-2t-t^2\) below \(1/3\) and \(4(-1+8t-4t^2)\) above it. Both are positive on the respective intervals.
+\end{proof}
+
+We use \(h(t)\ge 4t\) (above \(1/3\) subtract and complete a square), \(P_3\ge6t^2\) by Lemma~\ref{block}, and \(h(t)\ge(1+t)^{3/2}\). For the last inequality use the Taylor upper bound \(1+3t/2+3t^2/8\). The excess of \(h\) is \(t(4-11t)/8\) below \(1/3\) and a positive quadratic with negative discriminant above it. On a triangle put \(q=B_c^{2/3}\). The determinant identity \(P_3=\det A+2\sum_e x_e\) and the expansion of \(P_3\) give \(P_3\ge\max(6q,1+3q-2q^{3/2})\), in particular \(P_3\ge1+2q\) and \(P_3\ge1+4B_c\). For the latter minimize the ratio of the excess to \(q^{3/2}\) on the two intervals cut at \(1/4\). The minima occur at \(1/4\) or 1.
+
+\begin{lem}[A square]\label{square}
+If \(b=|m_{(1234)}|\), then \(P_4\ge\max(1+8b,12b)\). In particular \(P_4\ge 1+(7+\sqrt{21})b/2\).
+\end{lem}
+\begin{proof}
+Take opposite pairs as columns of \(X,Y\) and set \(U=X^*X,V=Y^*Y,C=X^*Y,H=XX^*,K=YY^*\). Counting zero, one and two crossings gives
+\[
+ P_4=\per U\per V+\tr(UCVC^*)+|\per C|^2 .
+\]
+The middle term is \(\tr(H^2K^2)\ge\tr(HKHK)=\tr((CC^*)^2)\), since the difference is \(\|HK-KH\|_F^2/2\). Write \(s=\tr(HK)=\|C\|_F^2\ge4\sqrt b\). The last trace is at least \(s^2/2\), and \(s^2\le\tr H^2\tr K^2=4\per U\per V\). Since \(\per U\per V\ge1\), the two bounds follow.
+\end{proof}
+
+For a cycle of length \(l\) put \(t=B_c^{2/l}\). A pair on the cycle pays \(1+x_e\), and a consecutive triple pays \(h(\sqrt{x_ex_{e'}})\). Choose disjoint blocks and rotate the tiling. Taking geometric means and applying logarithmic convexity gives one factor \(1+t\) per pair and \(h(t)\) per triple. In particular a tiling by pairs and, for an odd cycle, one triple, gives
+\begin{equation}\label{motion}
+ P\ge(1+B_g^{2/m})^{m/2},\qquad
+ B_g\le u_m(P):=\min\{1,(P^{2/m}-1)^{m/2}\},
+\end{equation}
+where \(m\) is the number of moved points. Here Jensen across cycles uses weights proportional to their lengths. Convexity of \(P\mapsto(P^{1/a}-1)^a\) for \(a\ge1\), or differentiation in \(t\) of \(((1+t)^a-1)/t^a\), gives \(P-1\ge(2^{m/2}-1)B_g\).
+
+\begin{prop}[Cycle index test]\label{cycindex}
+Suppose \(P_c\ge1+(\beta_l-1)B_c\) on every cycle of length \(l\ge2\). Omitting fixed points, put
+\[
+ T(G)=\sum_{g\ne1}\left(\prod_{c\text{ cycle of }g}\beta_{|c|}-1\right)^{-1}.
+\]
+Then \(\sum_{g\ne1}B_g\le T(G)(P-1)\).
+\end{prop}
+\begin{proof}
+Multiply the block bounds. In each nonconstant term the product of the selected \(B_c\)'s is at least the product of all of them. Sum the resulting individual bounds.
+\end{proof}
+The file for the large census uses \(\beta_2=2,\ \beta_3=5,\ \beta_4=679/100<(9+\sqrt{21})/2\). For \(l=3j,3j+2,3j+1\), respectively, use
+\[
+ \Phi_l(t)=h(t)^j,\qquad h(t)^j(1+t),\qquad h(t)^{j-1}(1+t)^2 .
+\]
+For \(5\le l\le136\) divide \([0,1]\) in 400 equal pieces. On \([a,b]\) with \(a>0\), use \((\Phi_l(a)-1)/b^{l/2}\) as a lower bound on \((P_c-1)/B_c\). On the first piece use \(b^{1-l/2}\), since \(\Phi_l(t)\ge1+t\). Take the minimum, add one and take the larger of this and the downward-rounded \(2^{l/2}\) from \eqref{motion}. All square roots in a denominator are rounded upwards.
+
+\subsection{Fixed points and permutation models}
+Here are the shortcuts used before the finer cycle counts. The coarse exponent \(h_g=\sum_c\lfloor |c|/2\rfloor\) satisfies \(h_g\ge\lceil m/3\rceil\) and the resulting denominator is \(2^{h_g}-1\). Write \(o=|G|\), \(\mu\) for a lower bound on the motion, \(f_g=|\mathrm{Fix}(g)|\), and \(N_f=|\{g\ne1:f_g\ge f\}|\). Then \(N_0=o-1\), \(fN_f\le o-n\), and, if the rank is \(r\),
+\[
+ (f)_2N_f\le o(r-1)-(n)_2,\qquad
+ (f)_jN_f\le o-(n)_j\quad(3\le j\le\text{degree of transitivity}).
+\]
+Here \((x)_j=x(x-1)\cdots(x-j+1)\), and each bound is used for \(f\ge j\). These are orbit counts on ordered distinct tuples, with the identity contribution removed. If \(w_f=(2^{\max(h_0,\lceil(n-f)/3\rceil)}-1)^{-1}\), where \(h_g\ge h_0\) for \(g\ne1\), summation by parts bounds \(T\) for this coarse test by \(\sum_{f=0}^{n-\mu}N_f(w_f-w_{f-1})\), \(w_{-1}=0\). The order test alone suffices when \(o\le 2^{\max(h_0,\lceil\mu/3\rceil)}\).
+
+In affine degree \(p^a\) a nonidentity affine map fixes at most a hyperplane. In characteristic two its odd cycles account for at most half the points if its order is even (take the involution power), and for odd order its nonfixed cycles have length at least three. More precisely an odd-order nonidentity linear part fixes a subspace of codimension at least two, so the number of odd cycles, fixed points included, is at most \(n/4+(3n/4)/3=n/2\). Thus \(h_g\ge n/4\). In the projective point action of dimension \(d\) over \(\F_q\) a nonscalar linear map fixes the union of its projective eigenspaces, of size at most \((q^{d-1}-1)/(q-1)+1\). For a semilinear element with nontrivial field part, if its fixed lines span the vector space, choose a vector-space basis on fixed lines and normalize the first nonzero coordinate of a projective point to one. In the chart where this is the first nonzero coordinate, each further nonzero coordinate satisfies \(x^\sigma=cx\), with at most \(q_0-1\) nonzero solutions for \(q_0=|\mathrm{Fix}(\sigma)|\). Summing the charts gives at most \((q_0^d-1)/(q_0-1)\). If the lines do not span, the hyperplane bound suffices. For \(q=2\) the action is the action on nonzero vectors. Adjoining the fixed zero in the affine argument gives \(h_g\ge(n+1)/4\).
+
+Outside the subset/product-action alternative, the small-minimal-degree theorem of Liebeck and Saxl gives \(\mu\ge n/3\) in this range \cite{ls,pwprim}. In the alternative \cite{maroti,pwprim}, \(A_m^r\le G\le S_m\wr S_r\) on tuples of \(k\)-subsets, with \(m\ge5,\ 1\le k<m/2\). Put \(d=\binom mk\). A base-group element moving a letter displaces at least \(2\binom{m-2}{k-1}d^{r-1}\) points (count subsets containing the letter but not its image, and their inverse counterparts). A nonidentity coordinate permutation fixes at most \(d^{r-1}\) points. Testing all possibilities with \(d^r=n\) and \(|A_m|^r\mid o\mid |S_m|^r r!\) therefore supplies a conservative lower bound, without inferring an embedding from divisibility.
+
+For an actual \(k\)-subset action, the permutations of letter cycle type \(\lambda\) have multiplicity \(m!/\prod_j j^{a_j}a_j!\), with \(a_j\) parts of size \(j\). Apply one representative to the subsets. For pairs a letter permutation moving \(j\) letters fixes at most \(\binom{m-j}2+\lfloor j/2\rfloor\) pairs. In a product action the catalogue specifies a Cartesian decomposition permuted by \(G\). Identifying each coordinate alphabet with \([m]\) embeds \(G\) in \(S_m^r\rtimes S_r\) by the component bijections and their permutation. In particular the rows of type \(4c\) with two factors really embed in \(S_m\wr S_2\) on the grid. In the base group an \(a\)-cycle and a \(b\)-cycle give \(\gcd(a,b)\) cycles of length \(\mathrm{lcm}(a,b)\). In the swapping coset every element has type \((x,y)\mapsto(\pi(y),x)\), up to conjugacy, with \(m!\) choices for each product \(\pi\). These formulas also justify the coarse fixed-tuple and odd-cycle counts by multiplying fixed-coordinate counts, or counting just odd cycle pairs.
+
+The seven matrix rows use the following actions, indexed by their library identifiers \((n,i)\).
+\[
+\begin{array}{c|l@{\qquad}c|l}
+ (63,6)&\GL_6(2)\text{ on nonzero vectors}&(64,41)&\AGL(6,2)\\
+ (127,13)&\GL_7(2)\text{ on nonzero vectors}&(128,3)&\AGL(7,2)\\
+ (81,109)&\AGL(4,3)&(81,110)&\ASL(4,3)\le\AGL(4,3)\\
+ (121,49)&\PSL_5(3)\text{ on projective points}&&
+\end{array}
+\]
+The affine rows use the maps \(x\mapsto Lx+b\), with \(\det L=1\) in the special group. In the binary rows scalars are trivial and every invertible matrix has determinant one. The projective row acts on lines. The kernel in \(\SL_5(3)\) consists of its scalar matrices. These are the point models of the identified library actions \cite{gap}. Equivalently the two projective dual actions give conjugate permutation groups under the contragredient automorphism.
+
+\begin{prop}\label{large}
+Absolute dominance holds in the 2,845 non-giant primitive actions of degrees \(33\) through \(531\), and in the 36 additional actions listed by their cycle histograms in degrees \(18\) through \(32\).
+\end{prop}
+\begin{proof}
+The successive tests of the preceding paragraphs dispose of 2,402 actions by order, 228 by fixed-point moments, 26 by subset support, 24 by subset indices and 49 by product indices. For the remaining 116 apply Proposition~\ref{cycindex} to 77 direct histograms, six subset histograms, 26 grid restrictions (\(m=7,8,9,10,11\)), and the seven matrix rows above. A histogram gives an integer multiplicity for each multiset of nontrivial cycle lengths. Multiplying this multiplicity by the reciprocal in Proposition~\ref{cycindex} and adding gives in all 116 rows \(T<941/1000\). The 36 smaller direct histograms give \(T<978/1000\). The largest values occur at \((36,16)\) and \((18,1)\), respectively. Section~\ref{sec:census} describes the input and arithmetic. Each comparison is homogeneous in \(P-1\), so the strict bounds in these last two lists also give strictness on the positive-diagonal, nondiagonal cone.
+\end{proof}
+
+\section{Bases, frames and the distribution of row overlaps}\label{sec:engines}
+Let \(r_{ij}=|a_{ij}|\). A base is a set whose pointwise stabilizer is trivial. The following result separates a condition on the action from a condition on its Gram matrix. Its group hypothesis on the exponent is essential.
+
+\begin{thm}[Powered-overlap capacity]\label{capacity}
+Write \(W_p=(r_{ij}^p)\) and \(\percap(W)=\inf_{z>0}\prod_i (Wz)_i/z_i\). If \(G\) is transitive with a base of size \(b\), then
+\[
+ \sum_g B_g\le \percap(W_p)^{1/p}\quad (0<p\le n/b).
+\]
+For every complex correlation matrix of order at most \(32\),
+\(\percap(W_p)^{1/p}\le P\) for \(p\ge14/3\). In particular both bounds hold at \(14/3\), or at \(16/3\), whenever the respective exponent is at most \(n/b\).
+\end{thm}
+
+\begin{proof}[Proof of the group assertion]
+Take \(p=n/b\), and replace \(r_{ij}\) by \(r_{ij}(z_j/z_i)^{1/p}\). The factors cancel on a permutation. Every point belongs to a fraction \(1/p\) of the translates of a base. Thus its full monomial is the geometric mean of the \(p\)-powered monomials restricted to those translates. By H\"older the sum is at most the geometric mean of the restricted sums. Each restriction identifies \(g\), so summing over all maps on its domain bounds that sum by a product of row sums. This gives the asserted capacity after taking the infimum. Substituting \(z_i=y_i^p\) makes each factor an unnormalized row \(\ell_p\) norm divided by \(y_i\). Hence the powered capacity is decreasing in \(p\).
+\end{proof}
+
+\subsection{A triangular frame and the capacity estimate}
+Put \(c_j=1-(j+1)^{-1/j}\). In every ordering there exist \(0<u_i\le1\) with
+\begin{equation}\label{triang}
+ \prod_i u_i^{-1}\le P,\qquad u_i+\sum_{j<i}c_{n-j}x_{ij}u_j\le1 .
+\end{equation}
+To see this, remove a Gram vector of squared length \(d\), in the first coordinate direction. On the part of degree \(h\) in that coordinate, multiplication by its form multiplies the squared norm by \(d(1+h)\). With \(r\) factors left, \(1+h\ge(r+1)^{h/r}\). We may therefore stretch that coordinate by \((r+1)^{1/(2r)}\) and collect \(d\). Starting with metric \(M_1=I\), the update is
+\[
+ M_{j+1}=M_j+((r+1)^{1/r}-1)\frac{M_jv_jv_j^*M_j}{v_j^*M_jv_j},\qquad r=n-j.
+\]
+Put \(u_j=(v_j^*M_jv_j)^{-1}\). The inverse update gives \(M_i^{-1}=I-\sum_{j<i}c_{n-j}u_jv_jv_j^*\). Cauchy--Schwarz gives \(u_i\le v_i^*M_i^{-1}v_i\), proving \eqref{triang}.
+
+For entrywise nonnegative symmetric \(W\) with diagonal one define
+\[
+ \mathcal D(W)=\min_{v>0}\bigg(\sum_{ij}W_{ij}v_iv_j-n-2\sum_i\log v_i\bigg).
+\]
+Coercivity in \(\log v_i\) follows from the diagonal terms. At a minimum \(v_i(Wv)_i=1\), so \(v_i\le1\) and \(S_{ij}=v_iW_{ij}v_j\) is doubly stochastic. Rowwise weighted AM--GM gives \(\percap(S)=1\), attained at \(\mathbf1\), so \(\mathcal D(W)=\log\percap(W)\).
+
+\begin{proof}[Proof of the matrix assertion of Theorem~\ref{capacity}]
+By monotonicity it suffices to take \(p=14/3,\ q=p/2\) and \(W_{ij}=x_{ij}^q\). First suppose every off-diagonal \(x=x_{ij}\le11/25\). In \eqref{triang} write \(a_j=c_{n-j}x_{ij}u_j\). The inequalities
+\[
+ u_i^{-q}-u_i^q\ge2q\log(1/u_i)
+ \ge2q\sum_{j<i}(a_j+a_j^2/2),\qquad u_j^2\ge u_j^q
+\]
+give, after multiplication by \(u_i^q\) and summation,
+\[
+ \sum_i u_i^{2q}+2q\sum_{j<i}c_{n-j}x_{ij}(1+c_{n-j}x_{ij}/2)(u_i u_j)^q\le n .
+\]
+Take termwise geometric means over all orders, indexing the nondiagonal terms by unordered pairs. Their sum is at most the arithmetic mean of the sums. The earlier endpoint has \(r\) later points with probability \(r/\binom n2\). With \(v_i\) the geometric mean of \(u_i^q\), the coefficient of \(2x_{ij}v_iv_j\) is at least \(q C_n(1+c_{n-1}x_{ij}/2)\), where
+\(C_n=(\prod_{r<n}c_r^r)^{1/\binom n2}\).
+The \(c_r\) decrease, \(C_{32}>141/1000,\ c_{31}>1/10\), and
+\(x^{q-1}\le q(141/1000)(1+x/20)\) through \(11/25\). The last ratio is increasing, so only its endpoint is tested. Thus \(\sum W_{ij}v_iv_j\le n\) and \(-2\sum\log v_i\le p\log P\). This proves the small-overlap case.
+
+Induct on \(n\), with \(n=0,1\) immediate. Put \(s=\max_i\sum_{j\ne i} W_{ij}\), choose \(t>0\) with \(t^2+st=1\), and write
+\[
+ f=1-t^2-2\log t,\quad g=2t-t^2,\quad L=e^{f/p},\quad
+ \eta=g/q,\quad H(x)=x e^{\eta x^q}.
+\]
+For a nonempty block \(B\) let \(a_B=\sum_{i\ne j\in B}W_{ij}\) (ordered pairs). Extend the minimizing vector on its complement by \(t\) on \(B\). The internal terms cost \(t^2a_B\), the two crossing terms at most \(2t(|B|s-a_B)\). Consequently
+\begin{equation}\label{remove}
+ \mathcal D(W)-\mathcal D(W_{B^c})\le |B|f-ga_B .
+\end{equation}
+If \(p\log P_B\) covers this cost, the induction and Lemma~\ref{block} finish the proof. Otherwise every block satisfies \(P_B e^{g a_B/p}<L^{|B|}\). A pair gives \((1+x)e^{\eta x^q}<L^2\). Let \(M\le1\) be an upper bound for all such \(x\). In a heaviest row sort the off-diagonal entries \(x_1\ge\cdots\), and pad with zeros to length 31. The star inequality gives
+\begin{equation}\label{prefix}
+ \prod_{j=1}^kH(x_j)\le
+ \frac{L^{k+1}}{(k+1)!+(1/M-1)^k}.
+\end{equation}
+Indeed \(\prod(1-x_j)\ge(1/M-1)^k\prod x_j\). The rebate includes both orientations of each star edge. The triple bound \(P_3\ge4\sqrt{x_1x_2}\) gives \(4m e^{2\eta m^q}\le L^3\), where \(H(m)^2=H(x_1)H(x_2)\), since the map \(\log H(x)\mapsto x^q\) is increasing and convex, as its inverse is \(w\mapsto q^{-1}\log w+\eta w\). An upper bound \(m_0\) for \(m\) consequently adds the prefix bounds \(H(m_0)^k\) for all \(k\ge2\).
+
+For completeness there is one further constraint used on narrow intervals. For the first \(k\ge3\) leaves let \(\bar x\) be their mean and \(b=(k\bar x-1)/(k-1)\). Phase the leaves to make their central overlaps positive. Projecting \(\sum_j\sqrt{x_j}v_j\) on the centre shows that the mean off-diagonal weighted real leaf overlap is at least \(\bar x b\). Its squared mean and Cauchy--Schwarz, using the mean of \(x_ix_j\) on distinct leaves at most \(\bar x^2\), bound the mean squared leaf overlap below by \(b_+^2\) if \(b>0\). Averaging the triple permanent now gives
+\[
+ 1+2\bar x+2\bar x b+b_+^2
+ \le L^3\{1-(1-e^{-2\eta})\bar x^q\}.
+\]
+Here the upper bound uses the secant of \(e^{-\eta z}\) on \([0,2]\) and the mean of \(x_i^q+x_j^q\). The left side increases with \(\bar x\). If \(g(q-1)M^q\le1\), \(\log H\) is concave on \((0,M]\). The resulting bound \(\bar x\le a\) gives another prefix bound \(H(a)^k\).
+
+We describe the finite comparison that excludes a heaviest row satisfying all these conditions. If \(U_k\) are its prefix bounds, take the least concave majorant of \((k,\log U_k)\), \(U_0=1\). On a segment \([a,b]\), \(d=b-a\), let \(y\) solve
+\[
+                  (y e^{gy})^{3d}=(U_b/U_a)^7 .
+\]
+Then \(s\le\sum d y\). Indeed the slopes dominate the sorted \(\log H(x_i)\) in all prefix sums. This implies dominance of \(\sum(z_i-c)_+\) for every \(c\), by maximizing over prefixes. Increasing convex functions inherit the inequality by piecewise linear interpolation, including the inverse just used. Zeros follow by limits. On each subinterval \([l,r]\subset[1/32,1]\), use \(g(l)\) throughout (also in \(H\)), an upper bound for \(L(l)\), and the lower bound \(1/r-r\) for \(s\). Each interval in \nolinkurl{cert_capacity_p14_3.py} gives either \(M\le11/25\) or \(\sum d y<1/r-r\). The cover is obtained by bisection, adding the averaged triple bound from depth nine, and verifying termination before depth 21. Hull tests are cross powers of rationals. Inverting the segment equation uses bisection and a Taylor enclosure of the exponential through degree 15 on \([0,2]\), whose omitted tail is at most \(17\cdot2^{16}/(15\cdot16!)\). All root and exponential enclosures are directed. Since \(s\le31\), the positive root of \(t^2+st=1\) is greater than \(1/32\), so this interval covers every possible \(t\). This proves the induction.
+\end{proof}
+
+The independent check at \(p=16/3\) uses the same removal inequality. Here take \(q=8/3,\ L=\max_B P_B^{1/|B|}\). The sorted row has prefix product at most \(d_k=\min(c^k,R^{k+1}/(k+1)!)\), \(d_0=1,\ R\ge L,\ c\le1\) an upper bound for its entries. The concavity of \(\log d_k\) and the preceding prefix argument give \(s\le\sum_{k=1}^{31}(d_k/d_{k-1})^q\). For any \(0<t\le1\) the per-vertex removal cost before rebate is \(C(t,s)=t^2+2ts-1-2\log t\). Remove a maximizing block if \(C(t,s)\le p\log L\). Up to \(L=21/20\), \(t=1\) works since \(2s\le62(L^2-1)^q\le p\log L\). For \(L\ge5\) use \(t=1/31,s=31\). Between these endpoints \nolinkurl{cert_capacity_p16_3.py} checks intervals of width \(1/1000\), taking \(c=\min(1,R^2-1)\). In \([1.36,1.52]\) an edge \(x\ge9/10\) permits removal of its pair at \(t=1/2\), with per-vertex rebate at least \((2t-t^2)(9/10)^3\) and \(P_B\ge19/10\). Otherwise also impose \(c\le9/10\) there. These are separate rational certificates for the two exponents.
+
+\subsection{Entropy for the projective line over eleven}
+For \(\PGL_2(11)\) a triple is a base, but \(12/3<14/3\). The following use of \eqref{triang} retains the information that two fractional linear transformations agree in at most two positions. Put \(S=\sum_{g\ne1}B_g>0\), \(\nu_g=B_g/S\), \(H=-\sum\nu_g\log\nu_g\), \(q_{ij}=\Pr_\nu(g(i)=j)\), \(m=\sum_{i\ne j}q_{ij}\), and \(h=-\sum_{i\ne j}q_{ij}\log q_{ij}\). The matrix \(q\) is symmetric by inversion. For \(0<t\le1\),
+\begin{equation}\label{frameentropy}
+ \log P\ge t\left(\log S-H+\tfrac12h+
+           \tfrac m2\log\frac{4C_n}{t\sqrt e}\right).
+\end{equation}
+Indeed give a below-diagonal entry \(K_{ij}=c_{n-j}x_{ij}\) of \eqref{triang} weight \(\alpha_{ij}=tq_{ij}\) and fill the diagonal of each column to one, with \(K_{ii}=1\). If \(r_i\) is the row mass, the row log-sum inequality gives
+\[
+ -\sum_j\log u_j\ge\sum_{ij}\alpha_{ij}\log K_{ij}
+               +\sum_i r_i\log r_i-\sum_{ij}\alpha_{ij}\log\alpha_{ij}.
+\]
+Uniformly order the vertices. The edge contribution is \(t(\log S-H)+(tm/2)\log C_n\). The off-diagonal entropy is \(th/2-(tm/2)\log t\). At a vertex put \(s=t\sum_{j\ne i}q_{ij}\) and let \(a\) be the part coming from earlier vertices. With \(d=1-s\) the remaining term is \((d+2a)\log(d+2a)-(d+a)\log(d+a)\), convex in \(a\). Given uniform priority \(z\) of the vertex, \(\E a=zs\). The resulting integral divided by \(s\) is
+\[
+ \frac1{2s^2}\int_0^s [(1+y)\log(1+y)-(1-y)\log(1-y)]\,dy .
+\]
+The bracket is concave and vanishes at zero, so the quotient decreases to \(\log2-1/4\) at one. Summation proves \eqref{frameentropy}.
+
+Three images determine the transformation, giving \(4H\le\sum_i H(q_{i,\cdot})\) by subadditivity averaged over triples. The diagonal entropy is at most \(2\log6\), by concavity and \(12-m\le2\). Two independent elements sampled from \(\nu\) agree in at most two places unless identical, so \(\sum q_{ij}^2\le2+10\sum\nu_g^2\le2+10/S\). Jensen with weights \(q_{ij}/m\) off the diagonal gives \(h\ge m\log\max(1,m/(2+10/S))\). Use half of each lower bound on \(h\). Since \(m\ge10\) and \(4C_{12}/\sqrt e\ge3/5\), for \(Z=(3/5)\sqrt{\max(1,5S/(S+5))}\),
+\[
+                 P\ge\left\{\frac S{\sqrt6}(Z/t)^5\right\}^t
+                    \quad(0<t\le\min(1,Z)).
+\]
+To check the constant, the respective integer lower bounds for \(1000c_1,\ldots,1000c_{11}\) are
+\[
+ 500,\ 422,\ 369,\ 331,\ 301,\ 276,\ 256,\ 240,\ 225,\ 213,\ 202 .
+\]
+They give \(\prod_{r=1}^{11}(4c_r)^r\ge1\), and the exponential series gives \(\sqrt e<5/3\). If \(S\le1/8\), one element has \(B_g\ge S/1319\), so some \(x_{ij}\ge(S/1319)^{1/5}\ge S\). Above \(1/8\) use successive left endpoints
+\[
+ 1/8,\ 3/2,\ 2,\ 5/2,\ 3,\ 4,\ 5,\ 7,\ 10,\ 15,\ 24
+\]
+and respective \(t=1/5,1/4,1/4,1/3,1/3,1/3,2/5,1/2,3/5,3/4,1\). Freeze \(Z\) at each left endpoint. The maximum of \((1+S)^{1/t}/S\) occurs at an endpoint (at the left endpoint on the last ray). Integer powers clear the roots. The endpoint comparisons in \nolinkurl{cert_pgl211.py} give \(P\ge1+S\). The determinant square class on the projective line realizes \(\PSL_2(11)\) as the index-two subgroup.
+
+\subsection{Tilted Gaussian integrals}
+The next bounds compare a permanent with many row sums at once. Let \(S=\sum_i v_iv_i^*\) on \(\C^n\), \(d_i=v_i^*Sv_i\), and \(H_j=\sum_{a=1}^j1/a\) with \(H_0=0\). Set
+\[
+ F(d)=(1+1/d)\log(1+d),\qquad
+ C_n^*=\frac1n\log\frac{(2n-1)!}{(n-1)!}-H_{n-1}-2\log2.
+\]
+\begin{lem}\label{gauss}
+For \(f_n=F+C_n^*\) one has \(\log P\ge\sum_i f_n(d_i)\). Also for \(\bar d=(\prod_i d_i)^{1/n}\),
+\(\log P/n\ge F(\bar d)-79/50\).
+\end{lem}
+\begin{proof}
+For standard circular complex Gaussian \(Z\), the factorial moments give \(P=\E\prod_i|v_i^*Z|^2\). Set \(T=I+S\), change variables \(Z=T^{1/2}z\), and integrate the Gaussian radius. For uniform \(u\) on the complex unit sphere,
+\begin{equation}\label{angular}
+ P=\frac{(2n-1)!}{(n-1)!}\det T\,
+       \E\frac{\prod_i |v_i^*T^{1/2}u|^2}{(u^*Tu)^{2n}} .
+\end{equation}
+The squared coordinates of \(u\) are independent mean-one exponentials divided by their sum. Thus \(\E\log|w^*u|^2=\log\|w\|^2-H_{n-1}\). Jensen bounds the mean logarithm of the denominator by \(2n\log2\). Finally \(g(x)=\log(1+x)/x=\int_0^1(1+tx)^{-1}dt\) is convex, so \(\log\det T=\sum_i v_i^*g(S)v_i\ge\sum_i g(d_i)\). This proves the first assertion. Applying log Jensen directly under the tilted Gaussian gives instead \(\sum_i F(d_i)-n(1+\gamma)\), since the expected log density ratio is \(\log\det T-\tr S\), and the mean log of a unit exponential \(X\) is \(-\gamma\). Since \(X\ge256(1-e^{-X/256})\), its mean log is at least \(\log256-H_{256}>-29/50\) by integration. The derivative of \(F(e^s)\) is \(1-\log(1+e^s)/e^s\), positive and increasing. Jensen proves the second assertion.
+\end{proof}
+
+Two elementary consequences will be used repeatedly. The largest \(j\) off-diagonal entries of any row have product at most \(A_j=\min(1,P/(j+1)!)\) by the star bound. The prefix argument gives
+\[
+ b(P)=1+\sum_{j=1}^{n-1}A_j/A_{j-1}\ \ge d_i,\qquad A_0=1 .
+\]
+The function \(F(d)=1+\int_0^1\log(1+td)\,dt\) is concave. Its chord on \([1,b]\) yields
+\begin{equation}\label{Echord}
+ 2E\le n(b-1)\frac{\log P/n-f_n(1)}{F(b)-F(1)} .
+\end{equation}
+Further, for \(d+v>0,\ v\le3/2\), \(\log(d+v)\) is concave as a function of \(F(d)\), since
+\[
+ F'(d)+(d+v)F''(d)=\int_0^1\frac{t(1-vt)}{(1+td)^2}\,dt\ge0.
+\]
+The unweighted integral of the numerator is nonnegative, and the decreasing weight favours its positive part. Therefore geometric means of \(d_i+v\) are at most \(D+v\) if \(f_n(D)=\log P/n\), with the bound \(n+v\) available throughout.
+
+\subsection{Sampling the successive images of a base}\label{sub:chain}
+A base of length \(k\) gives \(\sum_gB_g^{2k/n}\le\bar d^k\), by the same H\"older argument as for capacity. For two-transitive groups let \(s_1,\ldots,s_k\) be the successive orbit lengths, \(\alpha_j=(s_j-1)/(n-1)\). For a nonnegative array \(w\) with row sums \(u_i\) there exist \(c_g\ge0\), \(\sum c_g=1\), with
+\begin{equation}\label{chain}
+ c_g\ge\prod_{i=1}^n\prod_{j=1}^k
+ \left(\frac{w_{i,g(i)}}{\alpha_j u_i+(1-\alpha_j)w_{i,g(i)}}\right)^{1/n}.
+\end{equation}
+Translate the ordered base uniformly by the group. Along a possible sequence of images, choose each new image with probability proportional to its weight among the available images. The probability of the resulting element, averaged over bases, is \(c_g\). For a prescribed \(g\), conditional on the current base point being \(i\), its possible images contain \(g(i)\). Each other column occurs with probability \(\alpha_j\), by transitivity of the point stabilizer on the remaining points. Log Jensen bounds the conditional logarithm of the denominator from above. AM--GM on path probabilities proves \eqref{chain}. Zero weights follow by a positive perturbation and compactness.
+
+Take \(w_{ii}=z\in(0,1]\), \(w_{ij}=x_{ij}\) otherwise. Write \(s=2k/n\). For motion \(m\) the numerator in \eqref{chain} is \(z^{k(n-m)/n}B_g^s\). Denote by \(H_m\) any upper bound for the denominator product times \(z^{-k(n-m)/n}\). Then \(c_g\ge B_g^s/H_m\). If ordinary elements have \(B_g\le b_m\), \(B_g\le T c_g\) holds for all of them with the single choice \(T=\max_m H_m b_m^{1-s}\). For an exceptional term of size at most \(u\), its remaining positive part is at most \(u(1-T/(H_m u^{1-s}))_+\). Summing uses the common probability mass only once.
+
+\paragraph{Pairs of involutions.}
+On superposing the transpositions of \(g,h\), components are paths, even cycles and doubled edges. Their edge-modulus product is \(\sqrt{B_gB_h}\) with multiplicities. A doubled or isolated edge gives a ratio at least 2. On a path, dropping edges between disjoint pairs and triples gives at least \(2^{\lfloor2v/3\rfloor}\) for \(v\) vertices. On a four-vertex path with successive moduli \(a,b,c\), the end pairs give \(4ac\) and the geometric mean of the two strong star bounds gives \(6ab^2c\). Hence the squared ratio is at least 24. Simple cycles are tiled and rotated as in Section~\ref{sec:cycles}. In addition to \(4t,6t^2\) one can use \(h(t)\ge(21/4)t^{3/2}\). Indeed on the second piece the minimum of the ratio is at \(t=(\sqrt{13}-1)/4\), and substitution gives the inequality. On the first piece \(4t\) suffices. A tile product \(K B_c^\theta\), \(\theta\le1\), gives \(P_c/B_c\ge K\). These rules compute a factor \(R_{gh}\) with \(P\ge R_{gh}\sqrt{B_gB_h}\). In particular an overlay factor at least \(K\) forbids both terms from exceeding \(P/K\).
+
+\paragraph{Single-list estimates.}
+The following parameters give the base length \(k\), minimum motion \(d\), and a bound \(e\) for the number of nonidentity monomials exceeding \(P/K\). Every such element is an involution. The four affine degree-sixteen labels refer to the census below.
+\[
+\begin{array}{lrrrr}
+ G\text{ and degree, or library identifier}&k&d&K&e\\ \midrule
+ O_7(2)\ (28)&6&12&768&1\\
+ \PG_2(16)\ (17)&4&12&256&1\\
+ \PG_3(4)\ (21)&5&14&384&1\\
+ M_{22}{:}2\ (22)&5&14&256&1\\
+ M_{23}\ (23)&6&16&1536&15\\
+ \PSL_2(11)\ (11)&3&8&64&1\\
+ (16,12),(16,17),(16,20)&4&12&470&1\\
+ (16,18)&4&8&192&1\\
+ \PGL_2(9), M_{10}\ (10)&3&8&48&1\\
+ \PSL_3(3)\ (13)&4&8&96&1\\
+ S_6\ (15)&4&8&192&1
+\end{array}
+\]
+For small permutation models the check consists of enumerating the group on its generators, collecting cycle lengths, and, for each involution class, testing the union with the other involutions. The classical groups in the first three entries act on odd quadratic forms polarizing to a fixed symplectic form on \(\F_2^6\), on \(\mathbb P^1(\F_{16})\) and on \(\mathbb P^2(\F_4)\), respectively. The affine and smaller groups use the given permutation generators. In the large Mathieu actions a list bound can instead be obtained on the extended binary Golay design as follows.
+
+The cyclic Golay generator has exponents \(11,9,7,6,5,1,0\). Extend its length-23 codewords by parity and take the 759 octads. Every five-set labels one octad. Given images of five points, its octad is prescribed. Enumerate the \(3!\) images of the other three octad points and the 16 choices for one outside point. For a fixed outside point, the collections of octad tetrads meeting an octad through it and a second outside point in four points distinguish the other 15 points. Thus every remaining image is forced and can be tested on the octads. This recovers the five-point stabilizer and verifies transitivity on ordered fives (it suffices to move one base point at a time under earlier stabilizers). Its order is 48. The 15 involutions fix that octad pointwise and act without fixed points outside. With the identity they form its pointwise stabilizer, whose order is at most 16 because an additional outside image determines all images. Thus this stabilizer is elementary abelian and regular on the complement. Every nonidentity element fixing at least seven points is an octad involution. Indeed a five-point stabilizer consists of the identity, its 15 involutions and 32 elements of order three, each with precisely six fixed points, by the same enumeration. The groups on 23 and 22 points are the one-point stabilizer and the setwise two-point stabilizer on their complements. For \(M_{22}{:}2\) a support union of size at least 15 costs \(2^8\). At size 14 the supports coincide and their product moves at least 14, so the even-cycle component test applies. For \(M_{23}\) a union of size at least 21 costs \(2^{11}\). At 20 there are at most four paths and two doubled edges. A simple cycle gains a factor at least \(3/2\) over \(2^{v/2}\), an even path of length at least six vertices gains at least two, and two odd paths together gain at least two. The outstanding configuration of four paths on four vertices is covered by the factor \(\sqrt{24}\) on each. Smaller unions share five fixed points on the 24 letters. Once a heavy involution is specified, all the others must therefore fix its octad, giving the stated list of at most 15.
+
+For clarity, in the geometric-mean calculation write \(a=1-2k/n\). If \(u\) bounds all terms, \(u_I\) the involutions, two upper bounds for the nonidentity sum are
+\begin{equation}\label{list}
+ (\bar d^k-1)u^a,\qquad (\bar d^k-1)\min(1,P/K)^a+e u_I .
+\end{equation}
+One may take \(u_I=u=u_d(P)\) by \eqref{motion}. For \(O_7(2),\PG_2(16),\PG_3(4),M_{22}{:}2\) and \(M_{23}\), the interval tests also work with the weaker \(u=\min(1,(P^{3/d}-1)^{d/2})\) for general elements. The bound follows by thinning a cyclic maximum matching to common density \(1/3\) and using Jensen. To bound \(\bar d\) use Lemma~\ref{gauss}, or average \(\log P\ge(\log2)\sum_{e\in M}x_e\) over a decomposition into \(n-1\) perfect matchings in even degree or \(n\) near-perfect matchings in odd degree \(n\) (rotate the usual round-robin pairing). For \(P\ge D_0^k\), \(F(D_0)-79/50>(k/n)\log D_0\) and \(1-\log(1+D_0)/D_0>k/n\) suffice, by convexity on log scale. Indeed if \(\bar d\le D_0\), base H\"older gives \(\sum_gB_g\le\bar d^k\le P\). For \(\bar d>D_0\) the value and slope comparisons imply \(n(F(\bar d)-79/50)\ge k\log\bar d\), giving the same conclusion. Use \(D_0=3\) for the first four actions, 4 for \(M_{23}\), and \(7/2\) for the five rows of the eleven- and sixteen-point calculation. The intervals below these cutoffs are checked using \eqref{list}, at an upper endpoint for the row and element bounds and a lower endpoint for \(P-1\). At \(P=1\) the matrix is \(I\). Close to one, concavity of \(P^{1/h}\) gives \(P^{1/h}-1\le(P-1)/h\), so a single power comparison covers the endpoint.
+
+For the two ten-point sharply three-transitive groups and the plane over \(\F_3\) use \eqref{chain} with successive lengths \((10,9,8)\) and \((13,12,9,4)\), respectively. The chain parameters are verified by successive stabilizers of an ordered base. For each motion the log denominator in \eqref{chain} is bounded by summing the fixed-row or moved-row functions
+\[
+ h_v(d)=\sum_j\log\{\alpha_j(d-1+z)+(1-\alpha_j)v\},
+ \qquad v=z\ \text{or}\ 1 .
+\]
+Subtract \(\lambda f_n(d)\), take the separate suprema over \(1\le d\le n\), then restore \(\lambda\log P\) in the sum over rows. The grid has spacing \(1/160\) and the slopes are \(0,1/2,\ldots,24\). The overlay allows at most one heavy term. On each interval use either \(1+\max_{m>0} H_m u_m^{1-s}\), the corresponding capped sum with one exceptional term, or \(\max_{m\ge0}H_m\), including motion zero in this last test. The first two bounds pay for the identity separately. The diagonal weights are \(z=1/2,1\). For \(S_6\) on pairs the base consists of four incident pairs forming a four-edge star on six letters. There are 15 elements of motion eight and the other 704 nonidentity elements move at least twelve points. With \(D\) obtained from \(f_{15}\), the two upper bounds for the full sum are \(1+15u_8+704u_{12}\) and \(1+u_8+D^4\min(u_8,P/192)^{7/15}\). The interval checks run from \(17/16\) to \(720\). The small-power bound and the group order cover the ends.
+
+For \(S_5\) on pairs the two involution types move six or eight points, with 10 and 15 elements. Fix a largest involution term of weight \(t\), and cap each other term of motion \(m\) by \(\min(t,u_m(P),P^2/(R^2t))\). The multiplicities for \(R=48,64,96\), distinguishing the motion of the other term, are
+\[
+ \begin{array}{c|cc}
+ \text{anchor motion}&m=6&m=8\\\midrule
+ 6&(3,6,0)&(9,6,0)\\
+ 8&(6,4,0)&(0,8,6)
+ \end{array}
+\]
+by enumeration on the ten pairs. The resulting sum is convex between the breakpoints \(u_m,P/R,P^2/(R^2u_m)\), so endpoints suffice. The four remaining classes have \((m,R,|C|)=(9,216,20),(9,144,20),(10,288,30),(10,144,24)\). Alternatively base H\"older with \(k=3\), \(z=1/2,1\) bounds their total by
+\[
+ \begin{gathered}
+ \min(u_9,P/144)^{2/5}z^{-3/10}\exp\!\left(\min_{\lambda=0,\ldots,31} L_\lambda\right),\\
+ L_\lambda=\lambda\log P/10+
+       \sup_{1\le d\le10}\{3\log(d-1+z)-\lambda f_{10}(d)\}.
+ \end{gathered}
+\]
+Distinct images of three suitable pairs determine a permutation. Every noninvolution fixes at most one pair. This proves the displayed bound by the row form of base H\"older and Lemma~\ref{gauss}. The two estimates combined cover \(17/16\le P\le120\). Equation~\eqref{motion} and \(|G|=120\) handle the ends.
+
+\subsection[The full affine group on sixteen points and M24]{The full affine group on sixteen points and \(M_{24}\)}
+For these groups the denominator in \eqref{chain} materially improves the independent-row estimate. The moved squared edge sum of any permutation is at most \(2\log_2 P\). Indeed \(1+x\ge2^x\) for a pair. On a triple with consecutive squared-edge sum \(y\), completing the square and the determinant give \(P_3\ge\max(1+y-y^2/4,2y)\ge2^{3y/4}\). On \([0,1]\) use \(1+3y/4\). On \([1,2]\) check the endpoints of the concave log difference. Rotating the pair/triple tiling gives coefficient \(1/2\) for each moved directed edge.
+
+On sixteen points the chain is \((16,15,14,12,8)\), by fixing \(0\) and linear basis vectors successively. With \(u=d-1+z\) and true entry \(w\), its log denominator is at most \(h(d,w)=5\log((4u+w)/5)\) by Jensen in \(\alpha\). For \(\lambda,\tau\ge0\) a valid upper bound for \(n\log H_m\) is
+\[
+\begin{split}
+ \lambda\log P+2\tau\log_2P-k(n-m)\log z
+ &+(n-m)\sup_d[h(d,z)-\lambda f_n(d)]\\
+ &+m\sup_{d,w}[h(d,w)-\lambda f_n(d)-\tau w].
+\end{split}
+\]
+Here \(1\le d\le n,\ 0\le w\le1\). The maximizing \(w\) is the clipped value \(5/\tau-4u\) for \(\tau>0\). For \(M_{24}\) take \(z=1,\tau=0\), use the actual seven denominator logs with \(w\le1\), and the chain \((24,23,22,21,20,16,3)\) from the octad construction. Supremum enclosures use a \(1/160\) mesh in \(d\), upper endpoints for the logs and lower endpoints for \(f_n\).
+
+The 210 affine elements of motion eight have the form \(x\mapsto x+\ell(x)v\) for a nonconstant affine binary functional whose linear part annihilates \(v\). The eight \(v\)-parallel edges are indexed by \(\F_2^3\). The four transpositions of one element comprise an affine plane of this quotient. For weights \(x_i\) on these eight edges and \(Q=\prod(1+x_i)\),
+\begin{equation}\label{planes}
+ \sum_{\pi\text{ plane}}\prod_{i\in\pi}x_i
+       \le (38/1000) Q^{7/10}\sum_i x_i .
+\end{equation}
+To verify the finite interpolation behind this inequality set \(\theta=7/10,\ y=x/(1+x)^\theta\). The complementary factor \((1+x)^{-\theta}\) is convex in \(y\), with derivative \(-\theta/(1+(1-\theta)x)\). Thus the left side divided by \(Q^\theta\) is separately convex and bounded by its multilinear chord on a grid of width \(1/16\) in \(x\). The interpolant of \(x\) in the \(y\) variable is at most \((17/16)^\theta x\), by the endpoint ratios \(x/y\). For the vertex test, sort each pair in a binary direction toward the side having zero in the highest differing bit. Planes containing whole pairs have unchanged total. The other planes select even-parity transversals of the four pairs. Their sum is half the sum of the product of pair sums and the product of oriented pair differences. Sorting thus increases the plane sum. Repeating decreases the weighted sum of the binary indices whenever entries move and gives sorted order. The grid check raises the comparison, including the interpolation factor, to the tenth power. Summing \eqref{planes} over directions now bounds the 210 terms by \((38/1000)P^{7/10}E\). Equation~\eqref{Echord} bounds \(E\).
+
+Among the remaining affine elements, fixed-point-free ones satisfy \(B_g\le P/256\), and noninvolutions with fixed points satisfy \(B_g\le P/576\) by their cycle types. The 840 motion-twelve involutions have linear nilpotent part with two blocks of size two after translating a fixed point to zero, hence form one class. At each threshold \(K\) join two of them if their overlay factor is below \(K\). A list of elements exceeding \(P/K\) is a clique. After fixing one vertex its size is at most one plus the number of colours in any proper colouring of its neighbours. The explicit greedy colouring is checked on this graph. Minimality is unnecessary. For the resulting sequence of list bounds, assign the corresponding caps to the sorted exceptional terms. Apply the excess formula following \eqref{chain} to these terms and to the plane sum. The latter is discounted using the individual cap \(u_8\).
+
+In \(M_{24}\) all motion-sixteen elements are octad involutions. Two distinct ones fixing the same octad act by different translations on its complement and overlay in four squares. Otherwise the support union has size at least 20, giving ratio at least \(2^{10}\). Thus at most one exceeds \(P/1024\). Other types have motion at least 18, so \(B_g\le P/512\) by \eqref{motion}. With \(H\) the uniform denominator bound, \(u=u_{16}(P)\), and
+\(b=\max(\min(u,P/1024),\min(u_{18}(P),P/512))\),
+use the least of \(1+u+Hb^{5/12},\ 1+Hu^{5/12},\ H\).
+For both groups the dyadic interval comparisons in \nolinkurl{cert_chain_deg15_16_24.py} run from \(17/16\) to \(5^k\). For \(P\ge5^k\) the crossing and derivative comparison with \(k\log d/n\) at \(d=5\) gives base dominance. The small interval follows from the minimum motion, the group order and \eqref{motion}. The subgroup \(2^4{:}S_6\) acts in the same affine space, and the stabilizer of zero acts on the other 15 vectors as \(\GL_4(2)\cong A_8\). Adjoining \([1]\) proves the latter restriction.
+
+\subsection[A half moment for M11 on twelve points]{A half moment for \(M_{11}\) on twelve points}
+In this action the 165 involutions each have four transpositions. Among their \(165\binom42=990\) unordered pairs of transpositions there is no repetition, by enumeration in the twelve-point model. AM--GM on the six pair products of one involution gives
+\begin{equation}\label{halfmoment}
+ \sum_{g\ {\rm involution}}\sqrt{B_g}
+ \le \frac16\sum_{e<f,\ e\cap f=\varnothing}x_ex_f
+ \le \frac5{72}E^2 .
+\end{equation}
+For the last step maximize the disjoint-edge sum at fixed total mass. Two intersecting positive-weight edges can be merged onto either one, choosing the greater linear coefficient. The remaining support is a matching of size at most six. The pair sum there is at most \(5E^2/12\).
+
+Here \(k=4\), the chain is \((12,11,10,6)\), and the exponent of \(B_g\) in its charge is \(2/3\). Write \(L_\alpha(d)=\alpha(d-1+z)+1-\alpha\). The logarithm of the true denominator for a row is at most \(\log L_\alpha(d_i)-(1-\alpha)(1-w_{i,g(i)})/L_\alpha(b)\) by the tangent bound. Use \eqref{Echord}, the moved-edge bound, concavity in \(F\) and \(e^{-J}\le(1+J)^{-1}\). This gives
+\[
+ H_m=z^{-k(12-m)/12}\frac{\prod_\alpha L_\alpha(D)}{1+J_m},
+ \qquad J_m=\frac{12-(12-m)z-\min(m,2\log_2 P)}{12}
+                    \sum_\alpha\frac{1-\alpha}{L_\alpha(b)}.
+\]
+Here \(b=b(P)\) and \(D\) is obtained from \(f_{12}\). Every shift in \(L_\alpha\) satisfies the \(3/2\) condition. For noninvolutions of motions \(9,10,11,12\), respectively, intersect the motion bounds with
+\[
+ (P/216)^{3/2},\quad
+ \min\!\left(P/144,\left[(\sqrt{1+\sqrt P}-1)/2\right]^5\right),
+ \quad P/288,\quad P/576 .
+\]
+The first is three triangles. For two pentagons the rotated path triple and pair give \(P\ge16 B_g^{2/5}(1+B_g^{1/5})^2\). The other constants are the tiled cycle ratios. Distinct involutions have overlay factor at least 64. With these noninvolution caps \(b_m\), take \(T\ge\max_m H_m b_m^{1/3}\). If \(v\) caps the involutions still being charged, set \(U=\sqrt v(1-T/(H_8v^{1/3}))_+\). Then \(y\le (T/H_8)y^{2/3}+U\sqrt y\) on \(0\le y\le v\), since after division by \(\sqrt y\) the difference is convex in \(\sqrt y\). Thus \(1+T+5UE^2/72\) bounds the full sum, with a possible additional \(u_8\) if one heavy term was removed and \(v=\min(u_8,P/64)\). The test uses the least allowed \(T\) and its maximum with \(H_8 v^{1/3}\), for \(z=1/5,3/10,2/5,1/2,7/10,1\). On \(17/16\le P\le7920\) the outward upper bound divided by the left endpoint is below \(0.947\) on every cell. For \(P-1\le1/16\), \(7919((P-1)/4)^4<P-1\) away from one. The upper ray follows from the group order.
+
+\subsection{Forest contractions on the projective lines of orders seven and eight}
+Two ways of replacing an absolute monomial by a linear functional of real monomial averages are useful here. For the first, split the moved arcs of \(g\) into two forests of vertex-disjoint paths. For a path \(v_0,\ldots,v_l\), now denoting its indices by \(v_j\), choose one edge to contract, orienting it from its even vertex \(a\) to its odd vertex \(b\). Use the scalar \(a_{ba}\) and assign the other \(l-1\) vectors in order to slots indexed \(j=1,\ldots,l-1\), using vertex \(v_{j-1}\) before or at the cut and \(v_{j+1}\) after the cut (cut after vertex \(i\), with the first choice for \(j\le i\)). Put even vectors in the original space and odd vectors in the conjugate space. The slots have fixed parity independent of the cut. The inner product with the unit tensor of the internal vertices \(v_j\), in the corresponding slot spaces, is independent of the cut because every path edge contributes its correlation with the odd vertex first. Tensor over paths. The resulting Gram matrix has permutation monomials for its entries, obtained by joining the two contracted edges and matching the remaining slots. Its projection on the distinguished unit tensor has constant coordinate of modulus the product of path-edge moduli.
+
+Realize the two forest families in orthogonal spaces off these two distinguished lines and identify the lines with a suitable phase. The cross inner product is then \(B_g\). A different phase realizes \(m_g\). This proves positivity of the joined Gram matrix for the specified cross entry even when some paths have length one. Conjugation by the group and averaging with inversion preserves its real positive quadratic forms. Additional exchange matrices are squared norms as in Section~\ref{sec:signed}. They permit summation over the bijections of the free slots (symmetrization) or a fixed ordered matching of those slots. A free complementary block supplies its permanent, a specified involution monomial, or its diagonal product, each nonnegative. Products of disjoint principal polynomials as defined in Section~\ref{sub:atoms} and the block inequalities give the remaining rows.
+
+For the projective line over \(\F_7\), enumerate \(x\mapsto x+1,\ 3x,\ 1/x\), with the usual convention at infinity. The 336 elements give \(\PGL_2(7)\), whose even half is \(\PSL_2(7)\) (diagonal determinant square class, or count both sets). In the real orbit coordinates \(y_O\) of Section~\ref{sec:signed}, add coordinates for the mean absolute monomial on the relevant noninvolutive group orbits. Let \(a\cdot y=\sum_{g\ne1}B_g,\ b\cdot y=P-1\) in these enlarged coordinates. The 59 rows \(r\) comprise 26 forest and eight exchange quadratic forms, eleven central polynomials, nine two-block and three four-block products, and one each of the permanent and determinant block inequalities. A positive rational multiplier for each is supplied with its defining data. Compute
+\[
+ \epsilon=a-\alpha b+\sum_r\lambda_r r,\qquad \epsilon_{\{1\}}=0,\qquad
+ \alpha+\|\epsilon\|_1<998/1000 .
+\]
+Each remaining coordinate has modulus at most \(P-1\), by Section~\ref{sec:basics}. Hence \(a\cdot y\le(\alpha+\|\epsilon\|_1)(P-1)\).
+
+Over \(\F_8\) one obtains all 504 elements of \(\PSL_2(8)\) from translation by one, multiplication by a primitive element and inversion. For each group class up to inversion the rational data give a distribution on subforests consisting of edges and paths of length two. The probability of selecting edge \(e\) is at most half its multiplicity among the moved arcs. Since \(x_e\le1\), AM--GM bounds \(B_g\) by the mean selected product of the \(x_e\). For a two-edge path \(u,v,w\) replace that product by
+\[
+ x_{uv}x_{vw}\le
+ \tfrac14(x_{uv}+x_{vw}+2\Re(a_{uv}a_{vw}a_{wu})).
+\]
+Indeed project \(a_{vu}v_w+a_{vw}v_u\) on \(v_v\), here writing \(v_i\) for the Gram vector. Factors on disjoint paths multiply, yielding explicit permutation coefficients. Denote the resulting upper vector by \(a'\). After averaging and subtracting 27 nonnegative central rows from \(\alpha b-a'\), let the residual be \(r\). Involutive coordinates are nonnegative. The rational comparison is
+\[
+ \alpha+\sum_{\text{involutive }O}(-r_O)_+
+              +\sum_{\text{other }O}|r_O|<709/1000 .
+\]
+Here the identity coefficient is zero. This proves the absolute bound and strictness away from the diagonal in all three actions of this subsection. The two rational arrays give upper coefficients before aggregation, so the checks also test the edge-selection marginals and the subgroup class counts.
+
+\section{Matching sums and small sharply transitive actions}
+\subsection{Nonnegative block polynomials}\label{sub:atoms}
+Write \(S_j=\sum_{|M|=j}\prod_{e\in M}x_e\), summing over matchings. A symmetric-group conjugacy class is indexed below by its cycle shape with fixed points omitted. Averaging a monomial over that class gives one real coordinate. A polynomial on a uniformly labeled principal block is specified by its total coefficient at each such average. Averaging products on disjoint labeled blocks concatenates the shapes. We describe the nonnegative polynomials used in Sections~\ref{sec:engines}--\ref{sec:signed}.
+
+On a block of size \(d\), \(I,D,M_j\) denote one, the Gram determinant, and the average matching product of size \(j\), respectively. In this list \(D\) denotes a block determinant. Elsewhere \(D(A)\) denotes the diagonal product. On a cut of sizes \(a,d-a\), \(F\) is the product of the two determinants minus the determinant of the whole block. For positive definite blocks \(U,V\), the Schur complement of \(U\) is between zero and \(V\), and hence has determinant at most \(\det V\). Continuity proves \(F\ge0\) also on the boundary. \(L\) is the block permanent minus the product of the two permanents.
+
+The sector \(W_{d,a,j}\) is the sum of permutations with \(j\) images crossing from the first part into the second, averaged over the cut. For \(V_{d,a,j}\) weight by \((-1)^j\operatorname{sgn}(\pi)\). Both sectors are nonnegative. Indeed for \(K=S_a\times S_{d-a}\), all these permutations form the double coset \(K\omega K\) of a product of \(j\) cross transpositions. Average the product Gram tensor over \(K\), using on both sides either symmetrization or alternation. The projected tensor is \(u\otimes v\). Its expectation against the swap of the \(j\) slots is \(\tr(R_uR_v)\ge0\), where \(R_u,R_v\) are the reduced positive operators on those slots. This identity follows by expanding over orthonormal bases on the unexchanged slots. Expanding the projections gives constant multiplicity on the double coset and, with alternation, sign \((-1)^j\operatorname{sgn}(\pi)\). In particular \(L\) is a sum of the positive-crossing symmetric sectors.
+
+Finally let \(S_{d,r}^{\rm sp}\) be the linear combination of \(e_j(\lambda)/\binom dj\), \(j=0,2,\ldots,d\), taking value \(\ind_{h=r}\) when \(h\) eigenvalues are \(d/h\) and the rest zero. At these nodes the coefficient entries are \(\binom hj(d/h)^j/\binom dj\). The rational interpolation systems used below are nonsingular by elimination. The normalized elementary functions are averages of principal determinants. A symmetric multiaffine polynomial on the nonnegative trace-\(d\) simplex attains its minimum at such a node. Choose a minimizer maximizing the sum of squares. For two unequal positive coordinates with fixed sum the polynomial is affine in their product. The product can increase or decrease, so its coefficient must vanish. Moving one coordinate to zero increases the sum of squares. This proves nonnegativity of the interpolants and their disjoint products.
+
+\subsection{Ten points}
+For every correlation matrix of order at most ten, padding by ones if necessary,
+\begin{equation}\label{matchten}
+ \begin{gathered}
+ P\ge 1+S_1/3+\beta\bigl(S_2+\tfrac25 S_3+\tfrac4{25}S_4+\tfrac8{125}S_5\bigr),\\
+ \beta=\frac{831557480427092194434133541929}{4858060996026113242984034355000}.
+ \end{gathered}
+\end{equation}
+In particular \(\beta>17117/100000>1/6\). Here is a reproducible coefficient proof. Use the 41 nonidentity shapes of ten as rows. One column is the weighted sum of the four matching classes in parentheses, the others are the 40 block products specified by the matching basis in \nolinkurl{cert_pgammal29_s6.py}. For a determinant use class size times sign. For \(S_{d,r}^{\rm sp}\) interpolate the principal determinants as above. Take the coordinate vector of \(P-1-S_1/3\) as right side. Rational elimination gives nonnegative coordinates and the displayed coordinate for the matching column. Multiplication back into all 42 shapes, including the identity, gives equality of coefficients. All the other columns are nonnegative on Gram matrices by the preceding subsection, proving \eqref{matchten}.
+
+The action \(G=\PG_2(9)\) requires some of the distribution of these matchings within the symmetric-group classes. We give the additional coefficient argument to specify exactly what \eqref{matchten} contributes. Enumerate the projective linear transformations over \(\F_9\) and both field automorphisms. For a conjugacy class joined with its inverse let \(g\) be a representative, \(m\) its motion and \(o_e\) the multiplicity of edge \(e\) in its moved arcs. For \(P\le48\) let \(s\) be the outward upper bound for \(B_g^{1/m}\) obtained from \eqref{motion}, the triangle bound and cycle tilings. In a tiling one can use \(2r\) on a pair, \(4t\) or \(6t^2\) on a triple, and \(12B_c\) on a square. For a common exponent \(v\) select on each cycle the best constant with exponent at most \(v\). Multiply and invert. This gives the class caps in the certificate.
+
+On the edges of \(g\) take the supplied distribution \(\pi\) on matchings \(M\) (including singleton edges). Put \(p_e=\Pr(e\in M)\), \(u=\max_e 2p_e/o_e\) and \(\bar u=2\E_\pi|M|/m\). The rational comparisons give \(0\le\bar u\le u\le1,\ 0\le m(u-\bar u)\le1\). Then
+\begin{equation}\label{routing}
+ B_g\le [1+(s^{-1}-1)m(u-\bar u)]\
+       \E_\pi\left[s^{m-2|M|}\prod_{e\in M}x_e\right].
+\end{equation}
+Indeed the geometric mean inside is \(s^{m(1-\bar u)}\prod_e x_e^{p_e}\ge s^{m(1-\bar u)} B_g^u\). Use \(B_g^{1-u}\le s^{m(1-u)}\) and the chord bound \(s^{-a}\le1+(s^{-1}-1)a\) for \(0\le a\le1\). Zero monomials follow directly. The probabilities are given by masses on circular selection patterns, spread uniformly among the matching realizations of each pattern, with a \(10^{-10}\) singleton component of probabilities \(o_e/m\).
+
+Multiply \eqref{routing} by its class size and its positive tabulated total mass, then average over conjugacy. Begin with \(P-1\), subtract the listed nonnegative central rows and disjoint local rows \(\prod_{e\in I}x_e\prod_{e\in J}(1-x_e)\), and subtract the matching costs just computed, orbit by orbit. On nondiagonal nonmatching shapes debit the absolute residual. On matching orbits debit only a deficit. Each coordinate is bounded in modulus by \(P-1\). The sum of debits is \(\delta<1/1000\). Division of the least class mass by \(1+\delta\) gives a factor exceeding \(9/8\). Thus
+\begin{equation}\label{lowten}
+             \sum_{g\ne1} B_g\le (8/9)(P-1)\qquad (1\le P\le48).
+\end{equation}
+
+For the upper range take the chain \((10,9,8,2)\), \(z=1\), write \(H(d)=\prod_j(1+\alpha_j(d-1))\), \(v_j=1/\alpha_j-1\). Equation~\eqref{chain} gives \(\sum_g B_g\le\prod_i H(d_i)^{1/10}\). Although the last shift is large, \(\log H\) is jointly concave as a function of \(F\). In fact
+one obtains \(\sum_j(3/2-v_j)/(d+v_j)^2\ge0\) on \([1,10]\) by the following estimate. Multiply by \((d+v_*)^2\) for the largest \(v_*<3/2\). Lower-bound the positive ratios by one and the adverse ones by their values at ten. This rational comparison gives \(-(\log H)''/(\log H)'\ge1/(d+3/2)\ge-F''/F'\). Choose \(F(D)=\sum_iF(d_i)/10\). The bounds are \(H(D)\) for the full sum from above and \(10 f_{10}(D)\) for \(\log P\) from below. At \(d_*=71/20\) the latter exceeds \(\log H(d_*)\) and the inequality persists because \(10dF'(d)>4\ge d(\log H)'(d)\) for \(d\ge3\). Hence the bound holds whenever \(P\ge H(d_*)=47951057/1080000<48\). This and \eqref{lowten} cover the axis. The degree-ten \(S_6\) acts on unordered complementary triples of six letters. The certificate finds the images of its adjacent transpositions among the thirty involutions of type \(2^3\) in \(G\), propagates a bijection on the ten points, and tests conjugation of all 720 permutations into \(G\). This establishes its absolute bound.
+
+\subsection[M11 in its sharply four-transitive action]{\(M_{11}\) in its sharply four-transitive action}
+We give the direct argument, in addition to the consequence of the \(M_{12}\) theorem obtained by fixing a point. The issue on eleven points is that a few large row sums can make a bound using only the total edge mass quite wasteful.
+
+\paragraph{Matching information.}
+Write \(p_k\) for the mean \(P_U\) over \(k\)-sets, \(t_k=p_{k+1}-p_k\). In the polynomial norm let \(L_i\) multiply by the \(i\)-th form and \(\partial_i=L_i^*\). For \(w=\prod_{h\in U}L_h1\) the first difference is \(\|\partial_i w\|^2\). Commuting \([\partial_i,L_j]=a_{ij}\) twice gives the mixed second difference
+\[
+ x_{ij}P_U+2\Re(a_{ij}\langle\partial_iw,\partial_jw\rangle)
+                         +\|\partial_i\partial_jw\|^2 .
+\]
+The cross term summed over all ordered pairs, including diagonals, is the squared norm of \(\sum_{i\notin U}v_i\otimes\partial_iw\). For \(k>0\) this is at least \((\sum_{i\notin U}\|\partial_i w\|^2)^2/(kP_U)\), by testing against the full gradient tensor of \(w\), of squared norm \(kP_U\). Consequently, putting \(N=n-k\), averaging over \(U\) and unordered pairs outside it gives
+\begin{equation}\label{fockrec}
+ t_{k+1}\ge A_k+(1-2/(N-1))t_k+
+             \frac{2N}{(N-1)kP}\,t_k^2,\qquad
+ A_k=\E_{U,i,j}[x_{ij}P_U] .
+\end{equation}
+Here the last term is omitted when \(k=0\), and \(P_U\le P\). Dropping the square, \(A_k\ge E/\binom n2\) and induction give \(t_k\ge (E/\binom n2) k(n-1-k)/(n-2)\) through \(k=n-2\). The last increment is nonnegative. Summation gives \(E\le3(P-1)\).
+
+For explicit higher coefficients start with \(P_2=1+S_1,\ P_3\ge1+2S_1/3,\ P_4\ge1+(S_1+S_2)/3\). The triple follows from the determinant and \(|m_{(123)}|\le(S_1/3)^{3/2}\), splitting at \(S_1=3/4\). The square follows by averaging the three pair partitions. If \(P_U\ge\sum_r c(k,r)S_r(U)\), the coefficient of \(S_r\) in \(A_k\) is bounded below by
+\[
+ c(k,r-1)\frac{r\binom{k}{2r-2}}{\binom n2\binom{n-2}{2r-2}},
+\]
+by choosing the distinguished edge of the matching. Iterate \eqref{fockrec} without its square through \(k=n-3\). At six points mix the resulting coefficients in ratio \(31:1\) with the perfect-matching bound \((1,1/5,1/15,1/15)\). This gives in degree eleven, starting at \(S_1\),
+\[
+ (c(11,r))_{r=1}^4=\left(\frac13,\frac{1433}{35640},\frac{34}{10395},\frac{73}{415800}\right).
+\]
+The quadratic term of \eqref{fockrec} sharpens the upper bound on \(E\). For a proposed energy lower bound \(e\) the additional matching estimates are
+\[
+ S_2\ge\bigl((1+1/\tbinom n2)e^2-2(b-1)e\bigr)_+/2,\qquad
+ S_r\ge S_{r-1}(e-2(r-1)(b-1))_+/r.
+\]
+The first follows from the identity \(2S_2=E^2-\sum_i(d_i-1)^2+\sum_e x_e^2\) and monotonicity where its bound is positive. The second extends a matching by an unused edge. On a cell \(P\le p\), minimize the linear-plus-quadratic expression in \(t_k\) in \eqref{fockrec} on the ray above its known lower bound, including the last step with negative linear coefficient. If the resulting lower bound for \(P\) exceeds \(p\), discard \(e\) and larger energies.
+
+For upper bounds on \(S_r\), merge intersecting positive edges as in \eqref{halfmoment}. The objective \(S_r\) is affine in their split. On a matching of at most \(h=\lfloor n/2\rfloor\) edges, smoothing gives \(S_r\le\binom hr(E/h)^r\). Also \(S_r\le(p-1)/c(n,r)\) when this coefficient is positive. For \(r=2\) take in addition \(((1-4/n)E^2+E)/2\) from the preceding identity and \(\sum x_e^2\le E\). The intersection of \(S_2\le wE^2\), \(w=(h-1)/(2h)\), with \(E/3+c(n,2)S_2\le p-1\) gives the bound \(w e_*^2\) at the positive crossing. These inequalities explain all the matching bounds used below.
+
+\paragraph{Separating the eight largest rows.}
+Here is the radial estimate used to bound row profiles, including its dependence on the number \(c\) of Gaussian copies. Write \(Q_j=\tr(S-I)^j\) and let \(c=1,2,4\). Define
+\begin{align*}
+ C_{n,c}&=\frac1n\log\frac{((c+1)n-1)!}{(cn-1)!}-\log c
+          -(H_{cn-1}-H_{c-1})-(c+1)\log(1+1/c),\\
+ a_{n,c}&=\{2(c+1)(cn+1)[1+4(n-1)/(3(c+1)(cn+2))]\}^{-1},\\
+ \phi_c(d)&=(1+c/d)\log(1+d/c)+C_{n,c}+a_{n,c}(d-1).
+\end{align*}
+Then \(\sum_i\phi_c(d_i)\le\log P\). Indeed take \(c\) independent Gaussian vectors and in factor \(i\) average their squared overlaps with \(v_i\). Expanding the product gives an average of products of principal permanents, bounded by \(P\) by Lemma~\ref{block}. Tilt the integral in dimension \(cn\) by \(I+(S\otimes I_c)/c\). The density of the squared projection on \(c\) coordinates is beta with parameters \(c,cn-c\), whose mean logarithm is \(H_{c-1}-H_{cn-1}\) by integrating its density. The determinant contributes \(\sum_i(c/d_i)\log(1+d_i/c)\) by spectral Jensen. For the angular correction let \(Y=u^*((S-I)\otimes I_c)u/(c+1)\). The simplex moment formula gives
+\[
+ \E Y=0,\quad \E Y^2=\frac{cQ_2}{(c+1)^2cn(cn+1)},\qquad
+ \frac{\E Y^3}{\E Y^2}=\frac{2Q_3}{(c+1)(cn+2)Q_2}.
+\]
+The identity \(y-\log(1+y)=y^2\int_0^1 t/(1+ty)\,dt\), with Jensen first for \(2t\,dt\), then for the law weighted by \(Y^2\), gives at least \(a_{n,c}Q_2\) after multiplication by \((c+1)n\), since \(Q_3\le(n-1)Q_2\). Moreover \(Q_2=\sum_i(d_i-1)\). This proves the estimate, including \(Q_2=0\) by continuity.
+
+Put \(s_i=d_i-1\), choose \(\psi(s)=\phi_1(1+s)-\phi_1(1)\), and sort the \(s_i\) in decreasing order. The upper endpoint \(p\) gives total allowance \(K=\log p-n\phi_1(1)\). Split the sum of the first eight \(\psi(s_i)\) into intervals \([L,U]\) covering \([0,K]\). The remaining allowance is at most \(\min(K-L,3U/8)\). In either part an average allowance \(w\) gives a bound \(\psi^{-1}(w)\) for the geometric mean of the corresponding row masses. More generally it bounds the geometric mean of \(s_i+z'\) by \(\psi^{-1}(w)+z'\) for the shifts in the chain. This follows from concavity of \(\log(d+v)\) in \(\phi_c(d)\), because replacing \(F\) by \((1+c/d)\log(1+d/c)=F(d/c)\) in the integral test allows \(v\le3c/2\), and the added positive linear term helps. For any \(r\) rows use the least inverse bound from \(c=1,2,4\), from \(2E/r\), and from \(b-1\). For the profile bound the top \(r\) have allowance at most \(U\) if \(r\le8\), and at most \(\min(K,rU/8)\) otherwise. Denote the resulting off-diagonal geometric-mean bound by \(D_r\). To bound the arithmetic sum as well, subdivide the possible eighth mass into twelve intervals \([l,h']\) up to \(\psi^{-1}(U/8)\). On the upper eight use the lower chord of \(\psi\) on \([l,b-1]\), on the other three the lower chord on \([0,h']\). Add their upper bounds for the row sums and maximize over intervals. This proves the energy and row bounds at every profile endpoint.
+
+\paragraph{Counting consecutive images.}
+Fix a cycle type \(t\) of motion \(m\), with \(N_t\) elements. Its longest cycles have length \(l\) and contain \(M\) vertices altogether. Let \(q\) be the geometric mean of their squared directed edge weights, and bound it in bins \([q_0,q_1]\). The full cap \(v\) on \(B_g\) is obtained from \eqref{motion}, the rotated disjoint tilings, and the shorter-cycle factors using the remaining permanent after the lower bound at \(q_0\). For a four-cycle one may use
+\[
+ P_4\ge\max(12q^2,1+4q/(1+2q)).
+\]
+For \(q\le1/2\), the single-crossing quadratic form in the proof of Lemma~\ref{square} is at least \(4q(1-u)(1-v')\), where \(u,v'\) are the moduli within the opposite pairs. Add \(1+u^2+{v'}^2\) and minimize in \(u+v'\), using \(u^2+{v'}^2+4quv'\ge(1/2+q)(u+v')^2\). Above \(1/2\) use \(12q^2\). Repeated four-cycles use the log-convex bounds \(1+11q/5,\ 12q^2\), splitting the preceding comparison at \(9/22\). One further cap partitions each cycle into consecutive chunks of size five and one remainder. The star projection on the middle point of each chunk yields
+\[
+ P\ge\left(\prod_{\rm chunks}|C|!\right) B_g^2(2B_g-1)_+^2.
+\]
+Indeed the direct-neighbour moduli have product at least \(B_g\). A distance-two overlap is at least \((2ab-1)_+\) for its two edges. These two-edge paths to distance-two vertices are disjoint in edges. Multiply, using \((2a-1)(2b-1)\ge2ab-1\) when both factors are positive.
+
+Call a probability or nonnegative measure of total mass at most one a charge. A cell uses the following charges. Their lower bounds per element are divided by \(B_g\) when forming the final coefficients.
+\begin{enumerate}
+\item Use \eqref{chain} with \(k=4\), \(z=1/8,1/4,3/8,1/2,3/4,1\). Remove the identity probability and renormalize. With \(\alpha=(s_j-1)/10\), the upper denominator is \(\prod_j[\alpha(D_{11}+z)+1-\alpha]\), with the log-tangent factor \(1/(1+J_m)\) as in degree twelve. One may substitute the separate geometric means for eight and three rows. Alternatively AM--GM bounds the denominator by \(\prod_j[\alpha(2E/11+z)+(1-\alpha)\bar w]\), where \(\bar w=((11-m)z+\min(m,2\log_2 p))/11\). For the identity the same calculation uses true entry \(z\), giving a lower charge \(z^k/\prod_j(\alpha D_{11}+z)\). These expressions include the numerator \(z^{k(11-m)/11}B_g^{2k/11}\) for each nonidentity element.
+\item Guess \(f=0\) or 1 fixed points as a uniform set and choose a uniform remaining starting point. Follow a longest cycle without revisiting vertices, sampling each next image proportionally to \(x_{ij}\). For an open path of \(r=k-f\) steps require \(l>k-f\). For a closed path with \(l=k-f\) sample \(r=k-f-1\) edges and prescribe the return to the start. The \(k\) prescribed images determine at most one element by sharp transitivity. Averaging over the \(M\) starts gives mass at least
+\[
+ \frac{\binom{11-m}{f}M}{\binom{11}{f}(11-f)}
+       \frac{q_0^r}{D_M(D_M-q_0)^{r-1}} .
+\]
+The numerator product has geometric mean \(q^r\). After the first step exclude the preceding edge. The geometric mean of the available row sums is at most \(D_M-q\), by superadditivity of the geometric mean (H\"older). Zero denominators with positive numerator exclude the bin.
+\item For a fixed type start an ordered edge with probability \(x_{ij}/(2E)\) and follow \(r=\min(k-1,l-1)\) edges without replacement. Each possible ordered path occurs in \(N_t M/(11)_{r+1}\) elements, by transitivity and counting starts. Split equally among completions. Its mass at \(g\) is at least
+\[
+ \frac{(10)_r}{N_t}\frac{q_0^r}{(2E/11)(D_M-q_0)^{r-1}} .
+\]
+\item For each type, \(\sum_{g\in t} B_g^{4/m}\le N_t S_2/(3\binom{11}4)\). To prove this, match the \(m\) moved arcs to another copy so the paired edges are disjoint. Each occurrence excludes at most itself and its two neighbours, hence Hall's condition holds. Apply AM--GM to the paired products and average over conjugates. Four-transitivity distributes disjoint pairs uniformly. For the 165 involutions the four edges identify the element, so also \(\sum_{g\in t}\sqrt{B_g}\le\sqrt{165 S_4}\) by Cauchy--Schwarz. Divide the relevant power of \(B_g\) by its sum bound to get a charge. This is the direct four-edge involution bound.
+\end{enumerate}
+For the involution type we use the overlay threshold 48. On a four-vertex path with successive moduli \(a,b,c\), the ratio to \(abc\) is at least \(4/b\) from the two end pairs. It is also at least \(h(b)/b\). Indeed, assume \(a\ge c\) by reversal and apply \(P\ge h(ab)\) and the fact that \(h(t)/t^2\) decreases on \((0,1]\), directly on both pieces of Lemma~\ref{path}. The first ratio suffices for \(b\le13/16\). Above \(13/16\), the second ratio is \(2/b-4+8b\), which is increasing there. Both endpoint ratios exceed \(49/10\). The squared factor 24 from Section~\ref{sub:chain} gives the same threshold. For one fixed involution, the squared overlay bounds for the other 164, with their multiplicities, are \(2304\) (24), \(4096\) (72), \(9216\) (12) and \(16384\) (56). These follow by counting path and cycle components of the two sets of transpositions. Thus at most one term can exceed \(P/48\). Removing it costs at most \(u_8\), after which \(v\le p/48\). In a bin with \(B_g\le v\) use \(B_g^\sigma/B_g\ge v^{\sigma-1}\) for \(\sigma\le1\). The certificate rounds each charge per unit \(B_g\) down in units \(2^{-24}\). For each type and bin it checks that a nonnegative combination of these rounded coefficients is at least one. Its weights in millionths have total at most \(P_{\rm left}-1\) after allowing for any removed term. Summing over elements proves the desired bound. There are 109 consecutive closed permanent intervals from \(17/16\) to 743 and 1,051 row-profile cells. For \(P-1\le1/16\) use \eqref{motion} on the ordinary elements and \(S_4\le\binom54(3(P-1)/5)^4\) for the involutions. On the upper ray use the four chain factors evaluated at \(d=6\). With \(H(d)=\prod(1+\alpha(d-1))\), each log factor is concave in \(\phi_1\), \(11\phi_1(6)\ge\log H(6)\) and \(11(1-\log7/6)>4\). Thus \(\sum B_g\le P\) whenever \(P\ge H(6)\). Since \(H(6)<743\), the upper ray overlaps the finite cover.
+
+\section{The Mathieu group on twelve points}\label{sec:m12}
+\begin{thm}\label{m12}
+For the twelve-point action of \(M_{12}\),
+\begin{equation}\label{mathieuineq}
+                         \sum_{g\in M_{12}} B_g\le P .
+\end{equation}
+For a correlation matrix equality holds exactly at the identity.
+\end{thm}
+
+An absolute four-cycle monomial is the square root of a product of four squared edge weights. Splitting those four edges into two paths or into two matchings produces quite different upper bounds. The matchings already occur in the permanent. The paths keep information about which rows share large entries. We couple both descriptions by indexing edge products under \(M_{12}\), and use the row variance to convert that information into a lower bound for the permanent.
+
+\paragraph{The action and its edge sets.}
+On \(\{1,\ldots,12\}\) take the six generators
+\[
+\begin{aligned}
+ \sigma_1&=(1\,2\,3)(4\,5\,6)(7\,8\,9),&\qquad \sigma_2&=(2\,4\,3\,7)(5\,6\,9\,8),\\
+ \sigma_3&=(2\,9\,3\,5)(4\,6\,7\,8),&\qquad \sigma_4&=(1\,10)(4\,7)(5\,6)(8\,9),\\
+ \sigma_5&=(4\,8)(5\,9)(6\,7)(10\,11),&\qquad \sigma_6&=(4\,7)(5\,8)(6\,9)(11\,12).
+\end{aligned}
+\]
+Closing the identity under these six permutations gives \(95\,040=(12)_5\) elements with distinct images of the first five points. Their orbits on six-sets have sizes 132 and 792. Each five-set lies in one block of the smaller orbit, which is closed under complementation. This is the Steiner system \(S(5,6,12)\). Of the \(6!\) permutations fixing a chosen hexad pointwise, only the identity preserves its blocks. An automorphism fixing five points fixes the sixth point of their hexad. This identifies the group with the full Mathieu action on this design.
+
+Write \(X_M=\prod_{e\in M}x_e\) for a simple edge set, \(U_O=\sum_{M\in O}X_M,\ n_O=|O|\) for its orbit, and \(b_C=\sum_{g\in C}B_g\) for each of the 14 nonidentity conjugacy classes. In a representative \(g\), forget the orientation of its moved arcs, retaining multiplicity two on transpositions. Split these into two nonempty simple sets \(M,N\), each of size at most six. A doubled edge belongs to both. If \(M\in O,N\in O'\), weighted AM--GM, followed by uniform conjugation, gives for \(q>0\)
+\begin{equation}\label{split}
+             b_C\le\frac{|C|}{2}
+             \left(q\,\frac{U_O}{n_O}+q^{-1}\frac{U_{O'}}{n_{O'}}\right).
+\end{equation}
+Indeed \(B_g=\sqrt{X_M X_N}\). Enumerating nonempty subsets of at most six distinct edges of the class representatives gives 384 orbits of unions of paths and cycles. The enumeration can be performed on cosets as follows. Order the vertices along each component, including the isolated vertices. Left multiplication by the unique group element taking the first five labels to a specified ordered five normalizes a labeling. There are \(7!=5040\) normalized labelings. Right multiplication by graph automorphisms acts on them followed by renormalization. Path reversals, cycle dihedral groups, and permutations of identical components generate all the automorphisms. If a component shape has an orbit of \(t\) normalized labelings, its labeled edge-set orbit has size \(95040t/|\operatorname{Aut}(M)|\), by counting ordinary labelings before dividing out graph automorphisms.
+
+Let \(d_{OO'}\) count deletions of one edge from a fixed member of \(O'\) giving a member of \(O\). Each such deletion gives \(U_{O'}/n_{O'}\le U_O/n_O\). In a closed energy interval \([l,u]\), for \(k=|M|\) and \(q\ge0\),
+\begin{equation}\label{extend}
+       \sum_{O'}d_{OO'} U_{O'}+((k+1)q-u)U_O\le n_O q^{k+1}.
+\end{equation}
+Expand \(EU_O\) by adjoining an edge to each \(M\). Distinct new edges give the first sum, with missing orbits contributing nonnegatively. Old edges contribute at least \(kX_M^{1+1/k}\ge(k+1)qX_M-q^{k+1}\) by AM--GM and the tangent at \(q^k\). This proves \eqref{extend} without an independence assumption on the edges.
+
+\paragraph{Second moments.}
+Let \(h_\sigma\) be the sum of \(m_p\) over the full symmetric-group class of a nonidentity shape \(\sigma\), of size \(c_\sigma\). Inversion makes \(h_\sigma\) real. There are 76 such shapes and \(P=1+\sum_\sigma h_\sigma\). In particular \(h_{(2^j)}=S_j\). Matching orbits in the 384 sets exhaust each \(S_j\), as checked by their cardinalities. There is one orbit of the 660 unordered adjacent edge pairs, with sum \(W\). Write \(T_2=\sum_e x_e^2,\ s_i=d_i-1,\ S=\sum_i v_iv_i^*\). Then
+\[
+ E^2=T_2+2S_2+2W,\qquad \sum_i s_i^2=2T_2+2W .
+\]
+We have \(E^2/66\le T_2\le E\), and \(E^2/3\le\sum s_i^2\le2E+3h_{(3)}\). For the upper bound use Cauchy--Schwarz in \(v_i\) and sum \(v_i^*(S-I)^2v_i\). The sum is \(\tr S(S-I)^2\), as stated, since \(\tr(A-I)^2=2E\) and each oriented triangle occurs three times in \(\tr(A-I)^3\). These are all the second-moment rows. In particular \(2S_2+3h_{(3)}\ge(67/66)E^2-2E\). Also put
+\[
+ \mu=1+E/6,\qquad V=\sum_i(d_i-\mu)^2=5E^2/3-4S_2-2W .
+\]
+The principal-block rows comprise the uniformly labeled disjoint products of the eight kinds \(I,D,M,L,F,W_{d,a,j},V_{d,a,j},S^{\rm sp}_{d,r}\) proved nonnegative in Section~\ref{sub:atoms}. For each permutation shape, count the \(a\)-sets meeting their image in \(a-j\) places to obtain its sector coefficient. Determinants, matching coefficients and interpolation give the other rows. Dividing total coefficients by class sizes gives coefficients on the sums \(h_\sigma\).
+
+\paragraph{A lower bound with the row variance.}
+For \(E>0,\ R\ge\lambda_{\max}(S-I)\) we have
+\begin{equation}\label{radmath}
+ \log P\ge C_0+\sum_i F(d_i)+\frac{2E}{52(1+R/21)},\qquad
+ C_0=\log(23!/11!)-12H_{11}-24\log2 .
+\end{equation}
+To keep the angular correction in \eqref{angular}, set \(Y=u^*(S-I)u/2\). The simplex formula
+\(\E\prod_i|u_i|^{2a_i}=11!\prod_i a_i!/(11+\sum a_i)!\) gives
+\[
+ \E Y=0,\qquad \E Y^2=Q_2/(4\cdot12\cdot13),\qquad
+ \E Y^3/\E Y^2=Q_3/(14Q_2).
+\]
+The two Jensen inequalities in the proof for multiple Gaussian copies now give
+\(24\E[Y-\log(1+Y)]\ge Q_2/[52(1+Q_3/(21Q_2))]\).
+Use \(Q_2=2E,\ Q_3/Q_2\le R\) to get \eqref{radmath}. One may take \(R=11\), or \(R=\sqrt{11E/6}\), by Cauchy--Schwarz on the other eleven eigenvalues of the traceless matrix \(S-I\).
+
+For \(a=1+l/6>1\) put
+\[
+ \beta=\frac{F(a)-F(1)-(a-1)F'(a)}{(a-1)^2}.
+\]
+Then \(\sum F(d_i)\ge12F(\mu)-\beta V\). Indeed \(F''\le0\) is increasing by its integral formula. The integral Taylor remainder for a point \(d_i\ge1\) about \(\mu\ge a\), divided by \((d_i-\mu)^2\), is bounded below by \(\int_0^1(1-t)F''((1-t)a+t)\,dt=-\beta\). The linear terms cancel. Interpolate \(F(\mu)\) by its lower chord in the cell, substitute \(R=\sqrt{11u/6}\), and bound \(E^2\) in the negative variance term by \((l+u)E-lu\). This produces a lower bound on \(\log P\) affine in \(E,S_2,W\). The tangent \(P\ge p(1+\log P-\log p)\) gives a linear inequality for each selected positive integer \(p\). Elsewhere a lower bound on \(E^2\) is its tangent at the cell midpoint.
+
+\paragraph{The middle interval.}
+The endpoints used are
+\[
+\begin{gathered}
+ 1/4,\ 1,\ 3,\ 5,\ 7,\ 9,\ 11,\ 12,\ 25/2,\ 13,\ 53/4,\ 27/2,\ 55/4,\\
+ 14,\ 57/4,\ 29/2,\ 15,\ 31/2,\ 16,\ 17,\ 37/2,\ 20,\ 24,\ 30,\ 38,\ 49 .
+\end{gathered}
+\]
+For each adjacent pair let \(v=(h_\sigma,U_O,b_C)\) and let \(c\cdot v=\sum b_C-\sum h_\sigma\). The rational array in \nolinkurl{cert_m12.py} specifies 8,402 positive numerators across the 25 cells with denominator \(10^{13}\). Each index specifies one of the energy, matching-equality, second-moment, split, deletion, extension, block-polynomial or radial rows just derived. Divide the central rows by their largest absolute coefficient. Write them all in the form \(r_j\cdot v\le t_j\), with \(\lambda_j\) the tabulated multiplier and \(z=c-\sum_j\lambda_j r_j\). The exact comparison on each cell is
+\[
+ \sum_j\lambda_j t_j+\sum_i\max(z_i L_i,z_i H_i)<-1/16 .
+\]
+Here \([L_i,H_i]\) is \([-c_\sigma,c_\sigma]\) for a signed class sum and \([0,H_i]\) with its respective cardinality for a matching, edge orbit or absolute class sum. This upper bound pays for every residual coefficient, of either sign. For reproducibility, logarithms are reduced to \([1,2]\) and computed from \(2\sum_{j=0}^{32}z^{2j+1}/(2j+1)\), \(z=(x-1)/(x+1)\), with tail at most \(2z^{67}/(67(1-z^2))\) and outward rounding to a \(2^{-75}\) grid. Square roots use integer enclosures. The largest rational upper bound lies strictly between \(-99/1000\) and \(-98/1000\). Thus the full sum, including the identity, is strictly below \(P\) throughout this interval.
+
+\paragraph{The two ends.}
+If \(g\) moves \(m\) points and has \(j\) transpositions, weighted AM--GM on the distinct edges gives \(B_g\le2^j(E/m)^{m/2}\), since the exponents of the \(x_e\) are one or one half. Every nonidentity element moves at least eight points. For \(0<E\le1/4\) summing the 14 class sizes gives
+\[
+ \frac{\sum_{g\ne1}B_g}{E}
+ \le4\sum_C |C|\,2^{j_C}(4m_C)^{-\lfloor m_C/2\rfloor}
+ =\frac{41762419977108353}{865612276531200000}<\frac1{11}.
+\]
+On a perfect matching the product of pair permanents is at least one plus its edge mass. Averaging gives \(P\ge1+E/11\). For \(49\le E\le66\) use the chord of \(F\) on \([1,12]\) in \eqref{radmath} with \(R=11\). Its lower bound is increasing in \(E\), and at 49 it exceeds \(\log 95040\), by the same rational logarithm enclosures. Each \(B_g\le1\). At \(E=0\) equality holds. This completes the proof of Theorem~\ref{m12}.
+
+\paragraph{The transposition spectrum.}
+A related calculation describes the information retained by the ordinary transposition average. On the 5,040 cosets of \(M_{12}\) let \(T=\sum_{i<j}(ij)\). The six eigenvalues and respective multiplicities are
+\[
+ \begin{array}{c|rrrrrr}
+ \lambda&66&24&6&-6&-24&-66\\\midrule
+ \text{multiplicity}&1&132&2387&2387&132&1 .
+ \end{array}
+\]
+Indeed apply \(\prod_{\lambda}(T-\lambda I)\) to the identity coset, using the 66 transposition neighbours of each normalized labeling. The integer vector is zero. Centrality and transitivity give annihilation on all cosets. For \(0\le j<6\), \(5040(T^j)_{11}=\tr(T^j)\), giving the multiplicities by the Vandermonde system. Equivalently the symmetric-group constituents are \((12),(6,6),(6,2,2,2),(4,4,4)\) and their transposes, each once, by averaging the characters on the enumerated classes. Thus the largest normalized eigenvalue on nonconstants is \(24/66=4/11\). The proof of \eqref{mathieuineq} uses the finer edge-product orbits.
+
+\section{Signed identities in degrees eight and nine}\label{sec:signed}
+\begin{thm}\label{signed}
+On the affine space \(\F_2^3\) and the projective line \(\mathbb P^1(\F_8)\), respectively, every Hermitian positive semidefinite matrix satisfies
+\[
+ 8\per_{\ASL(3,2)}(A)\le7P(A)+D(A),\qquad
+ 4\per_{\PG_2(8)}(A)\le3P(A)+D(A).
+\]
+\end{thm}
+These inequalities give uniform coefficients \(7/8\) and \(3/4\) for the nonidentity principal sum relative to \(P-D\). We prove polynomial identities with positive coefficients in a basis of nonnegative forms. The squared norms retain the phases. On three points, for instance, the norm of \(a_{10}\bar v_2-a_{20}\bar v_1\) supplies a negative real triangle term.
+
+\paragraph{An exchange across two blocks.}
+Choose disjoint ordered subsets \(B,C\), and a matching \(M\) consisting of \(k\ge1\) pairs in \(B\times C\). Write \(B_M,C_M\) for the increasing unmatched lists. For \(\epsilon=0,1\) define
+\(S_\epsilon(v_1,\ldots,v_t)=\sum_{\pi\in S_t}\operatorname{sgn}(\pi)^\epsilon
+ v_{\pi(1)}\otimes\cdots\otimes v_{\pi(t)}\), with value one on the empty list. Put
+\[
+ T_M=\Big(\prod_{(b,c)\in M}a_{cb}\Big)
+       S_\epsilon((v_i)_{i\in B_M})\otimes
+       S_\eta((\bar v_j)_{j\in C_M}).
+\]
+For real weights \(w_M\) the nonnegative form
+\[
+ \frac{\prod_{i\notin B\cup C}a_{ii}}{(|B|-k)!(|C|-k)!}
+                         \left\|\sum_M w_MT_M\right\|^2
+\]
+has coefficient \(w_Mw_N\,\operatorname{sgn}(\sigma_B)^\epsilon
+\operatorname{sgn}(\sigma_C)^\eta\) at a permutation \(p\) fixing the complement and crossing \(k\) places each way. Here \(M\) gives the arcs \(b\to c\), \(N\) gives \(c\to b\) in reverse order, and \(\sigma_B:B_M\to B_N,\ \sigma_C:C_N\to C_M\) are the remaining bijections. Indeed the conjugated scalar in the first slot of the inner product gives \(M\)'s forward arcs. The second gives \(N\)'s reverse arcs. Each bijection of the free vertices occurs once for each ordering of its source. Conjugate space reverses the \(C\)-arcs. This proves the coefficient rule with exactly the indicated factorials. Alternatively keep unsymmetrized tensors with separately chosen orders \(u,v\) of the free lists. A quadratic form then uses coefficients \(w_{M,u,v}\). Pairing two states joins their free lists in their displayed orders.
+
+For either group partition \(S_n\) by conjugation by \(G\) and inversion. Let \(y_O=|O|^{-1}\sum_{p\in O}m_p\). The group average of the real part of a monomial equals \(y_{O(p)}\). Thus the coefficient at \(y_O\) of an averaged form is the \emph{sum} of its formal coefficients on \(O\). Divide the row by its positive rational content to obtain its primitive integer row \(r\) with \(r\cdot y\ge0\). For the spectral rows normalize the Gram matrix first.
+
+\paragraph{The affine group.}
+Use all binary maps \(x\mapsto Lx+b\), with independent columns for \(L\). They give \(8\cdot7\cdot6\cdot4=1344\) permutations. The 64 real orbits give 63 nonidentity coordinates. On this space \nolinkurl{cert_asl32.py} specifies 57 unsymmetrized contraction squares and six products of disjoint principal spectral polynomials \(S_{d,r}^{\rm sp}\). For the former enumerate a \(k\)-subset of \(B\), its distinct ordered partners in \(C\), then the two free orders. For states indexed \(i,j\), form the permutation from their two crossing matchings and their two paired lists. Accumulate \(w_i^2\) for \(i=j\) and \(2w_iw_j\) for \(i>j\) at the real orbit. The integer weights range from \(-2\) to 2. For the latter rows expand the normalized principal minors of each block and multiply on disjoint supports. The target is \(t_{\{1\}}=0,\ t_O=|O|(7-8\ind_{O\subseteq G})\) otherwise. Taking the 63 rows as columns, solve on the nonidentity coordinates. Exact elimination gives \(1/200<\lambda_j<129\) for every column and \(\sum_j\lambda_jr_j=t\) on all 64 coordinates, including the identity.
+
+\paragraph{The semilinear group.}
+Use \(\F_2[t]/(t^3+t+1)\) and label infinity separately. The cubic has no binary root. Normalize the first nonzero entry of a projective matrix to one. There are \((8^2-1)(8^2-8)/7=504\) maps. Compose with the three Frobenius powers. These powers fix \(0,1,\infty\) and act differently on \(t\). The identity is the unique fractional linear map fixing those three points. Thus the result is the full group of order 1,512. There are 201 real orbits. The 200 symmetrized or alternating exchange rows in \nolinkurl{cert_pgammal28.py} are distributed by block size and matching size as follows.
+\[
+ \begin{array}{c|rrrr|r}
+ |B\cup C|&k=1&k=2&k=3&k=4&\text{total}\\\midrule
+ 8&2&9&9&7&27\\
+ 9&14&46&93&20&173
+ \end{array}
+\]
+Read matching weights in lexicographic order of the chosen subset and ordered partner tuple. For each row enumerate the possible image sets of \(B\) and the two compatible bijections, applying the sign rule above. The target on nonidentity coordinates is \(t_O=|O|(3-4\ind_{O\subseteq G})\). Fraction-free elimination on the \(200\)-square matrix gives positive rational multipliers with minimum between \(1/1226\) and \(1/1225\) and maximum between 247 and 248. Direct multiplication gives \(\sum_j\lambda_jr_j=t\) on all 201 coordinates with \(t_{\{1\}}=0\). Only integer and rational operations enter this identity.
+
+In degree eight \(t\cdot y=7(P-1)-8(\per_G-1)\). In degree nine it is \(3(P-1)-4(\per_G-1)\). Both are nonnegative. Scaling proves Theorem~\ref{signed}. It follows from \(P>D(A)\) on a positive-diagonal nondiagonal matrix that the principal inequality is strict there, in every rank.
+
+\section{The finite census and completion of the proof}\label{sec:census}
+The identifier \((n,i)\) means the \(i\)-th primitive action of degree \(n\) in the GAP library. The order alone would not distinguish the two affine actions of order 960 on sixteen points, or the three actions of order 720 on ten points. We give the identifier even when the abstract group is familiar.
+
+Table~\ref{tab:census} gives the 54 actions outside the small-degree, solvable and cycle-index deductions. In the bound column A denotes the absolute-monomial inequality and P denotes the principal-character inequality. In the proof column \(C_p(B)\) invokes Theorem~\ref{capacity} with exponent \(p\) and base \(B\), in the library's one-based point labeling. Successively stabilizing the points of each displayed tuple, starting with the library generators, gives a final stabilizer of order one. In every row \(p|B|\le n\). A reference to another row means restriction in the indicated permutation action. The 18 capacity rows use the individual bases even when a larger ambient action supplies a second proof.
+
+\begingroup
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.06}
+\begin{longtable}{@{}rrlrcl@{}}
+\caption{The 54 dedicated primitive actions.}\label{tab:census}\\
+\toprule
+\(n\)&\(i\)&Group&\(\lvert G\rvert\)&Bound&Proof\\
+\midrule
+\endfirsthead
+\multicolumn{6}{@{}l}{\small Table \thetable\ (continued)}\\[2pt]
+\toprule
+\(n\)&\(i\)&Group&\(\lvert G\rvert\)&Bound&Proof\\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+8&3&\(\ASL(3,2)\)&1,344&P&Signed exchange\\
+8&4&\(\PSL_2(7)\)&168&A&Subgroup of \((8,5)\)\\
+8&5&\(\PGL_2(7)\)&336&A&Forest contractions\\
+9&8&\(\PSL_2(8)\)&504&A&Three-point paths\\
+9&9&\(\PG_2(8)\)&1,512&P&Signed exchange\\
+10&1&\(A_5\)&60&A&\(C_{14/3}(1,2)\)\\
+10&2&\(S_5\)&120&A&Involution overlays\\
+10&3&\(A_6\)&360&A&Even subgroup of \((10,4)\)\\
+10&4&\(\PGL_2(9)\)&720&A&Stabilizer chain\\
+10&5&\(S_6\)&720&A&Subgroup of \((10,7)\)\\
+10&6&\(M_{10}\)&720&A&Stabilizer chain\\
+10&7&\(\PG_2(9)\)&1,440&A&Matching polynomials\\
+11&5&\(\PSL_2(11)\)&660&A&Gaussian and overlays\\
+11&6&\(M_{11}\)&7,920&A&Consecutive images\\
+12&1&\(M_{11}\)&7,920&A&Involution half moment\\
+12&2&\(M_{12}\)&95,040&A&Edge-product orbits\\
+12&3&\(\PSL_2(11)\)&660&A&Subgroup of \((12,4)\)\\
+12&4&\(\PGL_2(11)\)&1,320&A&Concave frame\\
+13&7&\(\PSL_3(3)\)&5,616&A&Stabilizer chain\\
+14&1&\(\PSL_2(13)\)&1,092&A&\(C_{14/3}(1,2,3)\)\\
+14&2&\(\PGL_2(13)\)&2,184&A&\(C_{14/3}(1,2,3)\)\\
+15&1&\(A_7\)&2,520&A&\(C_{14/3}(1,2,4)\)\\
+15&2&\(A_6\)&360&A&\(C_{14/3}(1,2,3)\)\\
+15&3&\(S_6\)&720&A&Pair action and overlays\\
+15&4&\(A_8\)&20,160&A&Point stabilizer of \((16,11)\)\\
+16&11&\(\AGL(4,2)\)&322,560&A&Affine planes and chain\\
+16&12&\(2^4{:}(A_5{:}S_3)\)&5,760&A&Gaussian and overlays\\
+16&13&\(2^4{:}S_5\)&1,920&A&\(C_{16/3}(1,2,9)\)\\
+16&14&\(2^4{:}\GL_2(4)\)&2,880&A&\(C_{16/3}(1,2,3)\)\\
+16&15&\(2^4{:}A_5\)&960&A&\(C_{16/3}(1,2,3)\)\\
+16&16&\(2^4{:}S_6\)&11,520&A&Subgroup of \((16,11)\)\\
+16&17&\(2^4{:}A_6\)&5,760&A&Gaussian and overlays\\
+16&18&\(2^4{:}S_5\)&1,920&A&Gaussian and overlays\\
+16&19&\(2^4{:}A_5\)&960&A&\(C_{16/3}(1,4,6)\)\\
+16&20&\(2^4{:}A_7\)&40,320&A&Gaussian and overlays\\
+17&6&\(\PSL_2(16)\)&4,080&A&\(C_{16/3}(1,2,3)\)\\
+17&7&\(\PSL_2(16){:}2\)&8,160&A&Subgroup of \((17,8)\)\\
+17&8&\(\PG_2(16)\)&16,320&A&Gaussian and overlays\\
+18&2&\(\PGL_2(17)\)&4,896&A&\(C_{16/3}(1,2,3)\)\\
+21&3&\(S_7\)&5,040&A&\(C_{14/3}(1,2,16,17)\)\\
+21&4&\(\PSL_3(4)\)&20,160&A&\(C_{14/3}(1,2,6,3)\)\\
+21&5&\(\PSL_3(4){:}2\)&40,320&A&Subgroup of \((21,7)\)\\
+21&6&\(\PGL_3(4)\)&60,480&A&Subgroup of \((21,7)\)\\
+21&7&\(\PG_3(4)\)&120,960&A&Gaussian and overlays\\
+22&1&\(M_{22}\)&443,520&A&Subgroup of \((22,2)\)\\
+22&2&\(M_{22}{:}2\)&887,040&A&Octad stabilizers\\
+23&5&\(M_{23}\)&10,200,960&A&Octad stabilizers\\
+24&1&\(M_{24}\)&244,823,040&A&Seven-point base\\
+25&26&\(S_5\wr S_2\)&28,800&A&\(C_{14/3}(1,7,13,4,16)\)\\
+27&11&\(\AGL(3,3)\)&303,264&A&\(C_{16/3}(1,2,4,10)\)\\
+27&13&\(\mathrm O(5,3){:}2\)&51,840&A&\(C_{16/3}(1,12,13,14,2)\)\\
+28&6&\(\mathrm O_7(2)\)&1,451,520&A&Quadratic forms and overlays\\
+31&10&\(\PSL_5(2)\)&9,999,360&A&\(C_{16/3}(1,2,4,8,16)\)\\
+32&3&\(\ASL(5,2)\)&319,979,520&A&\(C_{16/3}(1,2,3,5,9,17)\)\\
+\end{longtable}
+\endgroup
+
+The hereditary entries all have point models. On a projective line of odd order, the determinant modulo squares gives the projective special subgroup. On the line over \(\F_{16}\), the square of the Frobenius generates the field subgroup of order two. In the plane over \(\F_4\), determinant modulo cubes gives the cyclic diagonal extension of order three, and field conjugation gives the order-two extension of the special subgroup. Both act on the same 21 points as the full semilinear group. In the Mathieu design the pointwise stabilizer of two letters is contained in their setwise stabilizer, and restriction to the remaining 22 letters preserves this inclusion. All sixteen-point affine actions in the table have an elementary abelian regular translation group. Label the points by its vectors. The point stabilizers then act linearly by conjugation. This gives, in particular, the embedding for \(2^4{:}S_6\), and explains why several rows admit either a direct estimate or restriction. The ten-point model for \(S_6\) is the action on unordered complementary triples described above. Finally \(\mathrm O(5,3)\) in the library name denotes the group \(\mathrm P\Omega_5(3)\) of order \(25\,920\). The row includes its extension of index two.
+
+\paragraph{Verification of the finite assertions.}
+The census data consist of the permutation-group identifiers, orders, action descriptions and class histograms exported from the classified library in GAP~4.16.1. The classification supplies completeness. For every identifier through degree 531 the order of its library representative agrees with the census and is strictly less than \(n!/2\). For each \(5\le n\le531\) the number of distinct identifiers agrees with the number of library representatives at that degree less two, for \(A_n,S_n\). The rational computation in Proposition~\ref{large} checks the analytic comparisons on these inputs. Through degree 32 the 188 identifiers split into 95 solvable, three nonsolvable of degree at most seven, the 36 direct histogram rows, and the 54 rows in Table~\ref{tab:census}. Equality and disjointness of the identifier sets are tested. The last two sets thus exhaust the 90 nonsolvable actions of degrees eight through 32. The count of 2,845 in higher degree includes solvable groups.
+
+The electronic supplement contains 17 standalone Python programs using the standard library (Python~3.10 or later; tested on CPython~3.12 and~3.13), together with a GAP~4.16.1 (\emph{PrimGrp}~5.0.0) replay script \nolinkurl{replay_gap_census.g} that independently re-verifies all 3,033 per-degree identifiers and orders across \(5\le n\le531\), all 18 capacity bases, all 75 Cartesian product embeddings, all seven matrix ambient embeddings, and the small-degree inclusions. The program \nolinkurl{cert_ge33_and_mid.py} checks Proposition~\ref{large} against the compressed data, and \nolinkurl{census_54.json} matches the 54 dedicated actions to the other sixteen programs. Two programs check the capacity inequalities. The bases for their applications are given in Table~\ref{tab:census}. For the orbit identities the programs reconstruct coefficients and multiply the rational solutions back into every orbit coordinate. The interval certificates use integer root enclosures, rational logarithm or exponential bounds, and finite meshes with the endpoint directions specified in the proofs. For example, after extracting a power of two write \(t=(x-1)/(x+1)\) with \(1\le x\le2\). Truncating \(\log x=2\sum_{j\ge0}t^{2j+1}/(2j+1)\) before \(j=N\) gives a lower bound with error at most \(2t^{2N+1}/((2N+1)(1-t^2))\). The same calculation encloses \(\log2\). Rational powers are enclosed by raising rational endpoints to integer powers and comparing. The group models, the Gram and tensor inequalities, and the deductions from the scalar tests have their mathematical justifications above. The driver \nolinkurl{verify_all.py} enforces Python~3.10 or later and checks the syntax trees of itself and the seventeen programs for assertion statements. There are none. All seventeen programs pass in isolated Python with and without optimization, with byte-identical output for the two runs of each program.
+
+\begin{proof}[Completion of Theorems A and B]
+For \(n\ge532\) apply the primitive absolute theorem of \cite{pwprim}. Proposition~\ref{large} covers \(33\le n\le531\). In \(8\le n\le32\), the solvable primitive absolute bounds of \cite{pwsol,pwsuper}, the 36 remaining histogram estimates of Proposition~\ref{large}, and Table~\ref{tab:census} cover all actions. Exactly two entries of the table use the principal sum, and Theorem~\ref{signed} proves both. In degrees five through seven the seven solvable actions have the prime-affine absolute bound, and the seven-point simple action has the absolute bound of \cite{pwprim}. The two six-point actions have the character inequalities of \cite{mcbee,pwprim}. Section~\ref{sec:basics} treats degrees one through four and gives the implications for representations and the positive-definite equality characterization. This proves both assertions.
+\end{proof}
+For singular matrices with positive diagonal, the strict conclusions proved here include rank one in every action, the strict cycle-index estimates, the three forest or path estimates, the twelve-point Mathieu action and the two signed identities. A strict absolute estimate passes to every subgroup in the same action. Applying it to \(A\oplus[1]\) in Theorem~\ref{m12} also gives strictness for \(M_{11}\) on eleven points. In intermediate rank the diagonal perturbation by itself gives only the weak boundary inequality.
+
+\section*{Author contributions and use of AI}
+Peiwei Wu and Qian Peng formulated the primitive-group problem, directed the proof strategy and take responsibility for the manuscript. Codex and Antigravity assisted with proof exploration, verification programs and manuscript drafting.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{cqr} H. J. Coutts, M. Quick and C. M. Roney-Dougal,
+\href{https://doi.org/10.1080/00927872.2010.515521}{The primitive permutation groups of degree less than 4096},
+\emph{Comm. Algebra} \textbf{39} (2011), no.~10, 3526--3546.
+\bibitem{eriksson} L. Eriksson,
+\href{https://github.com/lluiseriksson/lieb-convex-descent-swap-barriers}{Dual Hahn convex descent, universal one-swap row dropping, near-rectangle sign-flip duality, and sharp two-block swap-test barriers for Lieb's permanental dominance conjecture},
+preprint, 2026.
+\bibitem{gap} The GAP Group,
+\href{https://docs.gap-system.org/pkg/primgrp/doc/chap1.html}{The GAP primitive permutation groups library},
+\emph{PrimGrp} package manual.
+\bibitem{kunisky} D. Kunisky,
+\href{https://github.com/tkunisky/lean-lieb}{Lieb's permanental dominance conjecture for immanants of all sufficiently large orders},
+preprint, 2026.
+\bibitem{lavi} Y. Lavi,
+\href{https://hexagonmath.org/2612.01158}{The generalized quadratic inequality for permanents through order five},
+Hexagon 2612.01158 (2026).
+\bibitem{lavi7} Y. Lavi,
+\href{https://yair-lavi.com/mincs-list/problem-2/}{Permanent dominance for degree-one characters},
+Minc's list, Problem~2, 2026.
+\bibitem{li} Y. Li,
+\href{https://arxiv.org/abs/2609.13412}{Lieb's permanental dominance conjecture for ordinary immanants through order fifteen},
+arXiv:2609.13412 (2026).
+\bibitem{lieb} E. H. Lieb,
+\href{https://doi.org/10.1512/iumj.1967.16.16008}{Proofs of some conjectures on permanents},
+\emph{J. Math. Mech.} \textbf{16} (1966), no.~2, 127--134.
+\bibitem{ls} M. W. Liebeck and J. Saxl,
+\href{https://doi.org/10.1112/plms/s3-63.2.266}{Minimal degrees of primitive permutation groups, with an application to monodromy groups of covers of Riemann surfaces},
+\emph{Proc. London Math. Soc.} (3) \textbf{63} (1991), no.~2, 266--314.
+\bibitem{marcus} M. Marcus,
+\href{https://doi.org/10.1090/S0002-9904-1963-10975-1}{The permanent analogue of the Hadamard determinant theorem},
+\emph{Bull. Amer. Math. Soc.} \textbf{69} (1963), no.~4, 494--496.
+\bibitem{mm} M. Marcus and H. Minc,
+\href{https://doi.org/10.1080/00029890.1965.11970575}{Permanents},
+\emph{Amer. Math. Monthly} \textbf{72} (1965), no.~6, 577--591.
+\bibitem{maroti} A. Mar\'oti,
+\href{https://doi.org/10.1016/S0021-8693(02)00646-4}{On the orders of primitive groups},
+\emph{J. Algebra} \textbf{258} (2002), no.~2, 631--640.
+\bibitem{mcbee} J. McBee,
+\href{https://doi.org/10.5281/zenodo.24633502}{Lieb's permanental dominance conjecture for all subgroups of \(S_6\)},
+preprint, 2026.
+\bibitem{niu} NiuVector,
+\href{https://github.com/NiuVector/lieb-permanental-dominance}{The general subgroup permanental-dominance conjecture in order five, for all dihedral groups \(D_{2n}\) (\(n\ge3\)), and for all prime-power affine groups \(\AGL(1,q)\)},
+preprint, November 2026.
+\bibitem{pwprim} Q. Peng and P. Wu,
+\href{https://doi.org/10.5281/zenodo.25069537}{Lieb's permanental dominance conjecture for primitive groups, all subgroups of \(S_7\), and large-degree alternating and symmetric characters},
+preprint, 2026.
+\bibitem{pwsol} Q. Peng and P. Wu,
+\href{https://doi.org/10.5281/zenodo.25071889}{Lieb's permanental dominance conjecture for all solvable subgroups of symmetric groups},
+preprint, 2026.
+\bibitem{pwsuper} Q. Peng and P. Wu,
+\href{https://doi.org/10.5281/zenodo.25069955}{Lieb's permanental dominance conjecture for all supersolvable subgroups, hereditary wreath transfer, and non-giant primitive tops},
+preprint, 2026.
+\bibitem{schur} I. Schur,
+\href{https://doi.org/10.1007/BF01203611}{On finite groups and Hermitian forms},
+\emph{Math. Z.} \textbf{1} (1918), nos.~2--3, 184--207 (title translated).
+\bibitem{shch} V. S. Shchesnovich,
+\href{https://doi.org/10.1016/j.laa.2015.10.034}{The permanent-on-top conjecture is false},
+\emph{Linear Algebra Appl.} \textbf{490} (2016), 196--201.
+\bibitem{wanless} I. M. Wanless,
+\href{https://doi.org/10.4171/90-2/48}{Lieb's permanental dominance conjecture},
+in \emph{The Physics and Mathematics of Elliott Lieb}, vol.~2, EMS Press, 2022, 501--516.
+\bibitem{yu} Y. Yu,
+\href{https://doi.org/10.5281/zenodo.24764429}{Lieb's permanental dominance conjecture for \(\AGL(1,p)\), \(\PSL_2(7)\), \(\PGL_2(7)\), dihedral groups and large \(\PSL_2(q)\), \(\PGL_2(q)\)},
+preprint, 2026.
+\bibitem{yu5} Y. Yu,
+\href{https://doi.org/10.5281/zenodo.24764459}{Lieb's permanental dominance conjecture for all subgroups of \(S_5\)},
+preprint, 2026.
+\bibitem{yu6} Y. Yu,
+\href{https://doi.org/10.5281/zenodo.24867124}{Lieb's permanental dominance conjecture holds for all subgroups of \(S_6\)},
+preprint, 2026.
+\bibitem{zeng} S. Zeng,
+\href{https://arxiv.org/abs/2608.21749}{The general subgroup permanental-dominance conjecture in order four},
+arXiv:2608.21749 (2026).
+\bibitem{zhang} F. Zhang,
+\href{https://doi.org/10.1515/spma-2016-0030}{An update on a few permanent conjectures},
+\emph{Spec. Matrices} \textbf{4} (2016), no.~1, 305--316.
+\end{thebibliography}
+\end{document}
