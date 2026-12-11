@@ -5,8 +5,8 @@
     "name": "(C2 x C2 x C2) : PSL(3,2)",
     "order": 1344,
     "status": "CLOSED",
-    "verifier": "cert_asl32.py",
-    "method": "Signed 64-orbit exact identity: 8 per_G <= 7 per + prod diag (57 unsym contraction norms + 6 spectral)"
+    "verifier": "cert_asl32_allchars.py",
+    "method": "All 11 irreps: signed 64-orbit identity (chi_0, slope 7/8, 63 rows) + exact absolute routing/exchange certificates (chi_1..chi_10)"
   },
   {
     "n": 8,
@@ -41,8 +41,9 @@
     "name": "PSL(2,8) : C3",
     "order": 1512,
     "status": "CLOSED",
-    "verifier": "cert_pgammal28.py",
-    "method": "Signed 201-orbit exact identity: 4 per_G <= 3 per + prod diag (200 positive Sym/Alt contraction norms, 0 floats/logs)"
+    "verifier": "cert_pgammal28_highdeg.py",
+    "extra_verifiers": ["cert_pgammal28_cubic.py"],
+    "method": "All 11 irreps: signed 201-orbit identity (chi_0, slope 3/4, 200 rows), signed 283-Hermitian-coordinate Eisenstein identity (chi_1,chi_2, slope 7/8, 282 rows), and exact absolute certificates (chi_3..chi_10)"
   },
   {
     "n": 10,
@@ -222,7 +223,7 @@
     "order": 20160,
     "status": "CLOSED",
     "verifier": "cert_chain_deg15_16_24.py",
-    "method": "Without-replacement stabilizer chain + radial Gaussian + overlay"
+    "method": "Point stabilizer of (16,11) AGL(4,2) (adjoining [1])"
   },
   {
     "n": 16,
@@ -276,7 +277,7 @@
     "order": 11520,
     "status": "CLOSED",
     "verifier": "cert_chain_deg15_16_24.py",
-    "method": "Stabilizer chain + radial Gaussian + overlay"
+    "method": "Subgroup of (16,11) AGL(4,2) in the same affine action"
   },
   {
     "n": 16,
@@ -348,7 +349,7 @@
     "order": 4896,
     "status": "CLOSED",
     "verifier": "cert_capacity_p16_3.py",
-    "method": "Capacity p=16/3 (b=3, n/b=6.00; also slotB/verify_slotB.py)"
+    "method": "Capacity p=16/3 (b=3, n/b=6.00)"
   },
   {
     "n": 21,
