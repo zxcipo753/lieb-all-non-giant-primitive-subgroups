@@ -1,0 +1,2452 @@
+{
+  "archive_sha256": "10de8d63ed3b6309b058049138ddc8fca0df5770e3fb97ab96538f3696681323",
+  "axioms": {
+    "LiebP2.ASL32.asl32_verified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.aslVerifyCompactExchange.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_b0_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_b1_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_b2_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_b3_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_b4_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_b5_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_b6_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_b7_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_b8_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_b9_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_bases_0_to_4_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_bases_5_to_9_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_build_ok": [
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_central_and_inv_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_char_alg_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_chars_and_hist_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_cls_invar_ok": [
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_compact_exchange_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_compact_wits_ok": [
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_compact_x_0_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_compact_x_1_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_compact_x_2_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_compact_x_3_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_dt_ok": [
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_ex_specs_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_exchange_specs_and_gram_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_g_wits_ok": [
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_gram_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_group_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_hist_ok": [
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_law_c0_ok": [
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_law_c1_ok": [
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_law_c2_ok": [
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_law_hdr_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_orbits_s0a_ok": [
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_orbits_s0b_ok": [
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_orbits_s1_ok": [
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_orbits_s2_ok": [
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_orbits_s3_ok": [
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_orbits_totals_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_p8_ok": [
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_route_25_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.ASL32.asl_sk_0_ok": [],
+    "LiebP2.ASL32.asl_sk_10_ok": [],
+    "LiebP2.ASL32.asl_sk_1_ok": [],
+    "LiebP2.ASL32.asl_sk_2_ok": [],
+    "LiebP2.ASL32.asl_sk_3_ok": [],
+    "LiebP2.ASL32.asl_sk_4_ok": [],
+    "LiebP2.ASL32.asl_sk_5_ok": [],
+    "LiebP2.ASL32.asl_sk_6_ok": [],
+    "LiebP2.ASL32.asl_sk_7_ok": [],
+    "LiebP2.ASL32.asl_sk_8_ok": [],
+    "LiebP2.ASL32.asl_sk_9_ok": [],
+    "LiebP2.AlgebraCore.BST.brecOn.eq": [],
+    "LiebP2.AlgebraCore.BST.empty.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.BST.node.inj": [],
+    "LiebP2.AlgebraCore.BST.node.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.BST.node.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.BTree.brecOn.eq": [],
+    "LiebP2.AlgebraCore.BTree.empty.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.BTree.leaf.inj": [],
+    "LiebP2.AlgebraCore.BTree.leaf.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.BTree.leaf.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.BTree.node.inj": [],
+    "LiebP2.AlgebraCore.BTree.node.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.BTree.node.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.CentralAtom.D.inj": [],
+    "LiebP2.AlgebraCore.CentralAtom.D.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.CentralAtom.D.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.CentralAtom.F.inj": [],
+    "LiebP2.AlgebraCore.CentralAtom.F.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.CentralAtom.F.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.CentralAtom.I.inj": [],
+    "LiebP2.AlgebraCore.CentralAtom.I.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.CentralAtom.I.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.CentralAtom.L.inj": [],
+    "LiebP2.AlgebraCore.CentralAtom.L.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.CentralAtom.L.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.CentralAtom.M.inj": [],
+    "LiebP2.AlgebraCore.CentralAtom.M.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.CentralAtom.M.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.CentralAtom.P.inj": [],
+    "LiebP2.AlgebraCore.CentralAtom.P.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.CentralAtom.P.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.CentralAtom.S.inj": [],
+    "LiebP2.AlgebraCore.CentralAtom.S.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.CentralAtom.S.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.CentralAtom.V.inj": [],
+    "LiebP2.AlgebraCore.CentralAtom.V.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.CentralAtom.V.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.CentralAtom.W.inj": [],
+    "LiebP2.AlgebraCore.CentralAtom.W.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.CentralAtom.W.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.IntTree.brecOn.eq": [],
+    "LiebP2.AlgebraCore.IntTree.leaf.inj": [],
+    "LiebP2.AlgebraCore.IntTree.leaf.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.IntTree.leaf.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.IntTree.node.inj": [],
+    "LiebP2.AlgebraCore.IntTree.node.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.IntTree.node.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.NatTree.brecOn.eq": [],
+    "LiebP2.AlgebraCore.NatTree.leaf.inj": [],
+    "LiebP2.AlgebraCore.NatTree.leaf.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.NatTree.leaf.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.NatTree.node.inj": [],
+    "LiebP2.AlgebraCore.NatTree.node.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.NatTree.node.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.QTree.brecOn.eq": [],
+    "LiebP2.AlgebraCore.QTree.leaf.inj": [],
+    "LiebP2.AlgebraCore.QTree.leaf.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.QTree.leaf.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.QTree.node.inj": [],
+    "LiebP2.AlgebraCore.QTree.node.injEq": [
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.QTree.node.sizeOf_spec": [],
+    "LiebP2.AlgebraCore.algebra_core_verified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.eisenstein_hermitian_algebra_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_1": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_10": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_11": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_12": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_13": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_14": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_15": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_16": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_17": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_18": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_19": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_2": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_20": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_21": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_22": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_23": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_24": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_25": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_26": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_27": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_28": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_29": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_3": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_30": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_31": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_32": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_33": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_34": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_35": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_36": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_37": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_38": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_39": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_4": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_40": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_41": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_42": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_43": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_44": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_45": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_46": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_47": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_48": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_49": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_5": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_50": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_51": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_52": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_53": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_54": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_55": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_56": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_57": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_58": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_59": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_6": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_60": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_61": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_62": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_63": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_64": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_65": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_66": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_67": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_68": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_69": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_7": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_70": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_71": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_72": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_73": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_74": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_75": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_76": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_77": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_78": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_79": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_8": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_80": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_81": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_82": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_83": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_84": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_85": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_86": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_87": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_88": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_89": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_9": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_90": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_91": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_92": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_93": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_94": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_95": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_96": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_97": [],
+    "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_98": [],
+    "LiebP2.AlgebraCore.instDecidableEqIntTree.decEq._proof_1": [],
+    "LiebP2.AlgebraCore.instDecidableEqIntTree.decEq._proof_2": [],
+    "LiebP2.AlgebraCore.instDecidableEqIntTree.decEq._proof_3": [],
+    "LiebP2.AlgebraCore.instDecidableEqIntTree.decEq._proof_4": [],
+    "LiebP2.AlgebraCore.instDecidableEqIntTree.decEq._proof_5": [],
+    "LiebP2.AlgebraCore.instDecidableEqIntTree.decEq._proof_6": [],
+    "LiebP2.AlgebraCore.instDecidableEqIntTree.decEq._proof_7": [],
+    "LiebP2.AlgebraCore.instDecidableEqNatTree.decEq._proof_1": [],
+    "LiebP2.AlgebraCore.instDecidableEqNatTree.decEq._proof_2": [],
+    "LiebP2.AlgebraCore.instDecidableEqNatTree.decEq._proof_3": [],
+    "LiebP2.AlgebraCore.instDecidableEqNatTree.decEq._proof_4": [],
+    "LiebP2.AlgebraCore.instDecidableEqNatTree.decEq._proof_5": [],
+    "LiebP2.AlgebraCore.instDecidableEqNatTree.decEq._proof_6": [],
+    "LiebP2.AlgebraCore.instDecidableEqNatTree.decEq._proof_7": [],
+    "LiebP2.AlgebraCore.instDecidableEqQTree.decEq._proof_1": [],
+    "LiebP2.AlgebraCore.instDecidableEqQTree.decEq._proof_2": [],
+    "LiebP2.AlgebraCore.instDecidableEqQTree.decEq._proof_3": [],
+    "LiebP2.AlgebraCore.instDecidableEqQTree.decEq._proof_4": [],
+    "LiebP2.AlgebraCore.instDecidableEqQTree.decEq._proof_5": [],
+    "LiebP2.AlgebraCore.instDecidableEqQTree.decEq._proof_6": [],
+    "LiebP2.AlgebraCore.instDecidableEqQTree.decEq._proof_7": [],
+    "LiebP2.AlgebraCore.p3_path_algebra_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.radical_bounds_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.AlgebraCore.spectral_inverses_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Audit.algebra_core_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Audit.asl32_principal_slope_spec_rfl": [],
+    "LiebP2.Audit.bundle_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Audit.m12_params_spec_rfl": [],
+    "LiebP2.Audit.m12_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Audit.pgammal28_cubic_params_spec_rfl": [],
+    "LiebP2.Audit.pgammal28_principal_slope_spec_rfl": [],
+    "LiebP2.Audit.pgl211_frame_nums_spec_rfl": [],
+    "LiebP2.Audit.pgl25_signed_slopes_spec_rfl": [],
+    "LiebP2.Audit.psl25_amd_slope_spec_rfl": [],
+    "LiebP2.Audit.small_deg_spec_rfl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Audit.verified_bundle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.CensusT3.ambient_grid_and_mat_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.CensusT3.beta_certs_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.CensusT3.census_1_to_32_reconciliation_ok": [],
+    "LiebP2.CensusT3.census_t3_verified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.CensusT3.ge33_order_and_moment_ok": [],
+    "LiebP2.CensusT3.ge33_remaining_116_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.CensusT3.ge33_subsets_and_products_ok": [
+      "propext"
+    ],
+    "LiebP2.CensusT3.grid_upper_12_ok": [
+      "propext"
+    ],
+    "LiebP2.CensusT3.grid_upper_12_to_18_ok": [
+      "propext"
+    ],
+    "LiebP2.CensusT3.grid_upper_13_ok": [
+      "propext"
+    ],
+    "LiebP2.CensusT3.grid_upper_14_ok": [
+      "propext"
+    ],
+    "LiebP2.CensusT3.grid_upper_15_ok": [
+      "propext"
+    ],
+    "LiebP2.CensusT3.grid_upper_16_ok": [
+      "propext"
+    ],
+    "LiebP2.CensusT3.grid_upper_17_ok": [
+      "propext"
+    ],
+    "LiebP2.CensusT3.grid_upper_18_ok": [
+      "propext"
+    ],
+    "LiebP2.CensusT3.mid36_all_36_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.deg6_verified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.pglVerifyAllExchangeU.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.pgl_all_57_rows_provenance_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.pgl_all_7_irreps_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.pgl_chars_and_orbits_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.pgl_cir_gram_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.pgl_ex_u0_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.pgl_ex_u1_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.pgl_ex_u2_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.pgl_ex_u3_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.pgl_ex_u4_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.pgl_ex_u_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.pgl_ex_x_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.pgl_group_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.pslVerifyAllExchangeU.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.psl_all_47_rows_provenance_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.psl_all_5_irreps_and_amd_19_20_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.psl_chars_and_orbits_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.psl_cir_gram_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.psl_ex_u0_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.psl_ex_u1_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.psl_ex_u2_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.psl_ex_u_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.psl_ex_x_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Deg6.psl_group_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.GroupFast.FIntTree.brecOn.eq": [],
+    "LiebP2.GroupFast.FIntTree.leaf.inj": [],
+    "LiebP2.GroupFast.FIntTree.leaf.injEq": [
+      "propext"
+    ],
+    "LiebP2.GroupFast.FIntTree.leaf.sizeOf_spec": [],
+    "LiebP2.GroupFast.FIntTree.node.inj": [],
+    "LiebP2.GroupFast.FIntTree.node.injEq": [
+      "propext"
+    ],
+    "LiebP2.GroupFast.FIntTree.node.sizeOf_spec": [],
+    "LiebP2.GroupFast.FIntTree.zero.sizeOf_spec": [],
+    "LiebP2.GroupFast.array_eq_of_toList_eq": [
+      "propext"
+    ],
+    "LiebP2.M12.M12Label.atom.inj": [],
+    "LiebP2.M12.M12Label.atom.injEq": [
+      "propext"
+    ],
+    "LiebP2.M12.M12Label.atom.sizeOf_spec": [],
+    "LiebP2.M12.M12Label.extend.inj": [],
+    "LiebP2.M12.M12Label.extend.injEq": [
+      "propext"
+    ],
+    "LiebP2.M12.M12Label.extend.sizeOf_spec": [],
+    "LiebP2.M12.M12Label.lo.sizeOf_spec": [],
+    "LiebP2.M12.M12Label.matching.inj": [],
+    "LiebP2.M12.M12Label.matching.injEq": [
+      "propext"
+    ],
+    "LiebP2.M12.M12Label.matching.sizeOf_spec": [],
+    "LiebP2.M12.M12Label.moment.inj": [],
+    "LiebP2.M12.M12Label.moment.injEq": [
+      "propext"
+    ],
+    "LiebP2.M12.M12Label.moment.sizeOf_spec": [],
+    "LiebP2.M12.M12Label.radial.inj": [],
+    "LiebP2.M12.M12Label.radial.injEq": [
+      "propext"
+    ],
+    "LiebP2.M12.M12Label.radial.sizeOf_spec": [],
+    "LiebP2.M12.M12Label.split.inj": [],
+    "LiebP2.M12.M12Label.split.injEq": [
+      "propext"
+    ],
+    "LiebP2.M12.M12Label.split.sizeOf_spec": [],
+    "LiebP2.M12.M12Label.subset.inj": [],
+    "LiebP2.M12.M12Label.subset.injEq": [
+      "propext"
+    ],
+    "LiebP2.M12.M12Label.subset.sizeOf_spec": [],
+    "LiebP2.M12.M12Trees.mk.inj": [],
+    "LiebP2.M12.M12Trees.mk.injEq": [
+      "propext"
+    ],
+    "LiebP2.M12.M12Trees.mk.sizeOf_spec": [],
+    "LiebP2.M12.SIntTree.brecOn.eq": [],
+    "LiebP2.M12.SIntTree.leaf.inj": [],
+    "LiebP2.M12.SIntTree.leaf.injEq": [
+      "propext"
+    ],
+    "LiebP2.M12.SIntTree.leaf.sizeOf_spec": [],
+    "LiebP2.M12.SIntTree.node.inj": [],
+    "LiebP2.M12.SIntTree.node.injEq": [
+      "propext"
+    ],
+    "LiebP2.M12.SIntTree.node.sizeOf_spec": [],
+    "LiebP2.M12.SIntTree.zero.sizeOf_spec": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_1": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_10": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_11": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_12": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_13": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_14": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_15": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_16": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_17": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_18": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_19": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_2": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_20": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_21": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_22": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_23": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_24": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_25": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_26": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_27": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_28": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_29": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_3": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_30": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_31": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_32": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_33": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_34": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_35": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_36": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_37": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_38": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_39": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_4": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_40": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_41": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_42": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_43": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_44": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_45": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_46": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_47": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_48": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_49": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_5": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_50": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_51": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_52": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_53": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_54": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_55": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_56": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_57": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_58": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_59": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_6": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_60": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_61": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_62": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_63": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_64": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_65": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_66": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_67": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_68": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_69": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_7": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_70": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_71": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_72": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_73": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_74": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_75": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_76": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_77": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_78": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_8": [],
+    "LiebP2.M12.instDecidableEqM12Label.decEq._proof_9": [],
+    "LiebP2.M12.m12CheckCellRangeDC.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_atoms_s0_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_atoms_s0a_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_atoms_s0b_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_atoms_s1_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_atoms_s1a_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_atoms_s1b_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_atoms_s2_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_atoms_s2a_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_atoms_s2b_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_atoms_s3_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_atoms_s3a_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_atoms_s3b_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_atoms_s4_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_atoms_s4a_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_atoms_s4b_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_0_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_10_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_11_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_12_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_13_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_14_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_15_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_16_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_17_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_18_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_19_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_1_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_20_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_21_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_22_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_23_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_24_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_2_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_3_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_4_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_5_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_6_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_7_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_8_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cell_9_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cells_0_to_4_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cells_10_to_14_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cells_15_to_19_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cells_20_to_24_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_cells_5_to_9_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_combinatorics_and_rep_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_contiguous_cover_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_end_ranges_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_factors_s0_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_factors_s1_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_factors_s1a_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_factors_s1b_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_factors_s1c_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_factors_s2_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_factors_s2a_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_factors_s2b_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_factors_s2c_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.m12_verified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.verifyAtomRowSlice_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.M12.verifyFactorSlice_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pgCuVerifyCompactSplits.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pgHdCentralSpecs.eq_1": [],
+    "LiebP2.PGammaL28.pgHdRouteSpecs.eq_1": [],
+    "LiebP2.PGammaL28.pgHdVerifyCentralInvSpecs.eq_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_all_of_take_drop": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_build_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_char_alg_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_chars_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cls_invar_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_gram_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_meta_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_s0_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_s1_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_s2_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_s3_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_s4_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_slab0_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_slab1_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_slab2_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_slab3_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_slab4_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_slab5_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_slab6_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_slab7_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cu_wits_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cubic_central_and_specs_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cubic_compact_splits_and_gram_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_cubic_eisenstein_282_sos_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_dt_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_frob_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_g_wits_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_group_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_abs1_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_abs2_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_abs3_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_abs4_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_c0a_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_c0b_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_c1a_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_c1b_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_c2_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_central_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_gram_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_meta_inv_ex_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_p0_meta_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_p0_slab0_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_p0_slab1_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_p0_slab2_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_p0_slab3_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_p0_slab4_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_p0_slab5_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_route_c0_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_route_c1_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_route_c2_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_route_c3a_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_route_c3b_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_route_c4a_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_route_c4b_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_route_c5_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_hd_route_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_highdeg_abs_4_profiles_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_highdeg_central_inv_specs_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_highdeg_route_26_and_gram_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_law_c0_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_law_c1_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_law_c2_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_law_hdr_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s00_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s01_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s02_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s03_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s04_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s05_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s06_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s07_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s08_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s09_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s10_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s11_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s12_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s13_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s14_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_s15_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_orbits_totals_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_p9_ok": [
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_principal_200_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PGammaL28.pg_sk_0_ok": [],
+    "LiebP2.PGammaL28.pg_sk_10_ok": [],
+    "LiebP2.PGammaL28.pg_sk_1_ok": [],
+    "LiebP2.PGammaL28.pg_sk_2_ok": [],
+    "LiebP2.PGammaL28.pg_sk_3_ok": [],
+    "LiebP2.PGammaL28.pg_sk_4_ok": [],
+    "LiebP2.PGammaL28.pg_sk_5_ok": [],
+    "LiebP2.PGammaL28.pg_sk_6_ok": [],
+    "LiebP2.PGammaL28.pg_sk_7_ok": [],
+    "LiebP2.PGammaL28.pg_sk_8_ok": [],
+    "LiebP2.PGammaL28.pg_sk_9_ok": [],
+    "LiebP2.PGammaL28.pgammal28_verified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.PermGroupCore.P8.mk.inj": [],
+    "LiebP2.PermGroupCore.P8.mk.injEq": [
+      "propext"
+    ],
+    "LiebP2.PermGroupCore.P8.mk.sizeOf_spec": [],
+    "LiebP2.PermGroupCore.P9.mk.inj": [],
+    "LiebP2.PermGroupCore.P9.mk.injEq": [
+      "propext"
+    ],
+    "LiebP2.PermGroupCore.P9.mk.sizeOf_spec": [],
+    "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_1": [],
+    "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_10": [],
+    "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_3": [],
+    "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_4": [],
+    "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_5": [],
+    "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_6": [],
+    "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_7": [],
+    "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_8": [],
+    "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_9": [],
+    "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_1": [],
+    "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_10": [],
+    "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_11": [],
+    "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_3": [],
+    "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_4": [],
+    "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_5": [],
+    "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_6": [],
+    "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_7": [],
+    "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_8": [],
+    "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_9": [],
+    "LiebP2.Q.add_associative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Q.denominator_positive": [],
+    "LiebP2.Q.div_cancels": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Q.eq_cross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Q.fraction_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Q.le_cross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Q.lt_cross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.Q.mul_distributes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.SmallDeg.all_char_ledger_34_ok": [],
+    "LiebP2.SmallDeg.capacity_p14_3_and_p16_3_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.SmallDeg.pgammal29_41_atom_matching_basis_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.SmallDeg.pgl211_and_obstructions_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.SmallDeg.pgl27_59_cut_core_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.SmallDeg.psl28_27_cut_cert_ok": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.SmallDeg.small_deg_verified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebP2.choose.eq_1": [],
+    "LiebP2.choose_zero": [
+      "propext"
+    ],
+    "LiebP2.factorial.eq_1": [],
+    "LiebP2.factorial.eq_2": [],
+    "LiebP2.factorial.eq_def": [],
+    "LiebP2.factorial_succ": [],
+    "LiebP2.falling.eq_1": [],
+    "LiebP2.falling.eq_2": [],
+    "LiebP2.falling.eq_def": [],
+    "List.all.eq_1": [],
+    "List.all.eq_2": [],
+    "List.all.eq_def": []
+  },
+  "build": {
+    "exit_code": 0,
+    "seconds": 2307.9,
+    "warnings": 0
+  },
+  "elapsed_seconds": 8966.46,
+  "explicit_audit_targets": [
+    "LiebP2.ASL32.asl32_verified",
+    "LiebP2.ASL32.asl_bases_0_to_4_ok",
+    "LiebP2.ASL32.asl_bases_5_to_9_ok",
+    "LiebP2.ASL32.asl_central_and_inv_ok",
+    "LiebP2.ASL32.asl_chars_and_hist_ok",
+    "LiebP2.ASL32.asl_compact_exchange_ok",
+    "LiebP2.ASL32.asl_exchange_specs_and_gram_ok",
+    "LiebP2.ASL32.asl_group_ok",
+    "LiebP2.ASL32.asl_orbits_totals_ok",
+    "LiebP2.ASL32.asl_route_25_ok",
+    "LiebP2.AlgebraCore.algebra_core_verified",
+    "LiebP2.AlgebraCore.eisenstein_hermitian_algebra_ok",
+    "LiebP2.AlgebraCore.p3_path_algebra_ok",
+    "LiebP2.AlgebraCore.radical_bounds_ok",
+    "LiebP2.AlgebraCore.spectral_inverses_ok",
+    "LiebP2.Audit.algebra_core_spec_rfl",
+    "LiebP2.Audit.asl32_principal_slope_spec_rfl",
+    "LiebP2.Audit.bundle_spec_rfl",
+    "LiebP2.Audit.m12_params_spec_rfl",
+    "LiebP2.Audit.m12_spec_rfl",
+    "LiebP2.Audit.pgammal28_cubic_params_spec_rfl",
+    "LiebP2.Audit.pgammal28_principal_slope_spec_rfl",
+    "LiebP2.Audit.pgl211_frame_nums_spec_rfl",
+    "LiebP2.Audit.pgl25_signed_slopes_spec_rfl",
+    "LiebP2.Audit.psl25_amd_slope_spec_rfl",
+    "LiebP2.Audit.small_deg_spec_rfl",
+    "LiebP2.Audit.verified_bundle",
+    "LiebP2.CensusT3.ambient_grid_and_mat_ok",
+    "LiebP2.CensusT3.beta_certs_ok",
+    "LiebP2.CensusT3.census_1_to_32_reconciliation_ok",
+    "LiebP2.CensusT3.census_t3_verified",
+    "LiebP2.CensusT3.ge33_order_and_moment_ok",
+    "LiebP2.CensusT3.ge33_remaining_116_ok",
+    "LiebP2.CensusT3.ge33_subsets_and_products_ok",
+    "LiebP2.CensusT3.grid_upper_12_to_18_ok",
+    "LiebP2.CensusT3.mid36_all_36_ok",
+    "LiebP2.Deg6.deg6_verified",
+    "LiebP2.Deg6.pgl_all_57_rows_provenance_ok",
+    "LiebP2.Deg6.pgl_all_7_irreps_ok",
+    "LiebP2.Deg6.pgl_chars_and_orbits_ok",
+    "LiebP2.Deg6.pgl_group_ok",
+    "LiebP2.Deg6.psl_all_47_rows_provenance_ok",
+    "LiebP2.Deg6.psl_all_5_irreps_and_amd_19_20_ok",
+    "LiebP2.Deg6.psl_chars_and_orbits_ok",
+    "LiebP2.Deg6.psl_group_ok",
+    "LiebP2.M12.m12_cells_0_to_4_ok",
+    "LiebP2.M12.m12_cells_10_to_14_ok",
+    "LiebP2.M12.m12_cells_15_to_19_ok",
+    "LiebP2.M12.m12_cells_20_to_24_ok",
+    "LiebP2.M12.m12_cells_5_to_9_ok",
+    "LiebP2.M12.m12_combinatorics_and_rep_ok",
+    "LiebP2.M12.m12_contiguous_cover_ok",
+    "LiebP2.M12.m12_end_ranges_ok",
+    "LiebP2.M12.m12_verified",
+    "LiebP2.PGammaL28.pg_chars_ok",
+    "LiebP2.PGammaL28.pg_cubic_central_and_specs_ok",
+    "LiebP2.PGammaL28.pg_cubic_compact_splits_and_gram_ok",
+    "LiebP2.PGammaL28.pg_cubic_eisenstein_282_sos_ok",
+    "LiebP2.PGammaL28.pg_group_ok",
+    "LiebP2.PGammaL28.pg_highdeg_abs_4_profiles_ok",
+    "LiebP2.PGammaL28.pg_highdeg_central_inv_specs_ok",
+    "LiebP2.PGammaL28.pg_highdeg_route_26_and_gram_ok",
+    "LiebP2.PGammaL28.pg_orbits_totals_ok",
+    "LiebP2.PGammaL28.pg_principal_200_ok",
+    "LiebP2.PGammaL28.pgammal28_verified",
+    "LiebP2.SmallDeg.all_char_ledger_34_ok",
+    "LiebP2.SmallDeg.capacity_p14_3_and_p16_3_ok",
+    "LiebP2.SmallDeg.pgammal29_41_atom_matching_basis_ok",
+    "LiebP2.SmallDeg.pgl211_and_obstructions_ok",
+    "LiebP2.SmallDeg.pgl27_59_cut_core_ok",
+    "LiebP2.SmallDeg.psl28_27_cut_cert_ok",
+    "LiebP2.SmallDeg.small_deg_verified"
+  ],
+  "export": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "bytes": 56509321,
+    "decl_counts": {
+      "axiom": 3,
+      "ctors": 220,
+      "def": 3717,
+      "opaque": 2,
+      "quot": 4,
+      "recs": 163,
+      "thm": 2706,
+      "types": 161
+    },
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean_githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "lean_version": "4.35.0",
+    "lines": 1118642,
+    "seconds": 10.44,
+    "sha256": "9b1b0f05214ea2b80a41023f7318d212af467188384ddf5d8759d489a35d87aa",
+    "targets": [
+      "LiebP2.ASL32.asl32_verified",
+      "LiebP2.ASL32.aslVerifyCompactExchange.eq_1",
+      "LiebP2.ASL32.asl_b0_ok",
+      "LiebP2.ASL32.asl_b1_ok",
+      "LiebP2.ASL32.asl_b2_ok",
+      "LiebP2.ASL32.asl_b3_ok",
+      "LiebP2.ASL32.asl_b4_ok",
+      "LiebP2.ASL32.asl_b5_ok",
+      "LiebP2.ASL32.asl_b6_ok",
+      "LiebP2.ASL32.asl_b7_ok",
+      "LiebP2.ASL32.asl_b8_ok",
+      "LiebP2.ASL32.asl_b9_ok",
+      "LiebP2.ASL32.asl_bases_0_to_4_ok",
+      "LiebP2.ASL32.asl_bases_5_to_9_ok",
+      "LiebP2.ASL32.asl_build_ok",
+      "LiebP2.ASL32.asl_central_and_inv_ok",
+      "LiebP2.ASL32.asl_char_alg_ok",
+      "LiebP2.ASL32.asl_chars_and_hist_ok",
+      "LiebP2.ASL32.asl_cls_invar_ok",
+      "LiebP2.ASL32.asl_compact_exchange_ok",
+      "LiebP2.ASL32.asl_compact_wits_ok",
+      "LiebP2.ASL32.asl_compact_x_0_ok",
+      "LiebP2.ASL32.asl_compact_x_1_ok",
+      "LiebP2.ASL32.asl_compact_x_2_ok",
+      "LiebP2.ASL32.asl_compact_x_3_ok",
+      "LiebP2.ASL32.asl_dt_ok",
+      "LiebP2.ASL32.asl_ex_specs_ok",
+      "LiebP2.ASL32.asl_exchange_specs_and_gram_ok",
+      "LiebP2.ASL32.asl_g_wits_ok",
+      "LiebP2.ASL32.asl_gram_ok",
+      "LiebP2.ASL32.asl_group_ok",
+      "LiebP2.ASL32.asl_hist_ok",
+      "LiebP2.ASL32.asl_law_c0_ok",
+      "LiebP2.ASL32.asl_law_c1_ok",
+      "LiebP2.ASL32.asl_law_c2_ok",
+      "LiebP2.ASL32.asl_law_hdr_ok",
+      "LiebP2.ASL32.asl_orbits_s0a_ok",
+      "LiebP2.ASL32.asl_orbits_s0b_ok",
+      "LiebP2.ASL32.asl_orbits_s1_ok",
+      "LiebP2.ASL32.asl_orbits_s2_ok",
+      "LiebP2.ASL32.asl_orbits_s3_ok",
+      "LiebP2.ASL32.asl_orbits_totals_ok",
+      "LiebP2.ASL32.asl_p8_ok",
+      "LiebP2.ASL32.asl_route_25_ok",
+      "LiebP2.ASL32.asl_sk_0_ok",
+      "LiebP2.ASL32.asl_sk_10_ok",
+      "LiebP2.ASL32.asl_sk_1_ok",
+      "LiebP2.ASL32.asl_sk_2_ok",
+      "LiebP2.ASL32.asl_sk_3_ok",
+      "LiebP2.ASL32.asl_sk_4_ok",
+      "LiebP2.ASL32.asl_sk_5_ok",
+      "LiebP2.ASL32.asl_sk_6_ok",
+      "LiebP2.ASL32.asl_sk_7_ok",
+      "LiebP2.ASL32.asl_sk_8_ok",
+      "LiebP2.ASL32.asl_sk_9_ok",
+      "LiebP2.AlgebraCore.BST.brecOn.eq",
+      "LiebP2.AlgebraCore.BST.empty.sizeOf_spec",
+      "LiebP2.AlgebraCore.BST.node.inj",
+      "LiebP2.AlgebraCore.BST.node.injEq",
+      "LiebP2.AlgebraCore.BST.node.sizeOf_spec",
+      "LiebP2.AlgebraCore.BTree.brecOn.eq",
+      "LiebP2.AlgebraCore.BTree.empty.sizeOf_spec",
+      "LiebP2.AlgebraCore.BTree.leaf.inj",
+      "LiebP2.AlgebraCore.BTree.leaf.injEq",
+      "LiebP2.AlgebraCore.BTree.leaf.sizeOf_spec",
+      "LiebP2.AlgebraCore.BTree.node.inj",
+      "LiebP2.AlgebraCore.BTree.node.injEq",
+      "LiebP2.AlgebraCore.BTree.node.sizeOf_spec",
+      "LiebP2.AlgebraCore.CentralAtom.D.inj",
+      "LiebP2.AlgebraCore.CentralAtom.D.injEq",
+      "LiebP2.AlgebraCore.CentralAtom.D.sizeOf_spec",
+      "LiebP2.AlgebraCore.CentralAtom.F.inj",
+      "LiebP2.AlgebraCore.CentralAtom.F.injEq",
+      "LiebP2.AlgebraCore.CentralAtom.F.sizeOf_spec",
+      "LiebP2.AlgebraCore.CentralAtom.I.inj",
+      "LiebP2.AlgebraCore.CentralAtom.I.injEq",
+      "LiebP2.AlgebraCore.CentralAtom.I.sizeOf_spec",
+      "LiebP2.AlgebraCore.CentralAtom.L.inj",
+      "LiebP2.AlgebraCore.CentralAtom.L.injEq",
+      "LiebP2.AlgebraCore.CentralAtom.L.sizeOf_spec",
+      "LiebP2.AlgebraCore.CentralAtom.M.inj",
+      "LiebP2.AlgebraCore.CentralAtom.M.injEq",
+      "LiebP2.AlgebraCore.CentralAtom.M.sizeOf_spec",
+      "LiebP2.AlgebraCore.CentralAtom.P.inj",
+      "LiebP2.AlgebraCore.CentralAtom.P.injEq",
+      "LiebP2.AlgebraCore.CentralAtom.P.sizeOf_spec",
+      "LiebP2.AlgebraCore.CentralAtom.S.inj",
+      "LiebP2.AlgebraCore.CentralAtom.S.injEq",
+      "LiebP2.AlgebraCore.CentralAtom.S.sizeOf_spec",
+      "LiebP2.AlgebraCore.CentralAtom.V.inj",
+      "LiebP2.AlgebraCore.CentralAtom.V.injEq",
+      "LiebP2.AlgebraCore.CentralAtom.V.sizeOf_spec",
+      "LiebP2.AlgebraCore.CentralAtom.W.inj",
+      "LiebP2.AlgebraCore.CentralAtom.W.injEq",
+      "LiebP2.AlgebraCore.CentralAtom.W.sizeOf_spec",
+      "LiebP2.AlgebraCore.IntTree.brecOn.eq",
+      "LiebP2.AlgebraCore.IntTree.leaf.inj",
+      "LiebP2.AlgebraCore.IntTree.leaf.injEq",
+      "LiebP2.AlgebraCore.IntTree.leaf.sizeOf_spec",
+      "LiebP2.AlgebraCore.IntTree.node.inj",
+      "LiebP2.AlgebraCore.IntTree.node.injEq",
+      "LiebP2.AlgebraCore.IntTree.node.sizeOf_spec",
+      "LiebP2.AlgebraCore.NatTree.brecOn.eq",
+      "LiebP2.AlgebraCore.NatTree.leaf.inj",
+      "LiebP2.AlgebraCore.NatTree.leaf.injEq",
+      "LiebP2.AlgebraCore.NatTree.leaf.sizeOf_spec",
+      "LiebP2.AlgebraCore.NatTree.node.inj",
+      "LiebP2.AlgebraCore.NatTree.node.injEq",
+      "LiebP2.AlgebraCore.NatTree.node.sizeOf_spec",
+      "LiebP2.AlgebraCore.QTree.brecOn.eq",
+      "LiebP2.AlgebraCore.QTree.leaf.inj",
+      "LiebP2.AlgebraCore.QTree.leaf.injEq",
+      "LiebP2.AlgebraCore.QTree.leaf.sizeOf_spec",
+      "LiebP2.AlgebraCore.QTree.node.inj",
+      "LiebP2.AlgebraCore.QTree.node.injEq",
+      "LiebP2.AlgebraCore.QTree.node.sizeOf_spec",
+      "LiebP2.AlgebraCore.algebra_core_verified",
+      "LiebP2.AlgebraCore.eisenstein_hermitian_algebra_ok",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_1",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_10",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_11",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_12",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_13",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_14",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_15",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_16",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_17",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_18",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_19",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_2",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_20",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_21",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_22",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_23",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_24",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_25",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_26",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_27",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_28",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_29",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_3",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_30",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_31",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_32",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_33",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_34",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_35",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_36",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_37",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_38",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_39",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_4",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_40",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_41",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_42",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_43",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_44",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_45",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_46",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_47",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_48",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_49",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_5",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_50",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_51",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_52",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_53",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_54",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_55",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_56",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_57",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_58",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_59",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_6",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_60",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_61",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_62",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_63",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_64",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_65",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_66",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_67",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_68",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_69",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_7",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_70",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_71",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_72",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_73",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_74",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_75",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_76",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_77",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_78",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_79",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_8",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_80",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_81",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_82",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_83",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_84",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_85",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_86",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_87",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_88",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_89",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_9",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_90",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_91",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_92",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_93",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_94",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_95",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_96",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_97",
+      "LiebP2.AlgebraCore.instDecidableEqCentralAtom.decEq._proof_98",
+      "LiebP2.AlgebraCore.instDecidableEqIntTree.decEq._proof_1",
+      "LiebP2.AlgebraCore.instDecidableEqIntTree.decEq._proof_2",
+      "LiebP2.AlgebraCore.instDecidableEqIntTree.decEq._proof_3",
+      "LiebP2.AlgebraCore.instDecidableEqIntTree.decEq._proof_4",
+      "LiebP2.AlgebraCore.instDecidableEqIntTree.decEq._proof_5",
+      "LiebP2.AlgebraCore.instDecidableEqIntTree.decEq._proof_6",
+      "LiebP2.AlgebraCore.instDecidableEqIntTree.decEq._proof_7",
+      "LiebP2.AlgebraCore.instDecidableEqNatTree.decEq._proof_1",
+      "LiebP2.AlgebraCore.instDecidableEqNatTree.decEq._proof_2",
+      "LiebP2.AlgebraCore.instDecidableEqNatTree.decEq._proof_3",
+      "LiebP2.AlgebraCore.instDecidableEqNatTree.decEq._proof_4",
+      "LiebP2.AlgebraCore.instDecidableEqNatTree.decEq._proof_5",
+      "LiebP2.AlgebraCore.instDecidableEqNatTree.decEq._proof_6",
+      "LiebP2.AlgebraCore.instDecidableEqNatTree.decEq._proof_7",
+      "LiebP2.AlgebraCore.instDecidableEqQTree.decEq._proof_1",
+      "LiebP2.AlgebraCore.instDecidableEqQTree.decEq._proof_2",
+      "LiebP2.AlgebraCore.instDecidableEqQTree.decEq._proof_3",
+      "LiebP2.AlgebraCore.instDecidableEqQTree.decEq._proof_4",
+      "LiebP2.AlgebraCore.instDecidableEqQTree.decEq._proof_5",
+      "LiebP2.AlgebraCore.instDecidableEqQTree.decEq._proof_6",
+      "LiebP2.AlgebraCore.instDecidableEqQTree.decEq._proof_7",
+      "LiebP2.AlgebraCore.p3_path_algebra_ok",
+      "LiebP2.AlgebraCore.radical_bounds_ok",
+      "LiebP2.AlgebraCore.spectral_inverses_ok",
+      "LiebP2.Audit.algebra_core_spec_rfl",
+      "LiebP2.Audit.asl32_principal_slope_spec_rfl",
+      "LiebP2.Audit.bundle_spec_rfl",
+      "LiebP2.Audit.m12_params_spec_rfl",
+      "LiebP2.Audit.m12_spec_rfl",
+      "LiebP2.Audit.pgammal28_cubic_params_spec_rfl",
+      "LiebP2.Audit.pgammal28_principal_slope_spec_rfl",
+      "LiebP2.Audit.pgl211_frame_nums_spec_rfl",
+      "LiebP2.Audit.pgl25_signed_slopes_spec_rfl",
+      "LiebP2.Audit.psl25_amd_slope_spec_rfl",
+      "LiebP2.Audit.small_deg_spec_rfl",
+      "LiebP2.Audit.verified_bundle",
+      "LiebP2.CensusT3.ambient_grid_and_mat_ok",
+      "LiebP2.CensusT3.beta_certs_ok",
+      "LiebP2.CensusT3.census_1_to_32_reconciliation_ok",
+      "LiebP2.CensusT3.census_t3_verified",
+      "LiebP2.CensusT3.ge33_order_and_moment_ok",
+      "LiebP2.CensusT3.ge33_remaining_116_ok",
+      "LiebP2.CensusT3.ge33_subsets_and_products_ok",
+      "LiebP2.CensusT3.grid_upper_12_ok",
+      "LiebP2.CensusT3.grid_upper_12_to_18_ok",
+      "LiebP2.CensusT3.grid_upper_13_ok",
+      "LiebP2.CensusT3.grid_upper_14_ok",
+      "LiebP2.CensusT3.grid_upper_15_ok",
+      "LiebP2.CensusT3.grid_upper_16_ok",
+      "LiebP2.CensusT3.grid_upper_17_ok",
+      "LiebP2.CensusT3.grid_upper_18_ok",
+      "LiebP2.CensusT3.mid36_all_36_ok",
+      "LiebP2.Deg6.deg6_verified",
+      "LiebP2.Deg6.pglVerifyAllExchangeU.eq_1",
+      "LiebP2.Deg6.pgl_all_57_rows_provenance_ok",
+      "LiebP2.Deg6.pgl_all_7_irreps_ok",
+      "LiebP2.Deg6.pgl_chars_and_orbits_ok",
+      "LiebP2.Deg6.pgl_cir_gram_ok",
+      "LiebP2.Deg6.pgl_ex_u0_ok",
+      "LiebP2.Deg6.pgl_ex_u1_ok",
+      "LiebP2.Deg6.pgl_ex_u2_ok",
+      "LiebP2.Deg6.pgl_ex_u3_ok",
+      "LiebP2.Deg6.pgl_ex_u4_ok",
+      "LiebP2.Deg6.pgl_ex_u_ok",
+      "LiebP2.Deg6.pgl_ex_x_ok",
+      "LiebP2.Deg6.pgl_group_ok",
+      "LiebP2.Deg6.pslVerifyAllExchangeU.eq_1",
+      "LiebP2.Deg6.psl_all_47_rows_provenance_ok",
+      "LiebP2.Deg6.psl_all_5_irreps_and_amd_19_20_ok",
+      "LiebP2.Deg6.psl_chars_and_orbits_ok",
+      "LiebP2.Deg6.psl_cir_gram_ok",
+      "LiebP2.Deg6.psl_ex_u0_ok",
+      "LiebP2.Deg6.psl_ex_u1_ok",
+      "LiebP2.Deg6.psl_ex_u2_ok",
+      "LiebP2.Deg6.psl_ex_u_ok",
+      "LiebP2.Deg6.psl_ex_x_ok",
+      "LiebP2.Deg6.psl_group_ok",
+      "LiebP2.GroupFast.FIntTree.brecOn.eq",
+      "LiebP2.GroupFast.FIntTree.leaf.inj",
+      "LiebP2.GroupFast.FIntTree.leaf.injEq",
+      "LiebP2.GroupFast.FIntTree.leaf.sizeOf_spec",
+      "LiebP2.GroupFast.FIntTree.node.inj",
+      "LiebP2.GroupFast.FIntTree.node.injEq",
+      "LiebP2.GroupFast.FIntTree.node.sizeOf_spec",
+      "LiebP2.GroupFast.FIntTree.zero.sizeOf_spec",
+      "LiebP2.GroupFast.array_eq_of_toList_eq",
+      "LiebP2.M12.M12Label.atom.inj",
+      "LiebP2.M12.M12Label.atom.injEq",
+      "LiebP2.M12.M12Label.atom.sizeOf_spec",
+      "LiebP2.M12.M12Label.extend.inj",
+      "LiebP2.M12.M12Label.extend.injEq",
+      "LiebP2.M12.M12Label.extend.sizeOf_spec",
+      "LiebP2.M12.M12Label.lo.sizeOf_spec",
+      "LiebP2.M12.M12Label.matching.inj",
+      "LiebP2.M12.M12Label.matching.injEq",
+      "LiebP2.M12.M12Label.matching.sizeOf_spec",
+      "LiebP2.M12.M12Label.moment.inj",
+      "LiebP2.M12.M12Label.moment.injEq",
+      "LiebP2.M12.M12Label.moment.sizeOf_spec",
+      "LiebP2.M12.M12Label.radial.inj",
+      "LiebP2.M12.M12Label.radial.injEq",
+      "LiebP2.M12.M12Label.radial.sizeOf_spec",
+      "LiebP2.M12.M12Label.split.inj",
+      "LiebP2.M12.M12Label.split.injEq",
+      "LiebP2.M12.M12Label.split.sizeOf_spec",
+      "LiebP2.M12.M12Label.subset.inj",
+      "LiebP2.M12.M12Label.subset.injEq",
+      "LiebP2.M12.M12Label.subset.sizeOf_spec",
+      "LiebP2.M12.M12Trees.mk.inj",
+      "LiebP2.M12.M12Trees.mk.injEq",
+      "LiebP2.M12.M12Trees.mk.sizeOf_spec",
+      "LiebP2.M12.SIntTree.brecOn.eq",
+      "LiebP2.M12.SIntTree.leaf.inj",
+      "LiebP2.M12.SIntTree.leaf.injEq",
+      "LiebP2.M12.SIntTree.leaf.sizeOf_spec",
+      "LiebP2.M12.SIntTree.node.inj",
+      "LiebP2.M12.SIntTree.node.injEq",
+      "LiebP2.M12.SIntTree.node.sizeOf_spec",
+      "LiebP2.M12.SIntTree.zero.sizeOf_spec",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_1",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_10",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_11",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_12",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_13",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_14",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_15",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_16",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_17",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_18",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_19",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_2",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_20",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_21",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_22",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_23",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_24",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_25",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_26",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_27",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_28",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_29",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_3",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_30",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_31",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_32",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_33",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_34",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_35",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_36",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_37",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_38",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_39",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_4",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_40",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_41",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_42",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_43",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_44",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_45",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_46",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_47",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_48",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_49",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_5",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_50",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_51",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_52",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_53",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_54",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_55",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_56",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_57",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_58",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_59",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_6",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_60",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_61",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_62",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_63",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_64",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_65",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_66",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_67",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_68",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_69",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_7",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_70",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_71",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_72",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_73",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_74",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_75",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_76",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_77",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_78",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_8",
+      "LiebP2.M12.instDecidableEqM12Label.decEq._proof_9",
+      "LiebP2.M12.m12CheckCellRangeDC.eq_1",
+      "LiebP2.M12.m12_atoms_s0_ok",
+      "LiebP2.M12.m12_atoms_s0a_ok",
+      "LiebP2.M12.m12_atoms_s0b_ok",
+      "LiebP2.M12.m12_atoms_s1_ok",
+      "LiebP2.M12.m12_atoms_s1a_ok",
+      "LiebP2.M12.m12_atoms_s1b_ok",
+      "LiebP2.M12.m12_atoms_s2_ok",
+      "LiebP2.M12.m12_atoms_s2a_ok",
+      "LiebP2.M12.m12_atoms_s2b_ok",
+      "LiebP2.M12.m12_atoms_s3_ok",
+      "LiebP2.M12.m12_atoms_s3a_ok",
+      "LiebP2.M12.m12_atoms_s3b_ok",
+      "LiebP2.M12.m12_atoms_s4_ok",
+      "LiebP2.M12.m12_atoms_s4a_ok",
+      "LiebP2.M12.m12_atoms_s4b_ok",
+      "LiebP2.M12.m12_cell_0_ok",
+      "LiebP2.M12.m12_cell_10_ok",
+      "LiebP2.M12.m12_cell_11_ok",
+      "LiebP2.M12.m12_cell_12_ok",
+      "LiebP2.M12.m12_cell_13_ok",
+      "LiebP2.M12.m12_cell_14_ok",
+      "LiebP2.M12.m12_cell_15_ok",
+      "LiebP2.M12.m12_cell_16_ok",
+      "LiebP2.M12.m12_cell_17_ok",
+      "LiebP2.M12.m12_cell_18_ok",
+      "LiebP2.M12.m12_cell_19_ok",
+      "LiebP2.M12.m12_cell_1_ok",
+      "LiebP2.M12.m12_cell_20_ok",
+      "LiebP2.M12.m12_cell_21_ok",
+      "LiebP2.M12.m12_cell_22_ok",
+      "LiebP2.M12.m12_cell_23_ok",
+      "LiebP2.M12.m12_cell_24_ok",
+      "LiebP2.M12.m12_cell_2_ok",
+      "LiebP2.M12.m12_cell_3_ok",
+      "LiebP2.M12.m12_cell_4_ok",
+      "LiebP2.M12.m12_cell_5_ok",
+      "LiebP2.M12.m12_cell_6_ok",
+      "LiebP2.M12.m12_cell_7_ok",
+      "LiebP2.M12.m12_cell_8_ok",
+      "LiebP2.M12.m12_cell_9_ok",
+      "LiebP2.M12.m12_cells_0_to_4_ok",
+      "LiebP2.M12.m12_cells_10_to_14_ok",
+      "LiebP2.M12.m12_cells_15_to_19_ok",
+      "LiebP2.M12.m12_cells_20_to_24_ok",
+      "LiebP2.M12.m12_cells_5_to_9_ok",
+      "LiebP2.M12.m12_combinatorics_and_rep_ok",
+      "LiebP2.M12.m12_contiguous_cover_ok",
+      "LiebP2.M12.m12_end_ranges_ok",
+      "LiebP2.M12.m12_factors_s0_ok",
+      "LiebP2.M12.m12_factors_s1_ok",
+      "LiebP2.M12.m12_factors_s1a_ok",
+      "LiebP2.M12.m12_factors_s1b_ok",
+      "LiebP2.M12.m12_factors_s1c_ok",
+      "LiebP2.M12.m12_factors_s2_ok",
+      "LiebP2.M12.m12_factors_s2a_ok",
+      "LiebP2.M12.m12_factors_s2b_ok",
+      "LiebP2.M12.m12_factors_s2c_ok",
+      "LiebP2.M12.m12_verified",
+      "LiebP2.M12.verifyAtomRowSlice_split",
+      "LiebP2.M12.verifyFactorSlice_split",
+      "LiebP2.PGammaL28.pgCuVerifyCompactSplits.eq_1",
+      "LiebP2.PGammaL28.pgHdCentralSpecs.eq_1",
+      "LiebP2.PGammaL28.pgHdRouteSpecs.eq_1",
+      "LiebP2.PGammaL28.pgHdVerifyCentralInvSpecs.eq_1",
+      "LiebP2.PGammaL28.pg_all_of_take_drop",
+      "LiebP2.PGammaL28.pg_build_ok",
+      "LiebP2.PGammaL28.pg_char_alg_ok",
+      "LiebP2.PGammaL28.pg_chars_ok",
+      "LiebP2.PGammaL28.pg_cls_invar_ok",
+      "LiebP2.PGammaL28.pg_cu_gram_ok",
+      "LiebP2.PGammaL28.pg_cu_meta_ok",
+      "LiebP2.PGammaL28.pg_cu_s0_ok",
+      "LiebP2.PGammaL28.pg_cu_s1_ok",
+      "LiebP2.PGammaL28.pg_cu_s2_ok",
+      "LiebP2.PGammaL28.pg_cu_s3_ok",
+      "LiebP2.PGammaL28.pg_cu_s4_ok",
+      "LiebP2.PGammaL28.pg_cu_slab0_ok",
+      "LiebP2.PGammaL28.pg_cu_slab1_ok",
+      "LiebP2.PGammaL28.pg_cu_slab2_ok",
+      "LiebP2.PGammaL28.pg_cu_slab3_ok",
+      "LiebP2.PGammaL28.pg_cu_slab4_ok",
+      "LiebP2.PGammaL28.pg_cu_slab5_ok",
+      "LiebP2.PGammaL28.pg_cu_slab6_ok",
+      "LiebP2.PGammaL28.pg_cu_slab7_ok",
+      "LiebP2.PGammaL28.pg_cu_wits_ok",
+      "LiebP2.PGammaL28.pg_cubic_central_and_specs_ok",
+      "LiebP2.PGammaL28.pg_cubic_compact_splits_and_gram_ok",
+      "LiebP2.PGammaL28.pg_cubic_eisenstein_282_sos_ok",
+      "LiebP2.PGammaL28.pg_dt_ok",
+      "LiebP2.PGammaL28.pg_frob_ok",
+      "LiebP2.PGammaL28.pg_g_wits_ok",
+      "LiebP2.PGammaL28.pg_group_ok",
+      "LiebP2.PGammaL28.pg_hd_abs1_ok",
+      "LiebP2.PGammaL28.pg_hd_abs2_ok",
+      "LiebP2.PGammaL28.pg_hd_abs3_ok",
+      "LiebP2.PGammaL28.pg_hd_abs4_ok",
+      "LiebP2.PGammaL28.pg_hd_c0a_ok",
+      "LiebP2.PGammaL28.pg_hd_c0b_ok",
+      "LiebP2.PGammaL28.pg_hd_c1a_ok",
+      "LiebP2.PGammaL28.pg_hd_c1b_ok",
+      "LiebP2.PGammaL28.pg_hd_c2_ok",
+      "LiebP2.PGammaL28.pg_hd_central_ok",
+      "LiebP2.PGammaL28.pg_hd_gram_ok",
+      "LiebP2.PGammaL28.pg_hd_meta_inv_ex_ok",
+      "LiebP2.PGammaL28.pg_hd_p0_meta_ok",
+      "LiebP2.PGammaL28.pg_hd_p0_slab0_ok",
+      "LiebP2.PGammaL28.pg_hd_p0_slab1_ok",
+      "LiebP2.PGammaL28.pg_hd_p0_slab2_ok",
+      "LiebP2.PGammaL28.pg_hd_p0_slab3_ok",
+      "LiebP2.PGammaL28.pg_hd_p0_slab4_ok",
+      "LiebP2.PGammaL28.pg_hd_p0_slab5_ok",
+      "LiebP2.PGammaL28.pg_hd_route_c0_ok",
+      "LiebP2.PGammaL28.pg_hd_route_c1_ok",
+      "LiebP2.PGammaL28.pg_hd_route_c2_ok",
+      "LiebP2.PGammaL28.pg_hd_route_c3a_ok",
+      "LiebP2.PGammaL28.pg_hd_route_c3b_ok",
+      "LiebP2.PGammaL28.pg_hd_route_c4a_ok",
+      "LiebP2.PGammaL28.pg_hd_route_c4b_ok",
+      "LiebP2.PGammaL28.pg_hd_route_c5_ok",
+      "LiebP2.PGammaL28.pg_hd_route_ok",
+      "LiebP2.PGammaL28.pg_highdeg_abs_4_profiles_ok",
+      "LiebP2.PGammaL28.pg_highdeg_central_inv_specs_ok",
+      "LiebP2.PGammaL28.pg_highdeg_route_26_and_gram_ok",
+      "LiebP2.PGammaL28.pg_law_c0_ok",
+      "LiebP2.PGammaL28.pg_law_c1_ok",
+      "LiebP2.PGammaL28.pg_law_c2_ok",
+      "LiebP2.PGammaL28.pg_law_hdr_ok",
+      "LiebP2.PGammaL28.pg_orbits_s00_ok",
+      "LiebP2.PGammaL28.pg_orbits_s01_ok",
+      "LiebP2.PGammaL28.pg_orbits_s02_ok",
+      "LiebP2.PGammaL28.pg_orbits_s03_ok",
+      "LiebP2.PGammaL28.pg_orbits_s04_ok",
+      "LiebP2.PGammaL28.pg_orbits_s05_ok",
+      "LiebP2.PGammaL28.pg_orbits_s06_ok",
+      "LiebP2.PGammaL28.pg_orbits_s07_ok",
+      "LiebP2.PGammaL28.pg_orbits_s08_ok",
+      "LiebP2.PGammaL28.pg_orbits_s09_ok",
+      "LiebP2.PGammaL28.pg_orbits_s10_ok",
+      "LiebP2.PGammaL28.pg_orbits_s11_ok",
+      "LiebP2.PGammaL28.pg_orbits_s12_ok",
+      "LiebP2.PGammaL28.pg_orbits_s13_ok",
+      "LiebP2.PGammaL28.pg_orbits_s14_ok",
+      "LiebP2.PGammaL28.pg_orbits_s15_ok",
+      "LiebP2.PGammaL28.pg_orbits_totals_ok",
+      "LiebP2.PGammaL28.pg_p9_ok",
+      "LiebP2.PGammaL28.pg_principal_200_ok",
+      "LiebP2.PGammaL28.pg_sk_0_ok",
+      "LiebP2.PGammaL28.pg_sk_10_ok",
+      "LiebP2.PGammaL28.pg_sk_1_ok",
+      "LiebP2.PGammaL28.pg_sk_2_ok",
+      "LiebP2.PGammaL28.pg_sk_3_ok",
+      "LiebP2.PGammaL28.pg_sk_4_ok",
+      "LiebP2.PGammaL28.pg_sk_5_ok",
+      "LiebP2.PGammaL28.pg_sk_6_ok",
+      "LiebP2.PGammaL28.pg_sk_7_ok",
+      "LiebP2.PGammaL28.pg_sk_8_ok",
+      "LiebP2.PGammaL28.pg_sk_9_ok",
+      "LiebP2.PGammaL28.pgammal28_verified",
+      "LiebP2.PermGroupCore.P8.mk.inj",
+      "LiebP2.PermGroupCore.P8.mk.injEq",
+      "LiebP2.PermGroupCore.P8.mk.sizeOf_spec",
+      "LiebP2.PermGroupCore.P9.mk.inj",
+      "LiebP2.PermGroupCore.P9.mk.injEq",
+      "LiebP2.PermGroupCore.P9.mk.sizeOf_spec",
+      "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_1",
+      "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_10",
+      "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_3",
+      "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_4",
+      "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_5",
+      "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_6",
+      "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_7",
+      "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_8",
+      "LiebP2.PermGroupCore.instDecidableEqP8.decEq._proof_9",
+      "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_1",
+      "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_10",
+      "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_11",
+      "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_3",
+      "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_4",
+      "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_5",
+      "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_6",
+      "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_7",
+      "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_8",
+      "LiebP2.PermGroupCore.instDecidableEqP9.decEq._proof_9",
+      "LiebP2.Q.add_associative",
+      "LiebP2.Q.denominator_positive",
+      "LiebP2.Q.div_cancels",
+      "LiebP2.Q.eq_cross",
+      "LiebP2.Q.fraction_le",
+      "LiebP2.Q.le_cross",
+      "LiebP2.Q.lt_cross",
+      "LiebP2.Q.mul_distributes",
+      "LiebP2.SmallDeg.all_char_ledger_34_ok",
+      "LiebP2.SmallDeg.capacity_p14_3_and_p16_3_ok",
+      "LiebP2.SmallDeg.pgammal29_41_atom_matching_basis_ok",
+      "LiebP2.SmallDeg.pgl211_and_obstructions_ok",
+      "LiebP2.SmallDeg.pgl27_59_cut_core_ok",
+      "LiebP2.SmallDeg.psl28_27_cut_cert_ok",
+      "LiebP2.SmallDeg.small_deg_verified",
+      "LiebP2.choose.eq_1",
+      "LiebP2.choose_zero",
+      "LiebP2.factorial.eq_1",
+      "LiebP2.factorial.eq_2",
+      "LiebP2.factorial.eq_def",
+      "LiebP2.factorial_succ",
+      "LiebP2.falling.eq_1",
+      "LiebP2.falling.eq_2",
+      "LiebP2.falling.eq_def",
+      "List.all.eq_1",
+      "List.all.eq_2",
+      "List.all.eq_def"
+    ],
+    "total_exported_decls": 6976
+  },
+  "external_packages": [],
+  "file_count": 40,
+  "forbidden_constructs": 0,
+  "leanchecker-paranoid_from_export": {
+    "exit_code": 0,
+    "output": "Lean default kernel accepts the solution",
+    "seconds": 6608.35
+  },
+  "leanchecker_fresh": {
+    "exit_code": 0,
+    "output": "",
+    "seconds": 5540.74
+  },
+  "leanchecker_from_export": {
+    "exit_code": 0,
+    "output": "Lean default kernel accepts the solution",
+    "seconds": 5118.89
+  },
+  "nanoda_bin": {
+    "declarations": 6976,
+    "errors": 0,
+    "exit_code": 0,
+    "output": "axiom propext {a b : Prop} : Iff a b \u2192 Eq a b\n\naxiom Classical.choice.{u} {\u03b1 : Sort u} : Nonempty \u03b1 \u2192 \u03b1\n\naxiom Quot.sound.{u} {\u03b1 : Sort u} {r : \u03b1 \u2192 \u03b1 \u2192 Prop} {a b : \u03b1} : r a b \u2192 Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 6976 declarations with no errors",
+    "seconds": 2313.6,
+    "threads": 4
+  },
+  "per_file_lines": {
+    "LiebP2.lean": 2,
+    "LiebP2/ASL32Certs.lean": 103,
+    "LiebP2/ASL32Chars.lean": 66,
+    "LiebP2/ASL32Data.lean": 3185,
+    "LiebP2/ASL32Group.lean": 34,
+    "LiebP2/ASL32Orbits.lean": 18,
+    "LiebP2/ASL32Rows.lean": 105,
+    "LiebP2/AlgebraCore.lean": 430,
+    "LiebP2/Audit.lean": 156,
+    "LiebP2/CensusT3Cert.lean": 310,
+    "LiebP2/CensusT3Data.lean": 4002,
+    "LiebP2/Deg6Certs.lean": 254,
+    "LiebP2/Deg6Data.lean": 863,
+    "LiebP2/GroupFast.lean": 580,
+    "LiebP2/M12Atoms.lean": 432,
+    "LiebP2/M12Cells0.lean": 109,
+    "LiebP2/M12Cells1.lean": 15,
+    "LiebP2/M12Cells2.lean": 15,
+    "LiebP2/M12CellsA.lean": 17,
+    "LiebP2/M12CellsB.lean": 34,
+    "LiebP2/M12Data.lean": 1749,
+    "LiebP2/M12Factors.lean": 113,
+    "LiebP2/PGammaL28Chars.lean": 58,
+    "LiebP2/PGammaL28CubicCert.lean": 114,
+    "LiebP2/PGammaL28CubicData.lean": 2232,
+    "LiebP2/PGammaL28CubicRows.lean": 65,
+    "LiebP2/PGammaL28Data.lean": 2469,
+    "LiebP2/PGammaL28Group.lean": 34,
+    "LiebP2/PGammaL28HighDegCert.lean": 124,
+    "LiebP2/PGammaL28OrbitsA.lean": 16,
+    "LiebP2/PGammaL28OrbitsB.lean": 15,
+    "LiebP2/PGammaL28OrbitsC.lean": 19,
+    "LiebP2/PGammaL28Rows.lean": 43,
+    "LiebP2/PGammaL28RowsA.lean": 60,
+    "LiebP2/PermGroupCore.lean": 1319,
+    "LiebP2/RatExact.lean": 126,
+    "LiebP2/SmallDegCerts.lean": 216,
+    "LiebP2/SmallDegData.lean": 276,
+    "LiebP2/SpecGate.lean": 43,
+    "LiebP2/SpectralData.lean": 111
+  },
+  "public_theorems": 624,
+  "source_sha256": {
+    "LiebP2.lean": "c762e6991878d4bdc965888740e48820f532c4b77af74e821bb85c2b3143b68c",
+    "LiebP2/ASL32Certs.lean": "c6f64a88560bb39e900dc3725cf34e995b4dc4a4cdbda05cf7efcf23e2f87156",
+    "LiebP2/ASL32Chars.lean": "b074bb1c501f7acaed80e194548d80e6670f239a296f54fbfd84e61f17c389b4",
+    "LiebP2/ASL32Data.lean": "475c986df2a47b132f01fa13fe56811e8c36c894c87887bb8f244d992eb052ea",
+    "LiebP2/ASL32Group.lean": "9f1aadcdbfb678bd5e31f6f7eaede122ca0e56b6fd9c831d218a2e72c1abbc28",
+    "LiebP2/ASL32Orbits.lean": "db3e735e1a9059fa9cba55beaf725caa8df8990aab5a3a0f23a33faa9654c3ae",
+    "LiebP2/ASL32Rows.lean": "f81949da775054a465b14973d0e356e7ffb41967cde93e7fa67c4d73a47b1882",
+    "LiebP2/AlgebraCore.lean": "8b66ae187041a89d2f59e54aaa9377e18a75519ad9c53df2b7ee454851f0b2a4",
+    "LiebP2/Audit.lean": "bbaec3ba7a919ac4bfde8ad59c32f8cdd6412d0ff7e413cf20aeef867bd7bf5d",
+    "LiebP2/CensusT3Cert.lean": "3403220b3f48866caa719275671dc7797514435fb3dec32dfe3ab48d121ac690",
+    "LiebP2/CensusT3Data.lean": "ad4636daae0c793bfa7a9607819c39d822e7de126d6d2d949c86e1828d25e77d",
+    "LiebP2/Deg6Certs.lean": "f366b4e5e2b1c565b3833e57b1561eccaf7148938eae7f5c65fb56fea213670b",
+    "LiebP2/Deg6Data.lean": "6170c3a352e41affa2ceb7b3291bfff8e56b56eaf4d848a117b280ff444faa05",
+    "LiebP2/GroupFast.lean": "4c9baf8823e12fb663d6c88e73ba97934eabe3e3a9dc5b3098244461a136837a",
+    "LiebP2/M12Atoms.lean": "3dfd7d5815aebdd4817a3465d852640c7e5a9f66204859105b42044769e21284",
+    "LiebP2/M12Cells0.lean": "18913072c490a9ee2bd2a78ff25f8779603367bcd32896e718261cfc6030ad13",
+    "LiebP2/M12Cells1.lean": "2d5aa410666c1ba344f3886941fff5698b1da5b5117aad44861968f44268610b",
+    "LiebP2/M12Cells2.lean": "05c3cd203c7c14d1427993d5e39aa279bdf38f3f33b6250578e85034f3442c27",
+    "LiebP2/M12CellsA.lean": "e2aa637cf3080e39a9530a28e132c051efbbdd1df03448c8ac590abc98cc15ee",
+    "LiebP2/M12CellsB.lean": "470bb29e042983d88a34070260d6050c9ed8e0bd47fa0a2ddc8be8ed27d46841",
+    "LiebP2/M12Data.lean": "d6d5417ac8bff4e0c514ee0e1079427152ccc7aeacee55f71100b1fdc7ee1fc3",
+    "LiebP2/M12Factors.lean": "bf83b0fb4033eada6a09bb5a39e46e7c195168dd94932e3b98a0e3615970af27",
+    "LiebP2/PGammaL28Chars.lean": "c83233f9999ed1b73b6f05029cff578b3397839b91761b3db04ceb76e059d944",
+    "LiebP2/PGammaL28CubicCert.lean": "2be4f1a9a39df87256c8ff6c86d41b76d503a2305607692bde72f8c692d9b3bf",
+    "LiebP2/PGammaL28CubicData.lean": "2f944a0f1d3212c1af7467d9d21d1a06bbc38d32a18f759517753551e53a0074",
+    "LiebP2/PGammaL28CubicRows.lean": "e960a71d35b581344a87cdadf6eedc10edc08ef550403da2bb15b3c7b63b6af8",
+    "LiebP2/PGammaL28Data.lean": "0c9bdd16221a18c9fe6654b2f33df2fe16841061b6aa774fbfb7f4d85c516482",
+    "LiebP2/PGammaL28Group.lean": "f909e6e84bdc9f10798bb08564b8d43d385b663d45e499f62c1fad3cf65d51b4",
+    "LiebP2/PGammaL28HighDegCert.lean": "b8e68eab91aed303cf63e9be1938f095cd10b8c7abfc553be86a31b7eb2c7102",
+    "LiebP2/PGammaL28OrbitsA.lean": "bc21030f66085971193f2359327d9ba1b5b6f0f965a64bd31e57544221e7d3f1",
+    "LiebP2/PGammaL28OrbitsB.lean": "a81cf03c35a51c33a2d5a7ff0add27ff6e32125488c5ebb204b86023e8cdcc4b",
+    "LiebP2/PGammaL28OrbitsC.lean": "a2cbd4350b9f976f0a7c4270a932b96f206e4d90c19822dac80cd8b39b4ab7f4",
+    "LiebP2/PGammaL28Rows.lean": "04e0e063e0dc5bdd871f4a1b472ba0a03576838be099c17201351592b769b5b2",
+    "LiebP2/PGammaL28RowsA.lean": "3e6dbfeb1c466ecff48f898a28fae968c7bb148db057520542795c3d6fa435b6",
+    "LiebP2/PermGroupCore.lean": "cd50a5715d4abaac311a4c15211057c80dd11b3ee1a59d05bf1fddda5dc3d837",
+    "LiebP2/RatExact.lean": "7d01c5a231b88262e10ed2f3faf5e7a345799dc3647c5dc86722ebae71dda74c",
+    "LiebP2/SmallDegCerts.lean": "2a20a0c795f649bdb59dd3affcf30e77364f6ea6963718c03b9aa0a9351be606",
+    "LiebP2/SmallDegData.lean": "357fed351524ccd2c78b9728aed752a075198756ca265c89555b6dfe9025870e",
+    "LiebP2/SpecGate.lean": "2c1284e8aca99f8ee844fdaf30d40926da7aa0a429df8343013dbd948165edf7",
+    "LiebP2/SpectralData.lean": "2205341385322d168d1d85164f071d7c5cd53498ba04c154303303de4ae03d69"
+  },
+  "total_lines": 19932
+}

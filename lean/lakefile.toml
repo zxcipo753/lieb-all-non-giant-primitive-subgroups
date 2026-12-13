@@ -1,0 +1,12 @@
+name = "lieb_p2"
+version = "0.1.0"
+defaultTargets = ["LiebP2"]
+moreLeanArgs = ["-M4096"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "LiebP2"

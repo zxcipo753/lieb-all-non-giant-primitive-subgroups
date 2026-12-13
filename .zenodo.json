@@ -2,17 +2,19 @@
   "title": "All-character permanental dominance for every non-giant primitive permutation group",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "publication_date": "2026-12-11",
-  "version": "2.0.0",
+  "publication_date": "2026-12-13",
+  "version": "2.1.0",
   "publisher": "Zenodo",
   "creators": [
     {
       "name": "Wu, Peiwei",
-      "orcid": "0009-0008-3096-1669"
+      "orcid": "0009-0008-3096-1669",
+      "affiliations": []
     },
     {
       "name": "Peng, Qian",
-      "orcid": "0009-0009-2486-2485"
+      "orcid": "0009-0009-2486-2485",
+      "affiliations": []
     }
   ],
   "description": "We prove all-character permanental dominance for every non-giant primitive permutation group G <= S_n (A_n not contained in G) in every degree n >= 1 and for every irreducible character chi in Irr(G): d_G^chi(A) <= chi(1) per(A) for every complex Hermitian positive semidefinite n x n matrix A, with equality for positive definite A if and only if A is diagonal. Completing all 34 irreducible characters across the four residual actions (ASL(3,2) in degree 8, PGammaL_2(8) in degree 9, and PGL_2(5) and PSL_2(5) in degree 6)—including a 282-row Eisenstein-weighted Hermitian exchange decomposition on all 283 Hermitian orbit coordinates certifying 8 d_G^chi(A) <= 7 per(A) + D(A) for the two conjugate cubic characters of PGammaL_2(8), an unweighted absolute-monomial bound 20 sum_{g in PSL_2(5)} |m_g(A)| <= 19 per(A) + D(A) eliminating any external S_6 subgroup preprint dependency, and weighted absolute-monomial bounds for all 23 nonlinear characters in the three remaining actions—together with our finite completion of degrees 8 <= n <= 531 (including all five simple Mathieu groups in their natural actions, the twelve-point action of M_11, and M_22:2) and companion large-degree, solvable primitive, and degree-seven bounds, we further establish unweighted absolute-monomial and unitary vector-state dominance outside {(PGL_2(5), 6), (ASL(3,2), 8), (PGammaL_2(8), 9)}.",
@@ -28,7 +30,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/zxcipo753/lieb-all-non-giant-primitive-subgroups/tree/v2.0.0",
+      "identifier": "https://github.com/zxcipo753/lieb-all-non-giant-primitive-subgroups/releases/tag/v2.1.0",
       "relation": "isSupplementTo",
       "scheme": "url"
     }

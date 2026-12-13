@@ -9,3 +9,7 @@ __pycache__/
 *.fls
 *.fdb_latexmk
 *.tar.gz
+lean/.lake/
+*.olean
+*.ilean
+*.trace
